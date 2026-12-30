@@ -32,6 +32,17 @@ TabFTP Client is a fast, reliable cross-platform FTP, FTPS, and SFTP client feat
 8. **100% Native Feature Retention**  
    Fully preserves all original FileZilla capabilities: Site Manager, bookmarks, synchronized browsing, FTP/FTPS/SFTP protocols, transfer queue, log windows, and more—zero feature loss, zero learning curve for existing users.
 
+### Reliability & Performance Improvements
+
+* **Robust single-instance command forwarding (IPC)** — the command line of a newly launched instance is forwarded as a length-prefixed, NUL-separated UTF-8 argv frame over `127.0.0.1:14148`, so site names containing spaces/quotes work (`--site=My Site`), partial reads/writes can no longer corrupt or drop requests, and a bare relaunch only raises the existing window instead of opening an empty tab.
+* **No more startup failure on port conflict** — if port 14148 is already used by an unrelated program, TabFTP keeps starting (forwarding disabled) and a failed forward falls back to a second instance instead of exiting silently.
+* **Per-request remote tab** — every forwarded `--site/-c`, `--local/-a`, `--logontype/-l`, `--site-manager/-s` or URL request opens its own remote tab and applies local-directory/site/URL options to that new tab's context.
+* **Window activation** — forwarded requests restore (un-iconize), show, raise and request attention for the running window.
+
+### Build
+
+Follow the standard FileZilla build steps (see `.kiro/specs/*` and `build_*.sh` in the repository): `./configure && make`, or use the provided `build_deb.sh` / `build_appimage.sh` scripts.
+
 > 📌 Note: For complete documentation of original FileZilla features, please refer to the `readme_filezilla` file included in the project distribution.
 
 <img width="1763" height="1243" alt="屏幕截图 2026-02-05 221018" src="https://github.com/user-attachments/assets/e2f456d8-2bc1-4c38-9263-a3aeb3d77ff2" />
