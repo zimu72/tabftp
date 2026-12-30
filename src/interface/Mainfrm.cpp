@@ -2788,6 +2788,116 @@ void CMainFrame::ProcessCommandLine()
 	}
 }
 
+void CMainFrame::HandleForwardedCommandLine(std::vector<std::wstring> const& args)
+{
+	if (args.empty()) {
+		return;
+	}
+
+	std::wstring siteName;
+	std::wstring localDir;
+	std::wstring logontype;
+	std::wstring url;
+	bool openSiteManager = false;
+
+	for (size_t i = 0; i < args.size(); ++i) {
+		std::wstring const& arg = args[i];
+		auto hasPrefix = [&](wchar_t const* prefix) {
+			return arg.rfind(prefix, 0) == 0;
+		};
+		auto takeValue = [&](std::wstring const& prefix) {
+			std::wstring value = arg.substr(prefix.size());
+			if (!value.empty() && value[0] == L'=') {
+				value = value.substr(1);
+			}
+			if (value.empty() && i + 1 < args.size()) {
+				value = args[++i];
+			}
+			return value;
+		};
+
+		if (arg == L"--site-manager" || arg == L"-s") {
+			openSiteManager = true;
+		}
+		else if (hasPrefix(L"--site") || (arg.size() >= 2 && arg.compare(0, 2, L"-c") == 0)) {
+			siteName = takeValue(hasPrefix(L"--site") ? L"--site" : L"-c");
+		}
+		else if (hasPrefix(L"--local") || (arg.size() >= 2 && arg.compare(0, 2, L"-a") == 0)) {
+			localDir = takeValue(hasPrefix(L"--local") ? L"--local" : L"-a");
+		}
+		else if (hasPrefix(L"--logontype") || (arg.size() >= 2 && arg.compare(0, 2, L"-l") == 0)) {
+			logontype = takeValue(hasPrefix(L"--logontype") ? L"--logontype" : L"-l");
+		}
+		else if (!arg.empty() && arg[0] != L'-') {
+			if (url.empty()) {
+				url = arg;
+			}
+		}
+	}
+
+	// Every forwarded request gets its own remote tab (this is what TabShell's
+	// "open in TabFTP" relies on); the freshly created tab becomes the current context.
+	if (GetContextControl()) {
+		GetContextControl()->CreateRemoteTab();
+	}
+	CState* pState = CContextManager::Get()->GetCurrentContext();
+	if (!pState) {
+		return;
+	}
+
+	if (!localDir.empty()) {
+		if (wxDir::Exists(localDir)) {
+			pState->SetLocalDir(localDir);
+		}
+		else {
+			wxString str = _("Path not found:");
+			str += _T("\n") + localDir;
+			wxMessageBoxEx(str, _("Syntax error in command line"));
+		}
+	}
+
+	if (openSiteManager) {
+		OpenSiteManager();
+		return;
+	}
+
+	if (!siteName.empty()) {
+		auto const data = CSiteManager::GetSiteByPath(options_, siteName);
+		if (data.first) {
+			ConnectToSite(*data.first, data.second, pState);
+			return;
+		}
+	}
+
+	if (!url.empty()) {
+		std::wstring error;
+		Site site;
+		if (logontype == L"ask") {
+			site.SetLogonType(LogonType::ask);
+		}
+		else if (logontype == L"interactive") {
+			site.SetLogonType(LogonType::interactive);
+		}
+
+		CServerPath path;
+		if (!site.ParseUrl(url, 0, std::wstring(), std::wstring(), error, path)) {
+			wxString str = _("Parameter not a valid URL");
+			str += _T("\n") + error;
+			wxMessageBoxEx(error, _("Syntax error in command line"));
+			return;
+		}
+
+		if (options_.get_int(OPTION_DEFAULT_KIOSKMODE) && site.credentials.logonType_ == LogonType::normal) {
+			site.SetLogonType(LogonType::ask);
+			CLoginManager::Get().RememberPassword(site);
+		}
+
+		Bookmark bm;
+		bm.m_remoteDir = path;
+		ConnectToSite(site, bm, pState);
+	}
+}
+
 void CMainFrame::OnFilterRightclicked(wxCommandEvent&)
 {
 	const bool active = CFilterManager::HasActiveFilters();

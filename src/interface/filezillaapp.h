@@ -13,6 +13,7 @@ class CThemeProvider;
 class CWrapEngine;
 class CInterProcessMutex;
 class wxSocketServer;
+class wxSocketBase;
 class wxSocketEvent;
 
 class CFileZillaApp : public wxApp
@@ -63,6 +64,7 @@ protected:
 	void StopIPCServer();
 	bool SendCommandLineToExistingInstance();
 	void OnSocketEvent(wxSocketEvent& event);
+	void HandleForwardedCommandLine(std::vector<std::wstring> const& args);
 
 	std::unique_ptr<wxLocale> m_pLocale;
 

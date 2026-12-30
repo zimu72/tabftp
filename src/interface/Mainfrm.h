@@ -69,6 +69,9 @@ public:
 
 	void ProcessCommandLine();
 
+	// Handles a command line forwarded by a second TabFTP instance (single-instance IPC).
+	void HandleForwardedCommandLine(std::vector<std::wstring> const& args);
+
 	void PostInitialize();
 
 	CContextControl* GetContextControl() { return m_pContextControl; }

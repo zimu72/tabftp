@@ -190,15 +190,17 @@ bool CFileZillaApp::OnInit()
 	// Check if another instance is already running
 	m_singleInstanceMutex = std::make_unique<CInterProcessMutex>(MUTEX_SINGLE_INSTANCE, false);
 	if (m_singleInstanceMutex->TryLock() != 1) {
-		// Another instance is running, need to pass command line args
-		// Send command line to existing instance and exit this process
-		SendCommandLineToExistingInstance();
-		// Always return false to exit this process - the existing instance will handle the command
-		return false;
+		// Another instance is running: forward our command line and exit.
+		if (SendCommandLineToExistingInstance()) {
+			return false;
+		}
+		// The running instance could not be reached (for example its IPC port was
+		// taken by an unrelated program). Fall back to starting a second instance
+		// instead of silently exiting with no window at all.
+		m_singleInstanceMutex.reset();
+		StartIPCServer();
 	}
-
-	// Start IPC server to receive command line args from new instances
-	if (!StartIPCServer()) {
+	else if (!StartIPCServer()) {
 		return false;
 	}
 
@@ -583,21 +585,60 @@ std::wstring CFileZillaApp::GetSettingsFile(std::wstring const& name) const
 	return options_->get_string(OPTION_DEFAULT_SETTINGSDIR) + name + _T(".xml");
 }
 
-// IPC server implementation to receive command line args from new instances
+// ---------------------------------------------------------------------------
+// Single-instance IPC: forwards the command line of a newly started instance to
+// the already running one. Bound to loopback only. Framing is a 4-byte
+// little-endian payload length followed by NUL-separated UTF-8 argv entries;
+// an empty payload asks the existing instance to just raise its window.
+// ---------------------------------------------------------------------------
+
+namespace {
+constexpr unsigned short kIpcPort = 14148;
+constexpr size_t kIpcMaxPayload = 256 * 1024;
+constexpr unsigned int kIpcTimeoutSeconds = 2;
+
+std::string EncodeIpcCommandLine(int argc, wxChar** argv)
+{
+	std::string payload;
+	for (int i = 1; i < argc; ++i) {
+		payload += fz::to_utf8(std::wstring(argv[i]));
+		payload.push_back('\0');
+	}
+	return payload;
+}
+
+std::vector<std::wstring> DecodeIpcCommandLine(std::string const& payload)
+{
+	std::vector<std::wstring> args;
+	size_t start = 0;
+	while (start < payload.size()) {
+		size_t end = payload.find('\0', start);
+		if (end == std::string::npos) {
+			end = payload.size();
+		}
+		if (end > start) {
+			args.push_back(fz::to_wstring_from_utf8(payload.substr(start, end - start)));
+		}
+		start = end + 1;
+	}
+	return args;
+}
+}
+
 bool CFileZillaApp::StartIPCServer()
 {
-	// Use localhost and port 14148 (TabFTP default admin port)
 	wxIPV4address addr;
-	addr.Hostname(_T("localhost"));
-	addr.Service(14148);
+	addr.Hostname(_T("127.0.0.1"));
+	addr.Service(kIpcPort);
 
-	// Create socket server
 	m_ipcServer = std::make_unique<wxSocketServer>(addr);
 	if (!m_ipcServer->Ok()) {
-		return false;
+		// Port unavailable (usually an unrelated program). Keep running: the
+		// single-instance mutex still works, only command forwarding is disabled.
+		m_ipcServer.reset();
+		return true;
 	}
 
-	// Set the socket to notify us of connections
 	m_ipcServer->SetEventHandler(static_cast<wxEvtHandler&>(*this));
 	m_ipcServer->SetNotify(wxSOCKET_CONNECTION_FLAG);
 	m_ipcServer->Notify(true);
@@ -614,183 +655,108 @@ void CFileZillaApp::StopIPCServer()
 	}
 }
 
-// Send command line args to existing instance via socket
 bool CFileZillaApp::SendCommandLineToExistingInstance()
 {
-	// Connect to existing instance's socket server
 	wxIPV4address addr;
-	addr.Hostname(_T("localhost"));
-	addr.Service(14148);
+	addr.Hostname(_T("127.0.0.1"));
+	addr.Service(kIpcPort);
 
 	wxSocketClient client;
-	client.Connect(addr, false);
-	// Reduce timeout to 200ms for faster startup - local IPC should be very fast
-	if (!client.WaitOnConnect(0, 200)) {
+	client.SetTimeout(kIpcTimeoutSeconds);
+	if (!client.Connect(addr, false)) {
+		return false;
+	}
+	if (!client.WaitOnConnect(kIpcTimeoutSeconds, 0)) {
+		client.Close();
 		return false;
 	}
 
-	// Serialize command line args as UTF-8
-	wxString cmdline;
-	for (int i = 0; i < argc; i++) {
-		if (i > 0) {
-			cmdline += _T(" ");
-		}
-		// Quote arguments containing spaces
-		wxString arg = argv[i];
-		if (arg.Find(_T(' ')) != -1) {
-			cmdline += _T('"') + arg + _T('"');
-		}
-		else {
-			cmdline += arg;
+	std::string const payload = EncodeIpcCommandLine(argc, argv);
+	unsigned char const header[4] = {
+		static_cast<unsigned char>(payload.size() & 0xff),
+		static_cast<unsigned char>((payload.size() >> 8) & 0xff),
+		static_cast<unsigned char>((payload.size() >> 16) & 0xff),
+		static_cast<unsigned char>((payload.size() >> 24) & 0xff),
+	};
+
+	client.SetFlags(wxSOCKET_BLOCK | wxSOCKET_WAITALL);
+	client.Write(header, sizeof(header));
+	if (client.LastCount() != sizeof(header)) {
+		client.Close();
+		return false;
+	}
+	if (!payload.empty()) {
+		client.Write(payload.data(), static_cast<wxUint32>(payload.size()));
+		if (client.LastCount() != payload.size()) {
+			client.Close();
+			return false;
 		}
 	}
-
-	// Convert to UTF-8 for transmission
-	wxScopedCharBuffer utf8_cmdline = cmdline.ToUTF8();
-
-	// Send command line args
-        client.Write(utf8_cmdline.data(), static_cast<unsigned int>(utf8_cmdline.length()));
-        client.Close();
-
+	client.Flush();
+	client.Close();
 	return true;
 }
 
-// Handle socket events (new connections)
-void CFileZillaApp::OnSocketEvent(wxSocketEvent& event)
+void CFileZillaApp::HandleForwardedCommandLine(std::vector<std::wstring> const& args)
 {
-	if (event.GetSocketEvent() == wxSOCKET_CONNECTION) {
-		// Accept the new connection
-		wxSocketBase* client = m_ipcServer->Accept(false);
-		if (client) {
-			// Read command line args from client
-			char buffer[4096];
-			client->Read(buffer, sizeof(buffer) - 1);
-			if (client->LastCount() > 0) {
-				buffer[client->LastCount()] = '\0';
+	CMainFrame* frame = dynamic_cast<CMainFrame*>(GetTopWindow());
+	if (!frame) {
+		return;
+	}
 
-				// Get existing main frame instance
-				CMainFrame* frame = dynamic_cast<CMainFrame*>(GetTopWindow());
-				if (frame) {
-					// Bring the existing instance to the front
-					frame->Raise();
-					
-					// Create a new tab
-					if (frame->GetContextControl()) {
-						frame->GetContextControl()->CreateRemoteTab();
-						
-						// Parse the command line arguments - already in UTF-8
-						wxString cmdline_wx = wxString::FromUTF8(buffer);
-						
-						// Process the command line directly without creating argc/argv
-						// First, get the current context
-						CState* pState = CContextManager::Get()->GetCurrentContext();
-						if (!pState) {
-							// Continue with the rest of the function if no current context
-						}
-						else {
-							// Simple parsing for local directory option
-							wxString local_opt = _T("--local=");
-							size_t local_pos = cmdline_wx.Find(local_opt);
-							if (local_pos != wxString::npos) {
-								local_pos += local_opt.Length();
-								size_t local_end = cmdline_wx.find(_T(' '), local_pos);
-								wxString local_path;
-								if (local_end != wxString::npos) {
-									local_path = cmdline_wx.Mid(local_pos, local_end - local_pos);
-								} else {
-									local_path = cmdline_wx.Mid(local_pos);
-								}
-								// Remove quotes if present
-								if (local_path.StartsWith(_T('"')) && local_path.EndsWith(_T('"'))) {
-									local_path = local_path.Mid(1, local_path.Length() - 2);
-								}
-								if (wxDir::Exists(local_path)) {
-									pState->SetLocalDir(local_path.ToStdWstring());
-								}
-							}
-						}
-						
-						// Simple parsing for site option
-						wxString site_opt = _T("--site=");
-						size_t site_pos = cmdline_wx.Find(site_opt);
-						if (site_pos != wxString::npos) {
-							site_pos += site_opt.Length();
-							size_t site_end = cmdline_wx.find(_T(' '), site_pos);
-							wxString site_path;
-							if (site_end != wxString::npos) {
-								site_path = cmdline_wx.Mid(site_pos, site_end - site_pos);
-							} else {
-								site_path = cmdline_wx.Mid(site_pos);
-							}
-							// Remove quotes if present
-							if (site_path.StartsWith(_T('"')) && site_path.EndsWith(_T('"'))) {
-								site_path = site_path.Mid(1, site_path.Length() - 2);
-							}
-							auto const data = CSiteManager::GetSiteByPath(frame->GetOptions(), site_path.ToStdWstring());
-							if (data.first) {
-								frame->ConnectToSite(*data.first, data.second);
-							}
-						}
-						
-						// Simple parsing for logontype option
-						wxString logontype_opt = _T("--logontype=");
-						size_t logontype_pos = cmdline_wx.Find(logontype_opt);
-						wxString logontype_value;
-						if (logontype_pos != wxString::npos) {
-							logontype_pos += logontype_opt.Length();
-							size_t logontype_end = cmdline_wx.find(_T(' '), logontype_pos);
-							if (logontype_end != wxString::npos) {
-								logontype_value = cmdline_wx.Mid(logontype_pos, logontype_end - logontype_pos);
-							} else {
-								logontype_value = cmdline_wx.Mid(logontype_pos);
-							}
-						}
-						
-						// Parse URL parameter (last parameter)
-						size_t last_space = cmdline_wx.find_last_of(_T(' '));
-						if (last_space != wxString::npos) {
-							wxString param = cmdline_wx.Mid(last_space + 1);
-							// Check if it's a URL (starts with ftp://, sftp://, etc.)
-							if (param.StartsWith(_T("ftp://")) || param.StartsWith(_T("sftp://")) || 
-								param.StartsWith(_T("ftps://")) || param.StartsWith(_T("file://"))) {
-								// Remove quotes if present
-								if (param.StartsWith(_T('"')) && param.EndsWith(_T('"'))) {
-									param = param.Mid(1, param.Length() - 2);
-								}
-								
-								Site site_data;
-								if (logontype_value == _T("ask")) {
-									site_data.SetLogonType(LogonType::ask);
-								} else if (logontype_value == _T("interactive")) {
-									site_data.SetLogonType(LogonType::interactive);
-								}
-								
-								CServerPath path;
-								std::wstring error;
-								if (site_data.ParseUrl(param.ToStdWstring(), 0, std::wstring(), std::wstring(), error, path)) {
-									if (frame->GetOptions().get_int(OPTION_DEFAULT_KIOSKMODE) && 
-										site_data.credentials.logonType_ == LogonType::normal) {
-										site_data.SetLogonType(LogonType::ask);
-										CLoginManager::Get().RememberPassword(site_data);
-									}
-									
-									Bookmark bm;
-									bm.m_remoteDir = path;
-									frame->ConnectToSite(site_data, bm);
-								}
-							}
-						}
-					}
-				}
-			}
+	if (frame->IsIconized()) {
+		frame->Iconize(false);
+	}
+	frame->Show();
+	frame->Raise();
+	frame->RequestUserAttention(wxUSER_ATTENTION_INFO);
 
-			client->Close();
-			delete client;
-		}
+	// A forwarded command line with arguments opens a new tab in the running
+	// instance; a bare relaunch (no arguments) only raises the window.
+	if (!args.empty()) {
+		frame->HandleForwardedCommandLine(args);
 	}
 }
 
+void CFileZillaApp::OnSocketEvent(wxSocketEvent& event)
+{
+	if (event.GetSocketEvent() != wxSOCKET_CONNECTION || !m_ipcServer) {
+		return;
+	}
 
+	wxSocketBase* client = m_ipcServer->Accept(false);
+	if (!client) {
+		return;
+	}
+
+	// The payload comes from a local process and is only a few bytes, so a short
+	// blocking read with a timeout is safe and avoids partial-frame handling.
+	client->SetTimeout(kIpcTimeoutSeconds);
+	client->SetFlags(wxSOCKET_BLOCK | wxSOCKET_WAITALL);
+
+	unsigned char header[4] = {};
+	client->Read(header, sizeof(header));
+	if (client->LastCount() == sizeof(header)) {
+		uint32_t const len = uint32_t(header[0])
+			| (uint32_t(header[1]) << 8)
+			| (uint32_t(header[2]) << 16)
+			| (uint32_t(header[3]) << 24);
+		if (len <= kIpcMaxPayload) {
+			std::string payload(len, '\0');
+			bool ok = true;
+			if (len > 0) {
+				client->Read(&payload[0], len);
+				ok = static_cast<size_t>(client->LastCount()) == static_cast<size_t>(len);
+			}
+			if (ok) {
+				HandleForwardedCommandLine(DecodeIpcCommandLine(payload));
+			}
+		}
+	}
+
+	client->Close();
+	client->Destroy();
+}
 
 #if defined(__MINGW32__)
 extern "C" {
