@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FileZilla\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2026-01-16 20:13+0800\n"
+"POT-Creation-Date: 2027-01-01 20:28+0800\n"
 "PO-Revision-Date: 2024-11-03 19:36+0200\n"
 "Last-Translator: Igor Chomko <igor.chomko@gmail.com>\n"
 "Language-Team: Igor Chomko <igorchomko@gmail.com>\n"
@@ -52,8 +52,8 @@ msgstr[0] "%d каталог"
 msgstr[1] "%d каталоги"
 msgstr[2] "%d каталогів"
 
-#: ../src/interface/search.cpp:1331 ../src/interface/search.cpp:1740
-#: ../src/interface/RemoteListView.cpp:1538
+#: ../src/interface/RemoteListView.cpp:1538 ../src/interface/search.cpp:1331
+#: ../src/interface/search.cpp:1740
 #, c-format
 msgid "%d directory with its contents"
 msgid_plural "%d directories with their contents"
@@ -61,10 +61,10 @@ msgstr[0] "%d каталог зі своїм вмістом"
 msgstr[1] "%d каталоги зі своїм вмістом"
 msgstr[2] "%d каталогів зі своїм вмістом"
 
-#: ../src/interface/search.cpp:1330 ../src/interface/search.cpp:1739
-#: ../src/interface/filelist_statusbar.cpp:59
-#: ../src/interface/filelist_statusbar.cpp:84
 #: ../src/interface/RemoteListView.cpp:1537
+#: ../src/interface/filelist_statusbar.cpp:59
+#: ../src/interface/filelist_statusbar.cpp:84 ../src/interface/search.cpp:1330
+#: ../src/interface/search.cpp:1739
 #, c-format
 msgid "%d file"
 msgid_plural "%d files"
@@ -160,7 +160,7 @@ msgstr[0] "%s байт"
 msgstr[1] "%s байти"
 msgstr[2] "%s байт"
 
-#: ../src/interface/FileZilla.cpp:488
+#: ../src/interface/FileZilla.cpp:495
 #, c-format
 msgid ""
 "%s could not be found. Without this component of TabFTP, %s will not work.\n"
@@ -216,9 +216,9 @@ msgstr "&ID облікового запису:"
 msgid "&Account:"
 msgstr "&Обліковий запис:"
 
+#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 #: ../src/interface/netconfwizard.cpp:111
 #: ../src/interface/sitemanager_controls.cpp:1309
-#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 msgid "&Active"
 msgstr "&Активний"
 
@@ -289,8 +289,9 @@ msgstr "&Ідентифікатор Ключа Програми:"
 msgid "&Ask your operating system for the external IP address"
 msgstr "&Здійснювати запит в операційної системи щодо завнішньої ІР адреси"
 
-#: ../src/interface/statusbar.cpp:578 ../src/interface/menu_bar.cpp:100
+#: ../src/interface/menu_bar.cpp:100
 #: ../src/interface/settings/optionspage_filetype.cpp:48
+#: ../src/interface/statusbar.cpp:578
 msgid "&Auto"
 msgstr "&Автоматичний"
 
@@ -302,8 +303,9 @@ msgstr "&Автовизначення"
 msgid "&Background color:"
 msgstr "&Колір тла:"
 
-#: ../src/interface/statusbar.cpp:580 ../src/interface/menu_bar.cpp:102
+#: ../src/interface/menu_bar.cpp:102
 #: ../src/interface/settings/optionspage_filetype.cpp:52
+#: ../src/interface/statusbar.cpp:580
 msgid "&Binary"
 msgstr "&Бінарний"
 
@@ -321,11 +323,11 @@ msgstr "&Закладки"
 msgid "&Browse"
 msgstr "&Перегляд"
 
-#: ../src/interface/search.cpp:1343 ../src/interface/edithandler.cpp:1792
-#: ../src/interface/bookmarks_dialog.cpp:94
-#: ../src/interface/sitemanager_controls.cpp:1144
 #: ../src/interface/sitemanager_dialog.cpp:277
 #: ../src/interface/settings/optionspage_edit.cpp:71
+#: ../src/interface/search.cpp:1343 ../src/interface/bookmarks_dialog.cpp:94
+#: ../src/interface/edithandler.cpp:1792
+#: ../src/interface/sitemanager_controls.cpp:1144
 msgid "&Browse..."
 msgstr "&Перегляд..."
 
@@ -373,14 +375,14 @@ msgstr "&Копіювати поточне з'єднання до Диспетч
 msgid "&Copy to clipboard"
 msgstr "&Скопіювати до буферу обміну"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "&Create directory"
 msgstr "&Створити каталог"
 
-#: ../src/interface/context_control.cpp:653
+#: ../src/interface/context_control.cpp:666
 msgid "&Create new tab"
 msgstr "&Створити нову вкладку"
 
@@ -404,11 +406,10 @@ msgstr "&Типова дія щодо існуючого файлу..."
 msgid "&Delay between failed login attempts:"
 msgstr "&Затримка між невдалими спробами входу:"
 
+#: ../src/interface/sitemanager_dialog.cpp:334
 #: ../src/interface/LocalTreeView.cpp:1167
 #: ../src/interface/bookmarks_dialog.cpp:333
-#: ../src/interface/filteredit.cpp:100
-#: ../src/interface/sitemanager_dialog.cpp:334
-#: ../src/interface/LocalListView.cpp:891
+#: ../src/interface/filteredit.cpp:100 ../src/interface/LocalListView.cpp:891
 msgid "&Delete"
 msgstr "&Видалити"
 
@@ -510,8 +511,8 @@ msgstr "&Редагувати"
 msgid "&Edit filter rules..."
 msgstr "&Редагувати правила фільтрування..."
 
-#: ../src/interface/statusbar.cpp:568 ../src/interface/menu_bar.cpp:71
-#: ../src/interface/menu_bar.cpp:110 ../src/interface/Mainfrm.cpp:2630
+#: ../src/interface/menu_bar.cpp:71 ../src/interface/menu_bar.cpp:110
+#: ../src/interface/statusbar.cpp:568 ../src/interface/Mainfrm.cpp:2630
 msgid "&Enable"
 msgstr "&Розблокувати"
 
@@ -519,8 +520,8 @@ msgstr "&Розблокувати"
 msgid "&Enable compression"
 msgstr "&Увімкнути стиснення даних"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:73
 #: ../src/interface/speedlimits_dialog.cpp:56
+#: ../src/interface/settings/optionspage_transfer.cpp:73
 msgid "&Enable speed limits"
 msgstr "&Увімкнути обмеження швидкості"
 
@@ -544,8 +545,8 @@ msgstr "&Виконати"
 msgid "&Export Site Manager entries"
 msgstr "&Експорт записів Диспетчера Сайтів"
 
-#: ../src/interface/menu_bar.cpp:39
 #: ../src/interface/sitemanager_dialog.cpp:1919
+#: ../src/interface/menu_bar.cpp:39
 msgid "&Export..."
 msgstr "&Експорт..."
 
@@ -639,8 +640,8 @@ msgstr "&HTTP/1.1 використовує метод CONNECT"
 msgid "&Help"
 msgstr "&Допомога"
 
-#: ../src/interface/menu_bar.cpp:76 ../src/interface/Mainfrm.cpp:2637
-#: ../src/interface/search.cpp:698
+#: ../src/interface/menu_bar.cpp:76 ../src/interface/search.cpp:698
+#: ../src/interface/Mainfrm.cpp:2637
 msgid "&Hide identical files"
 msgstr "&Приховати подібні файли"
 
@@ -708,8 +709,8 @@ msgstr "&Обмежити кількість одночасних з'єднан�
 msgid "&Local directory tree"
 msgstr "&Локальне дерево каталогів"
 
-#: ../src/interface/bookmarks_dialog.cpp:87
 #: ../src/interface/sitemanager_dialog.cpp:271
+#: ../src/interface/bookmarks_dialog.cpp:87
 msgid "&Local directory:"
 msgstr "&Локальний каталог:"
 
@@ -785,14 +786,14 @@ msgstr "&Доступна нова версія!"
 msgid "&Next >"
 msgstr "&Далі>"
 
-#: ../src/interface/edithandler.cpp:834 ../src/interface/edithandler.cpp:1215
-#: ../src/interface/dialogex.cpp:325
+#: ../src/interface/dialogex.cpp:325 ../src/interface/edithandler.cpp:834
+#: ../src/interface/edithandler.cpp:1215
 msgid "&No"
 msgstr "&Ні"
 
-#: ../src/interface/QueueView.cpp:1822
 #: ../src/interface/settings/optionspage_proxy.cpp:48
 #: ../src/interface/settings/optionspage_ftpproxy.cpp:49
+#: ../src/interface/QueueView.cpp:1822
 msgid "&None"
 msgstr "&Жодного"
 
@@ -804,22 +805,21 @@ msgstr "&Звичайний"
 msgid "&Numeric value:"
 msgstr "&Числове значення:"
 
+#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/inputdialog.cpp:27
+#: ../src/interface/verifyhostkeydialog.cpp:73
+#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/manual_transfer.cpp:179
+#: ../src/interface/osx_sandbox_userdirs.cpp:311
+#: ../src/interface/asksavepassworddialog.cpp:65
 #: ../src/interface/verifycertdialog.cpp:636
 #: ../src/interface/verifycertdialog.cpp:706
-#: ../src/interface/asksavepassworddialog.cpp:65
-#: ../src/interface/inputdialog.cpp:27
-#: ../src/interface/bookmarks_dialog.cpp:338
-#: ../src/interface/clearprivatedata.cpp:52
-#: ../src/interface/verifyhostkeydialog.cpp:73
-#: ../src/interface/manual_transfer.cpp:179
-#: ../src/interface/chmoddialog.cpp:155
-#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/bookmarks_dialog.cpp:338 ../src/interface/dialogex.cpp:313
 #: ../src/interface/loginmanager.cpp:71 ../src/interface/loginmanager.cpp:237
-#: ../src/interface/loginmanager.cpp:348 ../src/interface/dialogex.cpp:313
-#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/loginmanager.cpp:348 ../src/interface/chmoddialog.cpp:155
 #: ../src/interface/fileexistsdlg.cpp:100
-#: ../src/interface/osx_sandbox_userdirs.cpp:311
-#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/clearprivatedata.cpp:52
 msgid "&OK"
 msgstr "&ДОБРЕ"
 
@@ -898,8 +898,8 @@ msgstr ""
 msgid "&Remember password until TabFTP is closed"
 msgstr ""
 
-#: ../src/interface/bookmarks_dialog.cpp:98
 #: ../src/interface/sitemanager_dialog.cpp:279
+#: ../src/interface/bookmarks_dialog.cpp:98
 msgid "&Remote directory:"
 msgstr "&Віддалений каталог:"
 
@@ -919,17 +919,17 @@ msgstr "&Забрати"
 msgid "&Remove key"
 msgstr "&Вилучити ключ"
 
-#: ../src/interface/QueueView.cpp:1809
 #: ../src/interface/osx_sandbox_userdirs.cpp:306
+#: ../src/interface/QueueView.cpp:1809
 msgid "&Remove selected"
 msgstr "&Забрати вибране"
 
-#: ../src/interface/LocalTreeView.cpp:1168
-#: ../src/interface/bookmarks_dialog.cpp:332
-#: ../src/interface/filteredit.cpp:101 ../src/interface/RemoteListView.cpp:1183
-#: ../src/interface/RemoteTreeView.cpp:910
 #: ../src/interface/sitemanager_dialog.cpp:333
-#: ../src/interface/LocalListView.cpp:892
+#: ../src/interface/RemoteListView.cpp:1183
+#: ../src/interface/LocalTreeView.cpp:1168
+#: ../src/interface/RemoteTreeView.cpp:910
+#: ../src/interface/bookmarks_dialog.cpp:332
+#: ../src/interface/filteredit.cpp:101 ../src/interface/LocalListView.cpp:892
 msgid "&Rename"
 msgstr "&Перейменувати"
 
@@ -1179,7 +1179,7 @@ msgstr "&Версія 3"
 msgid "&View"
 msgstr "&Вигляд"
 
-#: ../src/interface/search.cpp:1274 ../src/interface/RemoteListView.cpp:1173
+#: ../src/interface/RemoteListView.cpp:1173 ../src/interface/search.cpp:1274
 msgid "&View/Edit"
 msgstr "&Перегляд/Редагування"
 
@@ -1197,8 +1197,8 @@ msgstr "&При перевірці наявних оновлень, переві
 msgid "&Write"
 msgstr "&Писати"
 
-#: ../src/interface/edithandler.cpp:831 ../src/interface/edithandler.cpp:1212
-#: ../src/interface/dialogex.cpp:321
+#: ../src/interface/dialogex.cpp:321 ../src/interface/edithandler.cpp:831
+#: ../src/interface/edithandler.cpp:1212
 msgid "&Yes"
 msgstr "&Так"
 
@@ -1279,10 +1279,10 @@ msgstr "(наприклад: %H-%M-%S)"
 msgid "(example: %Y-%m-%d)"
 msgstr "(приклад: %Y-%m-%d)"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:84
-#: ../src/interface/settings/optionspage_transfer.cpp:92
 #: ../src/interface/speedlimits_dialog.cpp:68
 #: ../src/interface/speedlimits_dialog.cpp:72
+#: ../src/interface/settings/optionspage_transfer.cpp:84
+#: ../src/interface/settings/optionspage_transfer.cpp:92
 #, c-format
 msgid "(in %s/s)"
 msgstr "(в %s/s)"
@@ -1397,8 +1397,8 @@ msgstr "Закладка з вказаним іменем вже існує. В�
 msgid "A default editor needs to be set."
 msgstr "Потрібно встановити типовий редактор."
 
-#: ../src/interface/state.cpp:919 ../src/interface/RemoteListView.cpp:272
-#: ../src/interface/RemoteTreeView.cpp:115
+#: ../src/interface/RemoteListView.cpp:272
+#: ../src/interface/RemoteTreeView.cpp:115 ../src/interface/state.cpp:919
 msgid "A directory cannot be dragged into one of its subdirectories."
 msgstr "Каталог неможливо перетягнути до одного з його підкаталогів."
 
@@ -1424,7 +1424,7 @@ msgstr ""
 "Файл з таким іменем знаходиться у процесі редагування. Закрийте його і "
 "повторіить спробу."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid ""
 "A local filename could not be decoded.\n"
 "Please make sure the LC_CTYPE (or LC_ALL) environment variable is set "
@@ -1438,8 +1438,8 @@ msgstr ""
 "Якщо ви не полагодите цієї проблеми,файли будуть відсутні у списках файлів.\n"
 "Більше попереджень упродовж цього з'єднання не буде."
 
-#: ../src/interface/asksavepassworddialog.cpp:61
 #: ../src/interface/settings/optionspage_passwords.cpp:60
+#: ../src/interface/asksavepassworddialog.cpp:61
 msgid ""
 "A lost master password cannot be recovered! Please thoroughly memorize your "
 "password."
@@ -1476,8 +1476,9 @@ msgstr ""
 "Виконується віддалений процес і синхронну навігацію увімкнено.\n"
 "Вимкнути синхронізовану навігацію і продовжити змінювати локальний каталог?"
 
-#: ../src/interface/statusbar.cpp:579 ../src/interface/menu_bar.cpp:101
+#: ../src/interface/menu_bar.cpp:101
 #: ../src/interface/settings/optionspage_filetype.cpp:50
+#: ../src/interface/statusbar.cpp:579
 msgid "A&SCII"
 msgstr "A&SCII"
 
@@ -1866,8 +1867,8 @@ msgstr "Панель оголошень"
 msgid "Blue"
 msgstr "Синій"
 
-#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 #: ../src/interface/sitemanager_dialog.cpp:388
+#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 msgid "Bookmark"
 msgstr "Закладка"
 
@@ -1914,12 +1915,12 @@ msgstr "О&чистити усе"
 msgid "C&omparative search"
 msgstr "По&рівняльний пошук"
 
-#: ../src/interface/search.cpp:1282 ../src/interface/RemoteListView.cpp:1184
+#: ../src/interface/RemoteListView.cpp:1184 ../src/interface/search.cpp:1282
 #: ../src/interface/RemoteTreeView.cpp:911
 msgid "C&opy URL(s) to clipboard"
 msgstr "К&опіювати адресу(-и) до буферу обміну"
 
-#: ../src/interface/search.cpp:1278 ../src/interface/RemoteListView.cpp:1185
+#: ../src/interface/RemoteListView.cpp:1185 ../src/interface/search.cpp:1278
 #: ../src/interface/RemoteTreeView.cpp:912
 msgid "C&opy URL(s) with password to clipboard"
 msgstr "К&опіювати адресу(-и) URL з паролем до буферу обміну"
@@ -1944,26 +1945,26 @@ msgstr "Характеристики ЦП:"
 msgid "Calculating timezone offset of server..."
 msgstr "Обчислення зсуву часового поясу відносно сервера..."
 
+#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/sitemanager_dialog.cpp:349
+#: ../src/interface/inputdialog.cpp:31
+#: ../src/interface/verifyhostkeydialog.cpp:77
+#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/manual_transfer.cpp:184
+#: ../src/interface/osx_sandbox_userdirs.cpp:315
+#: ../src/interface/settings/settingsdialog.cpp:75
+#: ../src/interface/asksavepassworddialog.cpp:69
 #: ../src/interface/verifycertdialog.cpp:393
 #: ../src/interface/verifycertdialog.cpp:643
 #: ../src/interface/verifycertdialog.cpp:713
-#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
-#: ../src/interface/asksavepassworddialog.cpp:69
-#: ../src/interface/inputdialog.cpp:31
-#: ../src/interface/bookmarks_dialog.cpp:342
-#: ../src/interface/clearprivatedata.cpp:56 ../src/interface/listctrlex.cpp:745
-#: ../src/interface/verifyhostkeydialog.cpp:77
-#: ../src/interface/manual_transfer.cpp:184
-#: ../src/interface/chmoddialog.cpp:160 ../src/interface/filteredit.cpp:143
-#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/bookmarks_dialog.cpp:342 ../src/interface/dialogex.cpp:317
 #: ../src/interface/loginmanager.cpp:75 ../src/interface/loginmanager.cpp:241
-#: ../src/interface/loginmanager.cpp:353 ../src/interface/dialogex.cpp:317
-#: ../src/interface/sitemanager_dialog.cpp:349
-#: ../src/interface/settings/settingsdialog.cpp:75
-#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/loginmanager.cpp:353 ../src/interface/chmoddialog.cpp:160
+#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
+#: ../src/interface/listctrlex.cpp:745 ../src/interface/filteredit.cpp:143
 #: ../src/interface/fileexistsdlg.cpp:104
-#: ../src/interface/osx_sandbox_userdirs.cpp:315
-#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/clearprivatedata.cpp:56
 msgid "Cancel"
 msgstr "Скасувати"
 
@@ -1991,7 +1992,7 @@ msgid ""
 msgstr ""
 "Неможливо змінити каталог, виконується операція синхронізованого перегляду."
 
-#: ../src/interface/context_control.cpp:468
+#: ../src/interface/context_control.cpp:481
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1999,7 +2000,7 @@ msgstr ""
 "Неможливо закрити вкладку під час роботи.\n"
 "Скасувати поточну операцію і закрити вкладку?"
 
-#: ../src/interface/context_control.cpp:600
+#: ../src/interface/context_control.cpp:613
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2040,8 +2041,8 @@ msgstr ""
 msgid "Cannot load key file"
 msgstr "Неможливо завантажити файл ключа"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Cannot rename entry"
 msgstr "Неможливо перейменувати компонент"
 
@@ -2121,7 +2122,7 @@ msgstr "Змінити атрибути"
 msgid "Change the file permissions."
 msgstr "Змінити дозволи для файлу."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid "Character encoding issue"
 msgstr "Подача кодування символів"
 
@@ -2191,9 +2192,9 @@ msgstr "Вибрати файл ключа"
 msgid "Choose the default local directory"
 msgstr "Виберіть типовий локальний каталог"
 
+#: ../src/interface/sitemanager_dialog.cpp:1987
 #: ../src/interface/bookmarks_dialog.cpp:195
 #: ../src/interface/bookmarks_dialog.cpp:487
-#: ../src/interface/sitemanager_dialog.cpp:1987
 msgid "Choose the local directory"
 msgstr "Вибрати локальний каталог"
 
@@ -2201,7 +2202,7 @@ msgstr "Вибрати локальний каталог"
 msgid "Cipher:"
 msgstr "Шифр:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:655
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
 msgid "Cl&ose tab"
 msgstr "За&крити вкладку"
 
@@ -2283,10 +2284,10 @@ msgstr "Встановлення стовпців"
 msgid "Command and its arguments need to be properly quoted."
 msgstr "Для команди та її параметрів потрібне правильне лапкування."
 
-#: ../src/interface/fzputtygen_interface.cpp:218
-#: ../src/interface/fzputtygen_interface.cpp:242
 #: ../src/interface/storj_key_interface.cpp:89
 #: ../src/interface/storj_key_interface.cpp:113
+#: ../src/interface/fzputtygen_interface.cpp:218
+#: ../src/interface/fzputtygen_interface.cpp:242
 msgid "Command failed"
 msgstr "Невдала команда"
 
@@ -2393,10 +2394,10 @@ msgstr ""
 msgid "Confirm deletion"
 msgstr "Підтвердити видалення"
 
-#: ../src/interface/file_utils.cpp:375 ../src/interface/search.cpp:1695
-#: ../src/interface/search.cpp:2110 ../src/interface/edithandler.cpp:1102
-#: ../src/interface/RemoteListView.cpp:1542
+#: ../src/interface/RemoteListView.cpp:1542 ../src/interface/search.cpp:1695
+#: ../src/interface/search.cpp:2110 ../src/interface/file_utils.cpp:375
 #: ../src/interface/RemoteTreeView.cpp:1092
+#: ../src/interface/edithandler.cpp:1102
 #: ../src/interface/LocalListView.cpp:2040
 msgid "Confirmation needed"
 msgstr "Необхідне підтвердження"
@@ -2436,13 +2437,13 @@ msgstr "Під'єднання"
 msgid "Connecting to %s"
 msgstr "Під'єднання до %s"
 
-#: ../src/engine/ftp/logon.cpp:104 ../src/engine/controlsocket.cpp:878
+#: ../src/engine/controlsocket.cpp:878 ../src/engine/ftp/logon.cpp:104
 #, c-format
 msgid "Connecting to %s through %s proxy"
 msgstr "Під'єднання до %s через проксі %s"
 
-#: ../src/engine/sftp/connect.cpp:40 ../src/engine/storj/connect.cpp:33
-#: ../src/engine/controlsocket.cpp:818
+#: ../src/engine/controlsocket.cpp:818 ../src/engine/sftp/connect.cpp:40
+#: ../src/engine/storj/connect.cpp:33
 #, c-format
 msgid "Connecting to %s..."
 msgstr "Під'єднання до %s..."
@@ -2466,7 +2467,7 @@ msgstr ""
 msgid "Connection attempt failed with \"%s\"."
 msgstr "Невдала спроба під'єднання з \"%s\"."
 
-#: ../src/engine/engineprivate.cpp:723 ../src/engine/controlsocket.cpp:177
+#: ../src/engine/controlsocket.cpp:177 ../src/engine/engineprivate.cpp:723
 msgid "Connection attempt interrupted by user"
 msgstr "Спробу під'єднання перервано користувачем"
 
@@ -2599,7 +2600,7 @@ msgstr "Неможливо сконвертувати команду до сер
 msgid "Could not convert private key"
 msgstr "Неможливо сконвертувати приватний ключ"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
 msgid "Could not copy URLs"
 msgstr "Неможливо скопіювати адреси"
@@ -2657,7 +2658,7 @@ msgstr ""
 msgid "Could not establish connection to server"
 msgstr "Неможливо встановити з'єднання з сервером"
 
-#: ../src/interface/FileZilla.cpp:343
+#: ../src/interface/FileZilla.cpp:350
 msgid ""
 "Could not find the resource files for TabFTP, closing TabFTP.\n"
 "You can specify the data directory of TabFTP by setting the FZ_DATADIR "
@@ -2668,8 +2669,8 @@ msgstr ""
 msgid "Could not generate custom login sequence."
 msgstr "Неможливо згенерувати настроювану послідовність входу."
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Could not generate key"
 msgstr "Неможливо згенерувати ключ"
 
@@ -2780,9 +2781,9 @@ msgstr "Неможливо отримати розмір '%s'"
 msgid "Could not open '%s'"
 msgstr "Неможливо відкрити '%s'"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
-#: ../src/interface/aboutdialog.cpp:222
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
+#: ../src/interface/aboutdialog.cpp:222
 msgid "Could not open clipboard"
 msgstr "Неможливо відкрити буфер обміну"
 
@@ -2836,8 +2837,8 @@ msgstr "Неможливо надіслати команду до fzstorj."
 msgid "Could not start transfer"
 msgstr "Неможливо розпочати передачу"
 
-#: ../src/interface/sitemanager.cpp:329
 #: ../src/interface/sitemanager_dialog.cpp:799
+#: ../src/interface/sitemanager.cpp:329
 #, c-format
 msgid ""
 "Could not write \"%s\", any changes to the Site Manager could not be saved: "
@@ -2856,14 +2857,14 @@ msgstr "Неможливо записати \"%s\", дану закладку д
 msgid "Could not write \"%s\", the global bookmarks could no be saved: %s"
 msgstr "Неможливо записати \"%s\"; глобальні закладки зберегти неможливо: %s"
 
-#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #: ../src/interface/sitemanager_dialog.cpp:1970
+#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #, c-format
 msgid "Could not write \"%s\", the selected sites could not be exported: %s"
 msgstr "Неможливо записати \"%s\"; обрані сайти експортувати неможливо : %s"
 
-#: ../src/interface/verifycertdialog.cpp:29
 #: ../src/interface/xmlfunctions.cpp:16 ../src/interface/Options.cpp:185
+#: ../src/interface/verifycertdialog.cpp:29
 #, c-format
 msgid "Could not write \"%s\":"
 msgstr "Неможливо писати \"%s\":"
@@ -2898,15 +2899,15 @@ msgstr "Створити &відсутній локальний каталог �
 msgid "Create &missing remote directory and enter it"
 msgstr "Створити &відсутній віддалений каталог і увійти до нього"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "Create a new subdirectory in the current directory"
 msgstr "Створити новий підкаталог в поточному каталозі"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create a new subdirectory in the current directory and change into it"
@@ -2916,15 +2917,15 @@ msgstr "Створити новий підкаталог в поточному �
 msgid "Create a new, empty file in the current directory"
 msgstr "Створити новий, порожній файл в поточному каталозі"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create director&y and enter it"
 msgstr "Створити катало&г і увійти до нього"
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Create directory"
@@ -2938,8 +2939,8 @@ msgstr "Створити порожній файл"
 msgid "Creating directory"
 msgstr "Створення каталогу"
 
-#: ../src/engine/sftp/mkd.cpp:35 ../src/engine/storj/mkd.cpp:25
-#: ../src/engine/ftp/mkd.cpp:37
+#: ../src/engine/ftp/mkd.cpp:37 ../src/engine/sftp/mkd.cpp:35
+#: ../src/engine/storj/mkd.cpp:25
 #, c-format
 msgid "Creating directory '%s'..."
 msgstr "Створення каталогу '%s'..."
@@ -3042,9 +3043,8 @@ msgstr ""
 msgid "D&efault"
 msgstr "Ти&повий"
 
-#: ../src/interface/search.cpp:1264 ../src/interface/search.cpp:1275
-#: ../src/interface/RemoteListView.cpp:1182
-#: ../src/interface/RemoteTreeView.cpp:909
+#: ../src/interface/RemoteListView.cpp:1182 ../src/interface/search.cpp:1264
+#: ../src/interface/search.cpp:1275 ../src/interface/RemoteTreeView.cpp:909
 msgid "D&elete"
 msgstr "Ви&далити"
 
@@ -3056,8 +3056,8 @@ msgstr "П&орівняння каталогів"
 msgid "D&isable all"
 msgstr "Вим&кнути все"
 
-#: ../src/interface/asksavepassworddialog.cpp:44
 #: ../src/interface/settings/optionspage_passwords.cpp:45
+#: ../src/interface/asksavepassworddialog.cpp:44
 msgid "D&o not save passwords"
 msgstr "Н&е зберігати паролі"
 
@@ -3148,8 +3148,8 @@ msgstr "Типовий режим передач:"
 msgid "Default transfer type:"
 msgstr "Типовий тип передачі:"
 
-#: ../src/interface/netconfwizard.cpp:159
 #: ../src/interface/settings/optionspage_connection_active.cpp:87
+#: ../src/interface/netconfwizard.cpp:159
 msgid "Default: http://ip.tabftp.org/ip.php"
 msgstr "Типова: http://ip.tabftp.org/ip.php"
 
@@ -3210,12 +3210,12 @@ msgstr "Видалення символічного посилання"
 msgid "Desktop"
 msgstr "Робочий стіл"
 
-#: ../src/interface/verifycertdialog.cpp:327
 #: ../src/interface/verifyhostkeydialog.cpp:58
+#: ../src/interface/verifycertdialog.cpp:327
 msgid "Details"
 msgstr "Подробиці"
 
-#: ../src/interface/sitemanager_dialog.cpp:724 ../src/interface/import.cpp:92
+#: ../src/interface/import.cpp:92 ../src/interface/sitemanager_dialog.cpp:724
 msgid "Detected newer version of TabFTP"
 msgstr ""
 
@@ -3235,12 +3235,12 @@ msgstr "Каталог"
 msgid "Directory access permissions"
 msgstr "Дозволи доступу до каталогу"
 
-#: ../src/interface/Mainfrm.cpp:2580 ../src/interface/Mainfrm.cpp:2601
-#: ../src/interface/filelistctrl.cpp:495 ../src/interface/view.cpp:116
-#: ../src/interface/toolbar.cpp:112
-#: ../src/interface/sitemanager_controls.cpp:1161
 #: ../src/interface/sitemanager_dialog.cpp:283
 #: ../src/interface/settings/optionspage_filelists.cpp:64
+#: ../src/interface/view.cpp:116 ../src/interface/Mainfrm.cpp:2580
+#: ../src/interface/Mainfrm.cpp:2601 ../src/interface/filelistctrl.cpp:495
+#: ../src/interface/toolbar.cpp:112
+#: ../src/interface/sitemanager_controls.cpp:1161
 msgid "Directory comparison"
 msgstr "Порівняння каталогів"
 
@@ -3292,9 +3292,9 @@ msgstr ""
 msgid "Disconnect from server"
 msgstr "Від'єднати від сервера"
 
-#: ../src/interface/queue.cpp:398 ../src/engine/ftp/ftpcontrolsocket.cpp:67
-#: ../src/engine/controlsocket.cpp:54 ../src/engine/controlsocket.cpp:739
-#: ../src/engine/controlsocket.cpp:838
+#: ../src/interface/queue.cpp:398 ../src/engine/controlsocket.cpp:54
+#: ../src/engine/controlsocket.cpp:739 ../src/engine/controlsocket.cpp:838
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:67
 msgid "Disconnected from server"
 msgstr "Від'єднано від сервера"
 
@@ -3380,8 +3380,8 @@ msgstr "Дія при подвійному клацанні"
 msgid "Download"
 msgstr "Завантажити"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:78
 #: ../src/interface/speedlimits_dialog.cpp:65
+#: ../src/interface/settings/optionspage_transfer.cpp:78
 msgid "Download &limit:"
 msgstr "Обмеження &завантаження:"
 
@@ -3425,16 +3425,16 @@ msgstr "Завантаження %s"
 msgid "Downloading update..."
 msgstr "Завантаження оновлення..."
 
-#: ../src/interface/LocalTreeView.cpp:118 ../src/interface/QueueView.cpp:104
 #: ../src/interface/RemoteListView.cpp:120
-#: ../src/interface/RemoteTreeView.cpp:91
+#: ../src/interface/LocalTreeView.cpp:118
+#: ../src/interface/RemoteTreeView.cpp:91 ../src/interface/QueueView.cpp:104
 #: ../src/interface/LocalListView.cpp:122
 msgid ""
 "Drag&drop between different instances of TabFTP has not been implemented yet."
 msgstr ""
 
-#: ../src/interface/LocalTreeView.cpp:143 ../src/interface/QueueView.cpp:118
-#: ../src/interface/RemoteTreeView.cpp:96
+#: ../src/interface/LocalTreeView.cpp:143
+#: ../src/interface/RemoteTreeView.cpp:96 ../src/interface/QueueView.cpp:118
 #: ../src/interface/LocalListView.cpp:146
 msgid "Drag&drop between different servers has not been implemented yet."
 msgstr ""
@@ -3466,8 +3466,8 @@ msgstr "Ви&конати"
 msgid "E&xit"
 msgstr "Ви&йти"
 
-#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 #: ../src/interface/queueview_successful.cpp:34
+#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 msgid "E&xport..."
 msgstr "Е&кспорт..."
 
@@ -3687,8 +3687,8 @@ msgstr "Введений файл буде передано як ASCII"
 msgid "Entered file would transfer as binary"
 msgstr "Введений файл буде переданий як двійковий"
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Error"
 msgstr "Помилка"
 
@@ -3709,21 +3709,22 @@ msgstr "Помилка імпорту"
 msgid "Error loading queue"
 msgstr "Помилка завантаження черги"
 
-#: ../src/interface/wrapengine.cpp:970 ../src/interface/sitemanager.cpp:44
-#: ../src/interface/sitemanager.cpp:281 ../src/interface/sitemanager.cpp:358
-#: ../src/interface/sitemanager.cpp:446 ../src/interface/sitemanager.cpp:544
-#: ../src/interface/sitemanager.cpp:600 ../src/interface/search.cpp:1839
-#: ../src/interface/search.cpp:1873 ../src/interface/bookmarks_dialog.cpp:235
+#: ../src/interface/sitemanager_dialog.cpp:717
+#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/sitemanager.cpp:44 ../src/interface/sitemanager.cpp:281
+#: ../src/interface/sitemanager.cpp:358 ../src/interface/sitemanager.cpp:446
+#: ../src/interface/sitemanager.cpp:544 ../src/interface/sitemanager.cpp:600
+#: ../src/interface/osx_sandbox_userdirs.cpp:67
+#: ../src/interface/osx_sandbox_userdirs.cpp:138
+#: ../src/interface/search.cpp:1839 ../src/interface/search.cpp:1873
+#: ../src/interface/wrapengine.cpp:970 ../src/interface/Options.cpp:156
+#: ../src/interface/bookmarks_dialog.cpp:235
 #: ../src/interface/bookmarks_dialog.cpp:397
 #: ../src/interface/bookmarks_dialog.cpp:853
 #: ../src/interface/bookmarks_dialog.cpp:893
-#: ../src/interface/bookmarks_dialog.cpp:946 ../src/interface/Options.cpp:156
-#: ../src/interface/sitemanager_dialog.cpp:717
-#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/bookmarks_dialog.cpp:946
 #: ../src/interface/filter_manager.cpp:527
 #: ../src/interface/filter_manager.cpp:570
-#: ../src/interface/osx_sandbox_userdirs.cpp:67
-#: ../src/interface/osx_sandbox_userdirs.cpp:138
 msgid "Error loading xml file"
 msgstr "Помилка завантаження файлу xml"
 
@@ -3731,21 +3732,20 @@ msgstr "Помилка завантаження файлу xml"
 msgid "Error saving queue"
 msgstr "Помилка збереження черги"
 
-#: ../src/interface/fzputtygen_interface.cpp:182
-#: ../src/interface/fzputtygen_interface.cpp:197
 #: ../src/interface/storj_key_interface.cpp:53
 #: ../src/interface/storj_key_interface.cpp:68
+#: ../src/interface/fzputtygen_interface.cpp:182
+#: ../src/interface/fzputtygen_interface.cpp:197
 msgid "Error starting program"
 msgstr "Помилка запуску програми"
 
-#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
-#: ../src/interface/sitemanager.cpp:480
-#: ../src/interface/verifycertdialog.cpp:30
-#: ../src/interface/bookmarks_dialog.cpp:433
-#: ../src/interface/bookmarks_dialog.cpp:988
-#: ../src/interface/xmlfunctions.cpp:20 ../src/interface/Options.cpp:190
 #: ../src/interface/sitemanager_dialog.cpp:800
 #: ../src/interface/sitemanager_dialog.cpp:1971
+#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
+#: ../src/interface/sitemanager.cpp:480 ../src/interface/xmlfunctions.cpp:20
+#: ../src/interface/Options.cpp:190 ../src/interface/verifycertdialog.cpp:30
+#: ../src/interface/bookmarks_dialog.cpp:433
+#: ../src/interface/bookmarks_dialog.cpp:988
 msgid "Error writing xml file"
 msgstr "Помилка запису файлу xml"
 
@@ -3828,8 +3828,8 @@ msgstr "FTP - Протокол Незахищеної Передачі Файл�
 msgid "FTP Keep-alive"
 msgstr "Перевірка наявності з'єднання підключення надсилання FTP"
 
-#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 #: ../src/interface/settings/settingsdialog.cpp:126
+#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 msgid "FTP Proxy"
 msgstr "Проксі FTP"
 
@@ -4064,8 +4064,8 @@ msgstr "Файл змінився"
 msgid "File lists"
 msgstr "Списки файлів"
 
-#: ../src/interface/edithandler.cpp:1903 ../src/interface/FileZilla.cpp:489
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/FileZilla.cpp:496 ../src/interface/edithandler.cpp:1903
 msgid "File not found"
 msgstr "Файл не знайдено"
 
@@ -4113,15 +4113,15 @@ msgstr "Передачі файлів усе ще виконуються."
 msgid "Filelist status &bars"
 msgstr "Секції статусу списку &файлів"
 
-#: ../src/interface/search.cpp:164 ../src/interface/edithandler.cpp:1391
 #: ../src/interface/RemoteListView.cpp:442
-#: ../src/interface/filter_conditions_dialog.cpp:100
 #: ../src/interface/settings/optionspage_connection_sftp.cpp:85
-#: ../src/interface/LocalListView.cpp:314
+#: ../src/interface/search.cpp:164
+#: ../src/interface/filter_conditions_dialog.cpp:100
+#: ../src/interface/edithandler.cpp:1391 ../src/interface/LocalListView.cpp:314
 msgid "Filename"
 msgstr "Ім'я файлу"
 
-#: ../src/engine/sftp/delete.cpp:16 ../src/engine/ftp/delete.cpp:31
+#: ../src/engine/ftp/delete.cpp:31 ../src/engine/sftp/delete.cpp:16
 #, c-format
 msgid "Filename cannot be constructed for directory %s and filename %s"
 msgstr "Для каталогу %s та імені файлу %s неможливо створити ім'я файлу"
@@ -4134,8 +4134,8 @@ msgstr "Ім'я файлу не дійсне"
 msgid "Filename unchanged"
 msgstr "Ім'я файлу не змінено"
 
-#: ../src/interface/edithandler.cpp:795
 #: ../src/interface/settings/optionspage_logging.cpp:50
+#: ../src/interface/edithandler.cpp:795
 msgid "Filename:"
 msgstr "Ім'я файлу:"
 
@@ -4160,7 +4160,7 @@ msgstr "Файли зараз редагуються"
 msgid "Files matching a filter rule are removed from directory listings."
 msgstr "Файли, що співпадають з фільтром вилучаються із списків каталогу."
 
-#: ../src/interface/search.cpp:166 ../src/interface/RemoteListView.cpp:443
+#: ../src/interface/RemoteListView.cpp:443 ../src/interface/search.cpp:166
 #: ../src/interface/filter_conditions_dialog.cpp:104
 #: ../src/interface/LocalListView.cpp:315
 msgid "Filesize"
@@ -4170,7 +4170,7 @@ msgstr "Розмір файлу"
 msgid "Filesize format"
 msgstr "Формат розміру файлу"
 
-#: ../src/interface/search.cpp:167 ../src/interface/RemoteListView.cpp:444
+#: ../src/interface/RemoteListView.cpp:444 ../src/interface/search.cpp:167
 #: ../src/interface/LocalListView.cpp:316
 msgid "Filetype"
 msgstr "Тип файлу"
@@ -4424,10 +4424,10 @@ msgstr "Хост стартує з '[', однак заключної дужки
 msgid "Host unreachable"
 msgstr "Хост недосяжний"
 
+#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/verifycertdialog.cpp:350
 #: ../src/interface/verifycertdialog.cpp:626
 #: ../src/interface/verifycertdialog.cpp:696
-#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/loginmanager.cpp:37 ../src/interface/loginmanager.cpp:165
 msgid "Host:"
 msgstr "Хост:"
@@ -4692,8 +4692,8 @@ msgid ""
 "TabFTP has no influence on the ports your system chooses."
 msgstr ""
 
-#: ../src/interface/netconfwizard.cpp:143
 #: ../src/interface/settings/optionspage_connection_active.cpp:74
+#: ../src/interface/netconfwizard.cpp:143
 msgid ""
 "In order to use active mode, TabFTP needs to know your external IP address."
 msgstr ""
@@ -4812,7 +4812,7 @@ msgid "Invalid port given. The port has to be a value from 1 to 65535."
 msgstr ""
 "Недійсний заданий порт. Значення порту повинно становити від 1 до 65535."
 
-#: ../src/interface/quickconnectbar.cpp:173 ../src/commonui/site.cpp:207
+#: ../src/commonui/site.cpp:207 ../src/interface/quickconnectbar.cpp:173
 msgid ""
 "Invalid protocol specified. Valid protocols are:\n"
 "ftp:// for normal FTP with optional encryption,\n"
@@ -4921,7 +4921,7 @@ msgstr "Мова"
 msgid "Language changed"
 msgstr "Зміна мови"
 
-#: ../src/interface/search.cpp:168 ../src/interface/RemoteListView.cpp:445
+#: ../src/interface/RemoteListView.cpp:445 ../src/interface/search.cpp:168
 #: ../src/interface/LocalListView.cpp:317
 msgid "Last modified"
 msgstr "Востаннє модифіковано"
@@ -4935,8 +4935,8 @@ msgid "Leave empty to keep existing data."
 msgstr "Залишити порожнім, щоб зберегти існуючі дані."
 
 #. @translator: Keep this string as short as possible
-#: ../src/interface/sitemanager_controls.cpp:377
 #: ../src/interface/settings/optionspage_passwords.cpp:95
+#: ../src/interface/sitemanager_controls.cpp:377
 msgid "Leave empty to keep existing password."
 msgstr "Залишити порожнім, щоб зберегти існуючі паролі."
 
@@ -4978,7 +4978,7 @@ msgid "Lo&west available port:"
 msgstr "Най&нижчий доступний порт:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:264
+#: ../src/interface/context_control.cpp:284
 msgid "Local"
 msgstr "Локальний"
 
@@ -5044,8 +5044,8 @@ msgstr "Файл журналу"
 msgid "Logged in"
 msgstr "Вхід виконано"
 
-#: ../src/interface/settings/optionspage_logging.cpp:40
 #: ../src/interface/settings/settingsdialog.cpp:151
+#: ../src/interface/settings/optionspage_logging.cpp:40
 msgid "Logging"
 msgstr "Вхід"
 
@@ -5199,9 +5199,9 @@ msgstr "Мій Комп'ютер"
 msgid "My Documents"
 msgstr "Мої Документи"
 
-#: ../src/interface/sitemanager.cpp:203
 #: ../src/interface/sitemanager_dialog.cpp:703
 #: ../src/interface/sitemanager_dialog.cpp:706
+#: ../src/interface/sitemanager.cpp:203
 msgid "My Sites"
 msgstr "Мої Сайти"
 
@@ -5218,8 +5218,8 @@ msgstr "N/a"
 msgid "Name"
 msgstr "Ім'я"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Name already exists"
 msgstr "Ім'я вже існує"
 
@@ -5277,11 +5277,12 @@ msgstr "Нова &тека"
 msgid "New &tab"
 msgstr "Нова &вкладка"
 
-#: ../src/interface/bookmarks_dialog.cpp:331
 #: ../src/interface/sitemanager_dialog.cpp:332
+#: ../src/interface/bookmarks_dialog.cpp:331
 msgid "New Book&mark"
 msgstr "Нова Заклад&ка"
 
+#: ../src/interface/sitemanager_dialog.cpp:1888
 #: ../src/interface/sitemanager.cpp:389
 #: ../src/interface/bookmarks_dialog.cpp:57
 #: ../src/interface/bookmarks_dialog.cpp:122
@@ -5297,12 +5298,11 @@ msgstr "Нова Заклад&ка"
 #: ../src/interface/bookmarks_dialog.cpp:680
 #: ../src/interface/bookmarks_dialog.cpp:701
 #: ../src/interface/bookmarks_dialog.cpp:958
-#: ../src/interface/sitemanager_dialog.cpp:1888
 msgid "New bookmark"
 msgstr "Нова закладка"
 
-#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteListView.cpp:1452
+#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteTreeView.cpp:1305
 msgid "New directory"
 msgstr "Нова директорія"
@@ -5320,8 +5320,8 @@ msgstr "Новий фільтр"
 msgid "New folder"
 msgstr "Нова папка"
 
-#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 #: ../src/interface/sitemanager_dialog.cpp:1861
+#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 msgid "New site"
 msgstr "Новий сайт"
 
@@ -5428,9 +5428,10 @@ msgstr "Непідтримуваний метод автентифікації �
 msgid "No username given."
 msgstr "Не задано імені користувача."
 
-#: ../src/interface/sitemanager.cpp:25 ../src/interface/verifycertdialog.cpp:98
+#: ../src/interface/sitemanager.cpp:25
 #: ../src/interface/settings/optionspage_filelists.cpp:84
 #: ../src/interface/settings/optionspage_filelists.cpp:90
+#: ../src/interface/verifycertdialog.cpp:98
 msgid "None"
 msgstr "Жодного"
 
@@ -5501,14 +5502,13 @@ msgstr "Кількість десяткових розташувань:"
 msgid "Number of retries has to be between 0 and 99."
 msgstr "Кількість повторів повинна знаходитись у проміжку між 0 та 99."
 
-#: ../src/interface/verifycertdialog.cpp:389
-#: ../src/interface/edithandler.cpp:1205 ../src/interface/edithandler.cpp:1488
-#: ../src/interface/edithandler.cpp:1797
-#: ../src/interface/welcome_dialog.cpp:119 ../src/interface/listctrlex.cpp:742
-#: ../src/interface/filteredit.cpp:140
 #: ../src/interface/sftp_crypt_info_dlg.cpp:48
-#: ../src/interface/aboutdialog.cpp:133
+#: ../src/interface/welcome_dialog.cpp:119
 #: ../src/interface/settings/settingsdialog.cpp:71
+#: ../src/interface/verifycertdialog.cpp:389
+#: ../src/interface/aboutdialog.cpp:133 ../src/interface/edithandler.cpp:1205
+#: ../src/interface/edithandler.cpp:1488 ../src/interface/edithandler.cpp:1797
+#: ../src/interface/listctrlex.cpp:742 ../src/interface/filteredit.cpp:140
 #: ../src/interface/filter_manager.cpp:123
 msgid "OK"
 msgstr "Добре"
@@ -5639,8 +5639,8 @@ msgstr "Інші налаштування SFTP"
 msgid "Other:"
 msgstr "Інше:"
 
-#: ../src/interface/verifycertdialog.cpp:283
 #: ../src/interface/settings/optionspage_connection_ftp.cpp:37
+#: ../src/interface/verifycertdialog.cpp:283
 msgid "Overview"
 msgstr "Переглянути"
 
@@ -5685,7 +5685,7 @@ msgstr "Власний тип збірки: %s\n"
 msgid "Owner permissions"
 msgstr "Дозволи власника"
 
-#: ../src/interface/search.cpp:170 ../src/interface/RemoteListView.cpp:447
+#: ../src/interface/RemoteListView.cpp:447 ../src/interface/search.cpp:170
 msgid "Owner/Group"
 msgstr "Власник/Група"
 
@@ -5718,7 +5718,7 @@ msgstr "PPK файли"
 msgid "Pa&ssive (recommended)"
 msgstr "Па&сивний (рекомендовано)"
 
-#: ../src/interface/Mainfrm.cpp:2775
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
 msgid "Parameter not a valid URL"
 msgstr "Значення параметру - це недійсна URL адреса"
 
@@ -5752,8 +5752,8 @@ msgstr "Пасивний режим було встановлено як тип�
 msgid "Password required"
 msgstr "Вимагається пароль"
 
-#: ../src/interface/settings/optionspage_passwords.cpp:41
 #: ../src/interface/settings/settingsdialog.cpp:138
+#: ../src/interface/settings/optionspage_passwords.cpp:41
 msgid "Passwords"
 msgstr "Паролі"
 
@@ -5762,13 +5762,13 @@ msgstr "Паролі"
 msgid "Path"
 msgstr "Шлях"
 
-#: ../src/engine/sftp/rmd.cpp:14 ../src/engine/ftp/rmd.cpp:28
-#: ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/ftp/rmd.cpp:28 ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/sftp/rmd.cpp:14
 #, c-format
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "Для каталогу %s та підкаталогу %s шлях створити неможливо"
 
-#: ../src/interface/Mainfrm.cpp:2733
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
 msgid "Path not found:"
 msgstr "Шляху не знайдено:"
 
@@ -5789,7 +5789,7 @@ msgstr "Вилучення очікування"
 msgid "Permission"
 msgstr "Дозвіл"
 
-#: ../src/interface/search.cpp:169 ../src/interface/RemoteListView.cpp:446
+#: ../src/interface/RemoteListView.cpp:446 ../src/interface/search.cpp:169
 msgid "Permissions"
 msgstr "Дозволи"
 
@@ -5859,8 +5859,8 @@ msgid ""
 "Please enter a date of the form YYYY-MM-DD such as for example 2010-07-18."
 msgstr "Введіть дату у форматі YYYY-MM-DD, як, наприклад, 2010-07-18."
 
-#: ../src/interface/settings/optionspage_transfer.cpp:201
 #: ../src/interface/speedlimits_dialog.cpp:110
+#: ../src/interface/settings/optionspage_transfer.cpp:201
 #, c-format
 msgid "Please enter a download speed limit greater or equal to 0 %s/s."
 msgstr ""
@@ -5930,8 +5930,8 @@ msgid "Please enter an URL where to get your external address from"
 msgstr ""
 "Будь-ласка, введіть адресу URL звідки можна отримати вашу зовнішню адресу"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:206
 #: ../src/interface/speedlimits_dialog.cpp:116
+#: ../src/interface/settings/optionspage_transfer.cpp:206
 #, c-format
 msgid "Please enter an upload speed limit greater or equal to 0 %s/s."
 msgstr ""
@@ -5964,8 +5964,8 @@ msgstr ""
 "При наявності пробілів, команди та їхні аргументи повинні бути правильно "
 "відтворені ."
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Please enter the name of the directory which should be created:"
@@ -6143,8 +6143,8 @@ msgstr "Попередньо &виділити місце перед заван�
 msgid "Preallocation"
 msgstr "Попереднє виділення"
 
-#: ../src/interface/sitemanager.cpp:202
 #: ../src/interface/sitemanager_dialog.cpp:1538
+#: ../src/interface/sitemanager.cpp:202
 msgid "Predefined Sites"
 msgstr "Попередньо вказані Сайти"
 
@@ -6315,10 +6315,10 @@ msgstr "Швидкий пошук:"
 msgid "Quick search cannot be opened if comparing directories."
 msgstr "При порівнянні каталогів швидкий пошук відкрити неможливо."
 
-#: ../src/interface/edithandler.cpp:1785
 #: ../src/interface/settings/optionspage_edit_associations.cpp:33
 #: ../src/interface/settings/optionspage_edit.cpp:41
 #: ../src/interface/settings/optionspage_edit.cpp:78
+#: ../src/interface/edithandler.cpp:1785
 msgid "Quoting rules"
 msgstr "Правила лапкування"
 
@@ -6330,8 +6330,8 @@ msgstr "Пере&завантажити систему відразу"
 msgid "R&emote directory tree"
 msgstr "Від&далене дерево каталогів"
 
-#: ../src/interface/queueview_failed.cpp:40
 #: ../src/interface/queueview_successful.cpp:30
+#: ../src/interface/queueview_failed.cpp:40
 msgid "R&eset and requeue selected files"
 msgstr "С&кинути і поновити чергу обраних файлів"
 
@@ -6377,7 +6377,7 @@ msgstr "Помилка читання з '%s' ."
 msgid "Really cancel current operation?"
 msgstr "Дійсно скасувати дану операцію?"
 
-#: ../src/interface/search.cpp:1736 ../src/interface/RemoteListView.cpp:1534
+#: ../src/interface/RemoteListView.cpp:1534 ../src/interface/search.cpp:1736
 #, c-format
 msgid "Really delete %d directory with its contents from the server?"
 msgid_plural ""
@@ -6386,7 +6386,7 @@ msgstr[0] "Дійсно видалити %d каталог з усім його 
 msgstr[1] "Дійсно видалити %d каталоги з усім їхнім вмістом з сервера?"
 msgstr[2] "Дійсно видалити %d каталогів з усім їхнім вмістом з сервера?"
 
-#: ../src/interface/search.cpp:1733 ../src/interface/RemoteListView.cpp:1531
+#: ../src/interface/RemoteListView.cpp:1531 ../src/interface/search.cpp:1733
 #, c-format
 msgid "Really delete %d file from the server?"
 msgid_plural "Really delete %d files from the server?"
@@ -6394,7 +6394,7 @@ msgstr[0] "Дійсно видалити %d файл з сервера?"
 msgstr[1] "Дійсно видалити %d файли з сервера?"
 msgstr[2] "Дійсно видалити %d файлів з сервера?"
 
-#: ../src/interface/search.cpp:1741 ../src/interface/RemoteListView.cpp:1539
+#: ../src/interface/RemoteListView.cpp:1539 ../src/interface/search.cpp:1741
 #, c-format
 msgid "Really delete %s and %s from the server?"
 msgstr "Дійсно видалити %s і %s з сервера?"
@@ -6443,7 +6443,7 @@ msgstr "Отримано неприпустимий символ в інформ
 msgid "Received multi-line response with more than %u lines."
 msgstr "Отримано багаторядкову відповідь з більш ніж %u рядками."
 
-#: ../src/engine/sftp/list.cpp:131 ../src/engine/ftp/ftpcontrolsocket.cpp:113
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:113 ../src/engine/sftp/list.cpp:131
 msgid "Received too long response line from server, closing connection."
 msgstr ""
 "Отримано занадто довгий рядок відповіді від сервера, закриття підключення."
@@ -6545,9 +6545,9 @@ msgstr ""
 "абсолютний шлях, обраний на батьківському сайті, і він підтримується типом "
 "серверу (%s)."
 
+#: ../src/interface/sitemanager_dialog.cpp:935
 #: ../src/interface/bookmarks_dialog.cpp:546
 #: ../src/interface/bookmarks_dialog.cpp:551
-#: ../src/interface/sitemanager_dialog.cpp:935
 msgid "Remote path cannot be parsed. Make sure it is a valid absolute path."
 msgstr ""
 "Віддалений шлях не піддається аналізу. Переконайтесь, що це дійсний "
@@ -6573,13 +6573,13 @@ msgstr "Віддалені результати:"
 msgid "Remote site:"
 msgstr "Віддалений сайт:"
 
-#: ../src/interface/queueview_failed.cpp:35
 #: ../src/interface/queueview_successful.cpp:25
+#: ../src/interface/queueview_failed.cpp:35
 msgid "Remove &all"
 msgstr "Видалити &все"
 
-#: ../src/interface/queueview_failed.cpp:39
 #: ../src/interface/queueview_successful.cpp:29
+#: ../src/interface/queueview_failed.cpp:39
 msgid "Remove &selected"
 msgstr "Видалити &обране"
 
@@ -6599,7 +6599,7 @@ msgstr "Перейменувати обраний каталог"
 msgid "Rename selected files and directories"
 msgstr "Перейменувати обрані файли і каталоги"
 
-#: ../src/engine/sftp/rename.cpp:21 ../src/engine/ftp/rename.cpp:22
+#: ../src/engine/ftp/rename.cpp:22 ../src/engine/sftp/rename.cpp:21
 #, c-format
 msgid "Renaming '%s' to '%s'"
 msgstr "Перейменування '%s' в '%s'"
@@ -6676,13 +6676,13 @@ msgstr ""
 "Поновлення файлів ASCII може створити проблеми, якщо сервер використовує "
 "інший формат завершення лінійки, ніж клієнт."
 
-#: ../src/engine/sftp/list.cpp:32 ../src/engine/storj/list.cpp:26
-#: ../src/engine/ftp/list.cpp:68
+#: ../src/engine/ftp/list.cpp:68 ../src/engine/sftp/list.cpp:32
+#: ../src/engine/storj/list.cpp:26
 #, c-format
 msgid "Retrieving directory listing of \"%s\"..."
 msgstr "Видобування списку каталогів з \"%s\"..."
 
-#: ../src/engine/sftp/list.cpp:29 ../src/engine/ftp/list.cpp:65
+#: ../src/engine/ftp/list.cpp:65 ../src/engine/sftp/list.cpp:29
 msgid "Retrieving directory listing..."
 msgstr "Видобування списку каталогів..."
 
@@ -6750,7 +6750,7 @@ msgstr "S3 через Центр Ідентифікації IAM (раніше SS
 msgid "SFTP"
 msgstr "SFTP"
 
-#: ../src/interface/FileZilla.cpp:468
+#: ../src/interface/FileZilla.cpp:475
 msgid "SFTP support"
 msgstr "Підтримка SFTP"
 
@@ -6769,8 +6769,8 @@ msgstr ""
 msgid "SQLite:"
 msgstr "SQLite:"
 
-#: ../src/interface/asksavepassworddialog.cpp:45
 #: ../src/interface/settings/optionspage_passwords.cpp:47
+#: ../src/interface/asksavepassworddialog.cpp:45
 msgid "Sa&ve passwords protected by a master password"
 msgstr "Збе&регти паролі, захищені головним паролем"
 
@@ -6782,8 +6782,8 @@ msgstr "Так само, як і тема, сертифікат є самопі�
 msgid "Satellite:"
 msgstr "Супутник:"
 
-#: ../src/interface/asksavepassworddialog.cpp:43
 #: ../src/interface/settings/optionspage_passwords.cpp:43
+#: ../src/interface/asksavepassworddialog.cpp:43
 msgid "Sav&e passwords"
 msgstr "Збе&регти паролі"
 
@@ -6872,8 +6872,8 @@ msgid ""
 msgstr ""
 "Обрати типову дію для випадку, якщо пошукуваний файл передачі вже існує."
 
-#: ../src/interface/edithandler.cpp:1882
 #: ../src/interface/settings/optionspage_edit.cpp:173
+#: ../src/interface/edithandler.cpp:1882
 msgid "Select default editor"
 msgstr "Обрати типовий редактор"
 
@@ -7004,8 +7004,8 @@ msgstr "Обраний %s і %s. Загальний розмір: %s"
 msgid "Selected %s and %s. Total size: At least %s"
 msgstr "Обраний %s і %s. Загальний розмір: Принаймні %s"
 
-#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 msgid "Selected editor does not exist."
 msgstr "Обраного редактора не існує."
 
@@ -7180,8 +7180,8 @@ msgstr "Сервер до клієнтських символів:"
 msgid "Server/Local file"
 msgstr "Сервер/Локальний файл"
 
-#: ../src/interface/edithandler.cpp:810
 #: ../src/interface/manual_transfer.cpp:133
+#: ../src/interface/edithandler.cpp:810
 msgid "Server:"
 msgstr "Сервер:"
 
@@ -7193,7 +7193,7 @@ msgstr "Подробиці з'єднання"
 msgid "Set &Priority"
 msgstr "Встановити &пріоритет"
 
-#: ../src/engine/sftp/chmod.cpp:18 ../src/engine/ftp/chmod.cpp:18
+#: ../src/engine/ftp/chmod.cpp:18 ../src/engine/sftp/chmod.cpp:18
 #, c-format
 msgid "Setting permissions of '%s' to '%s'"
 msgstr "Встановлення дозволів '%s' для '%s'"
@@ -7267,6 +7267,9 @@ msgstr "Диспетчер сайтів"
 msgid "Site Manager - Cannot remember password"
 msgstr "Диспетчер сайтів - Неможливо запам'ятати пароль"
 
+#: ../src/interface/sitemanager_dialog.cpp:937
+#: ../src/interface/sitemanager_dialog.cpp:946
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/sitemanager_controls.cpp:706
 #: ../src/interface/sitemanager_controls.cpp:717
 #: ../src/interface/sitemanager_controls.cpp:775
@@ -7283,9 +7286,6 @@ msgstr "Диспетчер сайтів - Неможливо запам'ятат
 #: ../src/interface/sitemanager_controls.cpp:1723
 #: ../src/interface/sitemanager_controls.cpp:1737
 #: ../src/interface/sitemanager_controls.cpp:1761
-#: ../src/interface/sitemanager_dialog.cpp:937
-#: ../src/interface/sitemanager_dialog.cpp:946
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid "Site Manager - Invalid data"
 msgstr "Диспетчер сайтів - Недійсні дані"
 
@@ -7354,8 +7354,8 @@ msgstr "Оминаємо відвантаження %s"
 msgid "Some files are still being edited or need to be uploaded."
 msgstr "Деякі файли усе ще редагуються або потребують оновлення."
 
-#: ../src/interface/netconfwizard.cpp:130
 #: ../src/interface/settings/optionspage_connection_passive.cpp:34
+#: ../src/interface/netconfwizard.cpp:130
 msgid ""
 "Some misconfigured remote servers which are behind a router, may reply with "
 "their local IP address."
@@ -7400,8 +7400,8 @@ msgstr "Вихідний файл:"
 msgid "Speed Limits"
 msgstr "Обмеження швидкості"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:71
 #: ../src/interface/speedlimits_dialog.cpp:41
+#: ../src/interface/settings/optionspage_transfer.cpp:71
 msgid "Speed limits"
 msgstr "Обмеження швидкості"
 
@@ -7442,16 +7442,14 @@ msgstr "Розпочати з відкритим Диспетчером Сайт
 msgid "Started update check on %s\n"
 msgstr "Розпочато перевірку оновлення на %s\n"
 
-#: ../src/engine/sftp/filetransfer.cpp:36
+#: ../src/engine/ftp/filetransfer.cpp:46 ../src/engine/sftp/filetransfer.cpp:36
 #: ../src/engine/storj/file_transfer.cpp:40
-#: ../src/engine/ftp/filetransfer.cpp:46
 #, c-format
 msgid "Starting download of %s"
 msgstr "Розпочинаємо завантаження %s"
 
-#: ../src/engine/sftp/filetransfer.cpp:39
+#: ../src/engine/ftp/filetransfer.cpp:49 ../src/engine/sftp/filetransfer.cpp:39
 #: ../src/engine/storj/file_transfer.cpp:43
-#: ../src/engine/ftp/filetransfer.cpp:49
 #, c-format
 msgid "Starting upload of %s"
 msgstr "Розпочинаємо відвантаження %s"
@@ -7464,7 +7462,7 @@ msgstr "Запускає локальний сайт за вказаним шл�
 msgid "State or province:"
 msgstr "Штат, або провінція:"
 
-#: ../src/interface/edithandler.cpp:1394 ../src/interface/queue.cpp:1330
+#: ../src/interface/queue.cpp:1330 ../src/interface/edithandler.cpp:1394
 msgid "Status"
 msgstr "Статус"
 
@@ -7494,7 +7492,7 @@ msgstr "Storj (з використанням застарілого ключа A
 msgid "Storj - Decentralized Cloud Storage"
 msgstr "Storj - Децентралізоване Хмарне Сховище"
 
-#: ../src/interface/FileZilla.cpp:475
+#: ../src/interface/FileZilla.cpp:482
 msgid "Storj support"
 msgstr "Підтримка Storj"
 
@@ -7526,14 +7524,14 @@ msgstr ""
 "Даний вибір не зачіпає символічне посилання на файли, такі символічні "
 "посилання завжди видаляються."
 
-#: ../src/interface/state.cpp:286 ../src/interface/state.cpp:319
-#: ../src/interface/state.cpp:326 ../src/interface/state.cpp:337
-#: ../src/interface/state.cpp:436 ../src/interface/state.cpp:444
-#: ../src/interface/state.cpp:452 ../src/interface/state.cpp:1107
-#: ../src/interface/state.cpp:1172 ../src/interface/state.cpp:1180
-#: ../src/interface/state.cpp:1187 ../src/interface/state.cpp:1196
-#: ../src/interface/state.cpp:1203 ../src/interface/state.cpp:1239
-#: ../src/interface/toolbar.cpp:113
+#: ../src/interface/toolbar.cpp:113 ../src/interface/state.cpp:286
+#: ../src/interface/state.cpp:319 ../src/interface/state.cpp:326
+#: ../src/interface/state.cpp:337 ../src/interface/state.cpp:436
+#: ../src/interface/state.cpp:444 ../src/interface/state.cpp:452
+#: ../src/interface/state.cpp:1107 ../src/interface/state.cpp:1172
+#: ../src/interface/state.cpp:1180 ../src/interface/state.cpp:1187
+#: ../src/interface/state.cpp:1196 ../src/interface/state.cpp:1203
+#: ../src/interface/state.cpp:1239
 msgid "Synchronized browsing"
 msgstr "Синхронізована навігація"
 
@@ -7546,10 +7544,11 @@ msgstr "Синхронізовану навігацію вимкнуто."
 msgid "Syntax error"
 msgstr "Помилка синтаксису"
 
-#: ../src/interface/Mainfrm.cpp:2735 ../src/interface/Mainfrm.cpp:2777
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
-#: ../src/interface/cmdline.cpp:104
+#: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
+#: ../src/interface/Mainfrm.cpp:2908
 msgid "Syntax error in command line"
 msgstr "Помилка синтаксису у командній лінійці"
 
@@ -7597,7 +7596,7 @@ msgstr ""
 msgid "TTL expired"
 msgstr "Термін TTL вичерпано"
 
-#: ../src/interface/FileZilla.cpp:344
+#: ../src/interface/FileZilla.cpp:351
 msgid "TabFTP Error"
 msgstr ""
 
@@ -7627,7 +7626,7 @@ msgstr "Кінцевий файл уже існує"
 msgid "Target file:"
 msgstr "Кінцевий файл:"
 
-#: ../src/interface/file_utils.cpp:407 ../src/interface/RemoteListView.cpp:2908
+#: ../src/interface/RemoteListView.cpp:2908 ../src/interface/file_utils.cpp:407
 msgid "Target filename already exists!"
 msgstr "Ім'я кінцевого файлу вже існує!"
 
@@ -7731,8 +7730,8 @@ msgstr "Типовим редактором для цього типу файл�
 msgid "The entered filter name already exists, please choose a different name."
 msgstr "Введене ім'я фільтру вже існує, оберіть інше ім'я."
 
-#: ../src/interface/asksavepassworddialog.cpp:99
 #: ../src/interface/settings/optionspage_passwords.cpp:200
+#: ../src/interface/asksavepassworddialog.cpp:99
 msgid "The entered passwords are not the same."
 msgstr "Введені паролі не співпадають."
 
@@ -7800,7 +7799,7 @@ msgstr ""
 "Файл '%s' неможливо відкрити:\n"
 "Помилкова асоційована команда"
 
-#: ../src/interface/sitemanager_dialog.cpp:723 ../src/interface/import.cpp:91
+#: ../src/interface/import.cpp:91 ../src/interface/sitemanager_dialog.cpp:723
 #, c-format
 msgid ""
 "The file '%s' has been created by a more recent version of TabFTP.\n"
@@ -7886,8 +7885,8 @@ msgstr ""
 "Найнижчий наявний порт повинен бути меншим або рівним найвищому наявному "
 "порту."
 
-#: ../src/interface/asksavepassworddialog.cpp:104
 #: ../src/interface/settings/optionspage_passwords.cpp:209
+#: ../src/interface/asksavepassworddialog.cpp:104
 msgid "The master password needs to be at least 8 characters long."
 msgstr "Довжина головного паролю повинна становити щонайменше 8 символів."
 
@@ -8252,8 +8251,8 @@ msgstr "Довіряти цьому хосту і продовжувати з'є
 msgid "Try again"
 msgstr "Повторити спробу"
 
-#: ../src/interface/edithandler.cpp:1392
 #: ../src/interface/bookmarks_dialog.cpp:65
+#: ../src/interface/edithandler.cpp:1392
 msgid "Type"
 msgstr "Тип"
 
@@ -8290,9 +8289,9 @@ msgstr "На жаль, інформацію про нове оновлення �
 msgid "Unit:"
 msgstr "Модуль:"
 
-#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/interface/verifyhostkeydialog.cpp:63
 #: ../src/interface/sftp_crypt_info_dlg.cpp:31
+#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/engine/sizeformatting.cpp:147
 msgid "Unknown"
 msgstr "Невідомо"
@@ -8473,8 +8472,8 @@ msgstr "Використати &настроюваний редактор:"
 msgid "Use &default editor for text files"
 msgstr "Використати &типовий редактор для текстових файлів"
 
-#: ../src/interface/bookmarks_dialog.cpp:102
 #: ../src/interface/sitemanager_dialog.cpp:282
+#: ../src/interface/bookmarks_dialog.cpp:102
 msgid "Use &synchronized browsing"
 msgstr "Використати &синхронізовану навігацію"
 
@@ -8526,8 +8525,8 @@ msgstr "Використати наступний діапазон порту:"
 msgid "Use the server's external IP address instead"
 msgstr "Використати натомість зовнішню ІР адресу сервера"
 
-#: ../src/interface/netconfwizard.cpp:153
 #: ../src/interface/settings/optionspage_connection_active.cpp:82
+#: ../src/interface/netconfwizard.cpp:153
 msgid ""
 "Use this if you're behind a router and have a static external IP address."
 msgstr ""
@@ -8842,8 +8841,8 @@ msgstr "Необхідно ввести віддалений каталог."
 msgid "You have to enter a resolver."
 msgstr "Необхідно ввести засіб розв'язання проблем."
 
-#: ../src/interface/netconfwizard.cpp:337
 #: ../src/interface/settings/optionspage_connection_active.cpp:175
+#: ../src/interface/netconfwizard.cpp:337
 msgid "You have to enter a valid IPv4 address."
 msgstr "Необхідно ввести дійсну IPv4 адресу."
 
@@ -8911,16 +8910,16 @@ msgstr "Потрібно ввести значення."
 msgid "You need to enter an access grant."
 msgstr "Потрібно ввести ґрант на доступ."
 
+#: ../src/interface/sitemanager_dialog.cpp:946
 #: ../src/interface/bookmarks_dialog.cpp:142
 #: ../src/interface/bookmarks_dialog.cpp:561
-#: ../src/interface/sitemanager_dialog.cpp:946
 msgid "You need to enter at least one path, empty bookmarks are not supported."
 msgstr ""
 "Потрібно ввести принаймні один шлях; порожні закладки не підтримуються."
 
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/bookmarks_dialog.cpp:148
 #: ../src/interface/bookmarks_dialog.cpp:567
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid ""
 "You need to enter both a local and a remote path to enable synchronized "
 "browsing for this bookmark."

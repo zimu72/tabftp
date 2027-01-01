@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FileZilla 3\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2026-01-16 20:13+0800\n"
+"POT-Creation-Date: 2027-01-01 20:28+0800\n"
 "PO-Revision-Date: 2017-11-05 20:27+0100\n"
 "Last-Translator: Åka Sikrom <a4 æt hush dåt com>\n"
 "Language-Team: Norwegian Bokmål <i18n-nb@lister.ping.uio.no>\n"
@@ -48,18 +48,18 @@ msgid_plural "%d directories"
 msgstr[0] "%d mappe"
 msgstr[1] "%d mapper"
 
-#: ../src/interface/search.cpp:1331 ../src/interface/search.cpp:1740
-#: ../src/interface/RemoteListView.cpp:1538
+#: ../src/interface/RemoteListView.cpp:1538 ../src/interface/search.cpp:1331
+#: ../src/interface/search.cpp:1740
 #, c-format
 msgid "%d directory with its contents"
 msgid_plural "%d directories with their contents"
 msgstr[0] "%d mappe med innhold"
 msgstr[1] "%d mapper med innhold"
 
-#: ../src/interface/search.cpp:1330 ../src/interface/search.cpp:1739
-#: ../src/interface/filelist_statusbar.cpp:59
-#: ../src/interface/filelist_statusbar.cpp:84
 #: ../src/interface/RemoteListView.cpp:1537
+#: ../src/interface/filelist_statusbar.cpp:59
+#: ../src/interface/filelist_statusbar.cpp:84 ../src/interface/search.cpp:1330
+#: ../src/interface/search.cpp:1739
 #, c-format
 msgid "%d file"
 msgid_plural "%d files"
@@ -148,7 +148,7 @@ msgid_plural "%s bytes"
 msgstr[0] "%s byte"
 msgstr[1] "%s byte"
 
-#: ../src/interface/FileZilla.cpp:488
+#: ../src/interface/FileZilla.cpp:495
 #, c-format
 msgid ""
 "%s could not be found. Without this component of TabFTP, %s will not work.\n"
@@ -204,9 +204,9 @@ msgstr ""
 msgid "&Account:"
 msgstr "&Konto:"
 
+#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 #: ../src/interface/netconfwizard.cpp:111
 #: ../src/interface/sitemanager_controls.cpp:1309
-#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 msgid "&Active"
 msgstr "&Aktiv"
 
@@ -275,8 +275,9 @@ msgstr ""
 msgid "&Ask your operating system for the external IP address"
 msgstr "&Be operativsystemet om å oppgi ekstern IP-adresse"
 
-#: ../src/interface/statusbar.cpp:578 ../src/interface/menu_bar.cpp:100
+#: ../src/interface/menu_bar.cpp:100
 #: ../src/interface/settings/optionspage_filetype.cpp:48
+#: ../src/interface/statusbar.cpp:578
 msgid "&Auto"
 msgstr "&Automatisk"
 
@@ -288,8 +289,9 @@ msgstr "&Oppdag automatisk"
 msgid "&Background color:"
 msgstr "&Bakgrunnsfarge:"
 
-#: ../src/interface/statusbar.cpp:580 ../src/interface/menu_bar.cpp:102
+#: ../src/interface/menu_bar.cpp:102
 #: ../src/interface/settings/optionspage_filetype.cpp:52
+#: ../src/interface/statusbar.cpp:580
 msgid "&Binary"
 msgstr "&Binær"
 
@@ -306,11 +308,11 @@ msgstr "&Bokmerker"
 msgid "&Browse"
 msgstr ""
 
-#: ../src/interface/search.cpp:1343 ../src/interface/edithandler.cpp:1792
-#: ../src/interface/bookmarks_dialog.cpp:94
-#: ../src/interface/sitemanager_controls.cpp:1144
 #: ../src/interface/sitemanager_dialog.cpp:277
 #: ../src/interface/settings/optionspage_edit.cpp:71
+#: ../src/interface/search.cpp:1343 ../src/interface/bookmarks_dialog.cpp:94
+#: ../src/interface/edithandler.cpp:1792
+#: ../src/interface/sitemanager_controls.cpp:1144
 msgid "&Browse..."
 msgstr "&Bla gjennom …"
 
@@ -358,14 +360,14 @@ msgstr "&Kopier gjeldende tilkobling til Tjeneroppsett …"
 msgid "&Copy to clipboard"
 msgstr "&Kopier til utklippstavle"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "&Create directory"
 msgstr "&Ny mappe"
 
-#: ../src/interface/context_control.cpp:653
+#: ../src/interface/context_control.cpp:666
 msgid "&Create new tab"
 msgstr "&Ny fane"
 
@@ -389,11 +391,10 @@ msgstr "&Standardhandling når filer finnes allerede …"
 msgid "&Delay between failed login attempts:"
 msgstr "&Forsinkelse mellom mislykkede innloggingsforsøk:"
 
+#: ../src/interface/sitemanager_dialog.cpp:334
 #: ../src/interface/LocalTreeView.cpp:1167
 #: ../src/interface/bookmarks_dialog.cpp:333
-#: ../src/interface/filteredit.cpp:100
-#: ../src/interface/sitemanager_dialog.cpp:334
-#: ../src/interface/LocalListView.cpp:891
+#: ../src/interface/filteredit.cpp:100 ../src/interface/LocalListView.cpp:891
 msgid "&Delete"
 msgstr "&Slett"
 
@@ -491,8 +492,8 @@ msgstr "&Rediger"
 msgid "&Edit filter rules..."
 msgstr "&Rediger filterregler …"
 
-#: ../src/interface/statusbar.cpp:568 ../src/interface/menu_bar.cpp:71
-#: ../src/interface/menu_bar.cpp:110 ../src/interface/Mainfrm.cpp:2630
+#: ../src/interface/menu_bar.cpp:71 ../src/interface/menu_bar.cpp:110
+#: ../src/interface/statusbar.cpp:568 ../src/interface/Mainfrm.cpp:2630
 msgid "&Enable"
 msgstr "&Slå på"
 
@@ -500,8 +501,8 @@ msgstr "&Slå på"
 msgid "&Enable compression"
 msgstr "&Slå på komprimering"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:73
 #: ../src/interface/speedlimits_dialog.cpp:56
+#: ../src/interface/settings/optionspage_transfer.cpp:73
 msgid "&Enable speed limits"
 msgstr "&Bruk fartsgrenser"
 
@@ -525,8 +526,8 @@ msgstr "&Kjør"
 msgid "&Export Site Manager entries"
 msgstr "&Eksporter elementer fra tjeneroppsett"
 
-#: ../src/interface/menu_bar.cpp:39
 #: ../src/interface/sitemanager_dialog.cpp:1919
+#: ../src/interface/menu_bar.cpp:39
 msgid "&Export..."
 msgstr "&Eksporter …"
 
@@ -616,8 +617,8 @@ msgstr "&HTTP/1.1 med CONNECT-metoden"
 msgid "&Help"
 msgstr "&Hjelp"
 
-#: ../src/interface/menu_bar.cpp:76 ../src/interface/Mainfrm.cpp:2637
-#: ../src/interface/search.cpp:698
+#: ../src/interface/menu_bar.cpp:76 ../src/interface/search.cpp:698
+#: ../src/interface/Mainfrm.cpp:2637
 msgid "&Hide identical files"
 msgstr "&Skjul identiske filer"
 
@@ -683,8 +684,8 @@ msgstr "&Begrens antall samtidige tilkoblinger"
 msgid "&Local directory tree"
 msgstr "&Lokalt mappetre"
 
-#: ../src/interface/bookmarks_dialog.cpp:87
 #: ../src/interface/sitemanager_dialog.cpp:271
+#: ../src/interface/bookmarks_dialog.cpp:87
 msgid "&Local directory:"
 msgstr "&Lokal mappe:"
 
@@ -760,14 +761,14 @@ msgstr "&Ny versjon tilgjengelig!"
 msgid "&Next >"
 msgstr "&Neste >"
 
-#: ../src/interface/edithandler.cpp:834 ../src/interface/edithandler.cpp:1215
-#: ../src/interface/dialogex.cpp:325
+#: ../src/interface/dialogex.cpp:325 ../src/interface/edithandler.cpp:834
+#: ../src/interface/edithandler.cpp:1215
 msgid "&No"
 msgstr "&Nei"
 
-#: ../src/interface/QueueView.cpp:1822
 #: ../src/interface/settings/optionspage_proxy.cpp:48
 #: ../src/interface/settings/optionspage_ftpproxy.cpp:49
+#: ../src/interface/QueueView.cpp:1822
 msgid "&None"
 msgstr "I&ngen"
 
@@ -779,22 +780,21 @@ msgstr "&Normal"
 msgid "&Numeric value:"
 msgstr "&Numerisk verdi:"
 
+#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/inputdialog.cpp:27
+#: ../src/interface/verifyhostkeydialog.cpp:73
+#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/manual_transfer.cpp:179
+#: ../src/interface/osx_sandbox_userdirs.cpp:311
+#: ../src/interface/asksavepassworddialog.cpp:65
 #: ../src/interface/verifycertdialog.cpp:636
 #: ../src/interface/verifycertdialog.cpp:706
-#: ../src/interface/asksavepassworddialog.cpp:65
-#: ../src/interface/inputdialog.cpp:27
-#: ../src/interface/bookmarks_dialog.cpp:338
-#: ../src/interface/clearprivatedata.cpp:52
-#: ../src/interface/verifyhostkeydialog.cpp:73
-#: ../src/interface/manual_transfer.cpp:179
-#: ../src/interface/chmoddialog.cpp:155
-#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/bookmarks_dialog.cpp:338 ../src/interface/dialogex.cpp:313
 #: ../src/interface/loginmanager.cpp:71 ../src/interface/loginmanager.cpp:237
-#: ../src/interface/loginmanager.cpp:348 ../src/interface/dialogex.cpp:313
-#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/loginmanager.cpp:348 ../src/interface/chmoddialog.cpp:155
 #: ../src/interface/fileexistsdlg.cpp:100
-#: ../src/interface/osx_sandbox_userdirs.cpp:311
-#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/clearprivatedata.cpp:52
 msgid "&OK"
 msgstr "&OK"
 
@@ -873,8 +873,8 @@ msgstr ""
 msgid "&Remember password until TabFTP is closed"
 msgstr ""
 
-#: ../src/interface/bookmarks_dialog.cpp:98
 #: ../src/interface/sitemanager_dialog.cpp:279
+#: ../src/interface/bookmarks_dialog.cpp:98
 msgid "&Remote directory:"
 msgstr "&Ekstern mappe:"
 
@@ -894,17 +894,17 @@ msgstr "&Fjern"
 msgid "&Remove key"
 msgstr "&Fjern nøkkel"
 
-#: ../src/interface/QueueView.cpp:1809
 #: ../src/interface/osx_sandbox_userdirs.cpp:306
+#: ../src/interface/QueueView.cpp:1809
 msgid "&Remove selected"
 msgstr "Fjern &valgt"
 
-#: ../src/interface/LocalTreeView.cpp:1168
-#: ../src/interface/bookmarks_dialog.cpp:332
-#: ../src/interface/filteredit.cpp:101 ../src/interface/RemoteListView.cpp:1183
-#: ../src/interface/RemoteTreeView.cpp:910
 #: ../src/interface/sitemanager_dialog.cpp:333
-#: ../src/interface/LocalListView.cpp:892
+#: ../src/interface/RemoteListView.cpp:1183
+#: ../src/interface/LocalTreeView.cpp:1168
+#: ../src/interface/RemoteTreeView.cpp:910
+#: ../src/interface/bookmarks_dialog.cpp:332
+#: ../src/interface/filteredit.cpp:101 ../src/interface/LocalListView.cpp:892
 msgid "&Rename"
 msgstr "&Gi nytt navn"
 
@@ -1154,7 +1154,7 @@ msgstr ""
 msgid "&View"
 msgstr "&Vis"
 
-#: ../src/interface/search.cpp:1274 ../src/interface/RemoteListView.cpp:1173
+#: ../src/interface/RemoteListView.cpp:1173 ../src/interface/search.cpp:1274
 msgid "&View/Edit"
 msgstr "&Vis/Rediger"
 
@@ -1171,8 +1171,8 @@ msgstr "&Se etter denne typen oppdateringer:"
 msgid "&Write"
 msgstr "&Skriv"
 
-#: ../src/interface/edithandler.cpp:831 ../src/interface/edithandler.cpp:1212
-#: ../src/interface/dialogex.cpp:321
+#: ../src/interface/dialogex.cpp:321 ../src/interface/edithandler.cpp:831
+#: ../src/interface/edithandler.cpp:1212
 msgid "&Yes"
 msgstr "&Ja"
 
@@ -1252,10 +1252,10 @@ msgstr ""
 msgid "(example: %Y-%m-%d)"
 msgstr "(f.eks. %Y-%m-%d)"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:84
-#: ../src/interface/settings/optionspage_transfer.cpp:92
 #: ../src/interface/speedlimits_dialog.cpp:68
 #: ../src/interface/speedlimits_dialog.cpp:72
+#: ../src/interface/settings/optionspage_transfer.cpp:84
+#: ../src/interface/settings/optionspage_transfer.cpp:92
 #, c-format
 msgid "(in %s/s)"
 msgstr "(på %s/s)"
@@ -1366,8 +1366,8 @@ msgstr ""
 msgid "A default editor needs to be set."
 msgstr "Du må velge standard redigeringsprogram."
 
-#: ../src/interface/state.cpp:919 ../src/interface/RemoteListView.cpp:272
-#: ../src/interface/RemoteTreeView.cpp:115
+#: ../src/interface/RemoteListView.cpp:272
+#: ../src/interface/RemoteTreeView.cpp:115 ../src/interface/state.cpp:919
 msgid "A directory cannot be dragged into one of its subdirectories."
 msgstr "Du kan ikke dra en mappe inn i en av dens egne undermapper."
 
@@ -1393,7 +1393,7 @@ msgstr ""
 "En fil med dette navnet er under redigering. Lukk fila i "
 "redigeringsprogrammet og prøv igjen."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid ""
 "A local filename could not be decoded.\n"
 "Please make sure the LC_CTYPE (or LC_ALL) environment variable is set "
@@ -1406,8 +1406,8 @@ msgstr ""
 "Hvis du ikke retter opp dette, kan enkelte filer mangle i fillista.\n"
 "Du får ingen flere advarsler om dette i denne programøkta."
 
-#: ../src/interface/asksavepassworddialog.cpp:61
 #: ../src/interface/settings/optionspage_passwords.cpp:60
+#: ../src/interface/asksavepassworddialog.cpp:61
 msgid ""
 "A lost master password cannot be recovered! Please thoroughly memorize your "
 "password."
@@ -1443,8 +1443,9 @@ msgstr ""
 "Vil du slå av synkronisert filutforsking og fortsette med å bytte lokal "
 "mappe?"
 
-#: ../src/interface/statusbar.cpp:579 ../src/interface/menu_bar.cpp:101
+#: ../src/interface/menu_bar.cpp:101
 #: ../src/interface/settings/optionspage_filetype.cpp:50
+#: ../src/interface/statusbar.cpp:579
 msgid "A&SCII"
 msgstr "A&SCII"
 
@@ -1829,8 +1830,8 @@ msgstr "Tavleoppsett"
 msgid "Blue"
 msgstr "Blå"
 
-#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 #: ../src/interface/sitemanager_dialog.cpp:388
+#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 msgid "Bookmark"
 msgstr "Bokmerke"
 
@@ -1877,12 +1878,12 @@ msgstr "&Fjern alt"
 msgid "C&omparative search"
 msgstr ""
 
-#: ../src/interface/search.cpp:1282 ../src/interface/RemoteListView.cpp:1184
+#: ../src/interface/RemoteListView.cpp:1184 ../src/interface/search.cpp:1282
 #: ../src/interface/RemoteTreeView.cpp:911
 msgid "C&opy URL(s) to clipboard"
 msgstr "&Kopier nettadresse(r) til utklippstavle"
 
-#: ../src/interface/search.cpp:1278 ../src/interface/RemoteListView.cpp:1185
+#: ../src/interface/RemoteListView.cpp:1185 ../src/interface/search.cpp:1278
 #: ../src/interface/RemoteTreeView.cpp:912
 msgid "C&opy URL(s) with password to clipboard"
 msgstr "K&opier nettadresse(r) med passord til utklippstavle"
@@ -1907,26 +1908,26 @@ msgstr "CPU-funksjoner:"
 msgid "Calculating timezone offset of server..."
 msgstr "Beregner tidsforskjell mellom klient og tjener …"
 
+#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/sitemanager_dialog.cpp:349
+#: ../src/interface/inputdialog.cpp:31
+#: ../src/interface/verifyhostkeydialog.cpp:77
+#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/manual_transfer.cpp:184
+#: ../src/interface/osx_sandbox_userdirs.cpp:315
+#: ../src/interface/settings/settingsdialog.cpp:75
+#: ../src/interface/asksavepassworddialog.cpp:69
 #: ../src/interface/verifycertdialog.cpp:393
 #: ../src/interface/verifycertdialog.cpp:643
 #: ../src/interface/verifycertdialog.cpp:713
-#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
-#: ../src/interface/asksavepassworddialog.cpp:69
-#: ../src/interface/inputdialog.cpp:31
-#: ../src/interface/bookmarks_dialog.cpp:342
-#: ../src/interface/clearprivatedata.cpp:56 ../src/interface/listctrlex.cpp:745
-#: ../src/interface/verifyhostkeydialog.cpp:77
-#: ../src/interface/manual_transfer.cpp:184
-#: ../src/interface/chmoddialog.cpp:160 ../src/interface/filteredit.cpp:143
-#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/bookmarks_dialog.cpp:342 ../src/interface/dialogex.cpp:317
 #: ../src/interface/loginmanager.cpp:75 ../src/interface/loginmanager.cpp:241
-#: ../src/interface/loginmanager.cpp:353 ../src/interface/dialogex.cpp:317
-#: ../src/interface/sitemanager_dialog.cpp:349
-#: ../src/interface/settings/settingsdialog.cpp:75
-#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/loginmanager.cpp:353 ../src/interface/chmoddialog.cpp:160
+#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
+#: ../src/interface/listctrlex.cpp:745 ../src/interface/filteredit.cpp:143
 #: ../src/interface/fileexistsdlg.cpp:104
-#: ../src/interface/osx_sandbox_userdirs.cpp:315
-#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/clearprivatedata.cpp:56
 msgid "Cancel"
 msgstr "Avbryt"
 
@@ -1957,7 +1958,7 @@ msgstr ""
 "Klarte ikke å bytte mappe. Klienten er allerede opptatt med å utføre en "
 "synkronisert filhandling."
 
-#: ../src/interface/context_control.cpp:468
+#: ../src/interface/context_control.cpp:481
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1965,7 +1966,7 @@ msgstr ""
 "Fanen er opptatt.\n"
 "Vil du avbyte gjeldende handling og lukke den?"
 
-#: ../src/interface/context_control.cpp:600
+#: ../src/interface/context_control.cpp:613
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2007,8 +2008,8 @@ msgstr ""
 msgid "Cannot load key file"
 msgstr "Klarte ikke å laste inn nøkkelfil"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Cannot rename entry"
 msgstr "Klarte ikke å gi nytt navn"
 
@@ -2088,7 +2089,7 @@ msgstr "Endre filattributter"
 msgid "Change the file permissions."
 msgstr "Endre filtillatelser."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid "Character encoding issue"
 msgstr "Problem med tegnkoding"
 
@@ -2158,9 +2159,9 @@ msgstr "Velg en nøkkelfil"
 msgid "Choose the default local directory"
 msgstr "Velg lokal standardmappe"
 
+#: ../src/interface/sitemanager_dialog.cpp:1987
 #: ../src/interface/bookmarks_dialog.cpp:195
 #: ../src/interface/bookmarks_dialog.cpp:487
-#: ../src/interface/sitemanager_dialog.cpp:1987
 msgid "Choose the local directory"
 msgstr "Velg lokal mappe"
 
@@ -2168,7 +2169,7 @@ msgstr "Velg lokal mappe"
 msgid "Cipher:"
 msgstr "Krypteringsmetode:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:655
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
 msgid "Cl&ose tab"
 msgstr "&Lukk fane"
 
@@ -2250,10 +2251,10 @@ msgstr "Kolonneinnstillinger"
 msgid "Command and its arguments need to be properly quoted."
 msgstr ""
 
-#: ../src/interface/fzputtygen_interface.cpp:218
-#: ../src/interface/fzputtygen_interface.cpp:242
 #: ../src/interface/storj_key_interface.cpp:89
 #: ../src/interface/storj_key_interface.cpp:113
+#: ../src/interface/fzputtygen_interface.cpp:218
+#: ../src/interface/fzputtygen_interface.cpp:242
 msgid "Command failed"
 msgstr "Kommando mislyktes"
 
@@ -2357,10 +2358,10 @@ msgstr ""
 msgid "Confirm deletion"
 msgstr "Bekreft sletting"
 
-#: ../src/interface/file_utils.cpp:375 ../src/interface/search.cpp:1695
-#: ../src/interface/search.cpp:2110 ../src/interface/edithandler.cpp:1102
-#: ../src/interface/RemoteListView.cpp:1542
+#: ../src/interface/RemoteListView.cpp:1542 ../src/interface/search.cpp:1695
+#: ../src/interface/search.cpp:2110 ../src/interface/file_utils.cpp:375
 #: ../src/interface/RemoteTreeView.cpp:1092
+#: ../src/interface/edithandler.cpp:1102
 #: ../src/interface/LocalListView.cpp:2040
 msgid "Confirmation needed"
 msgstr "Bekreftelse kreves"
@@ -2400,13 +2401,13 @@ msgstr "Kobler til"
 msgid "Connecting to %s"
 msgstr "Kobler til %s"
 
-#: ../src/engine/ftp/logon.cpp:104 ../src/engine/controlsocket.cpp:878
+#: ../src/engine/controlsocket.cpp:878 ../src/engine/ftp/logon.cpp:104
 #, c-format
 msgid "Connecting to %s through %s proxy"
 msgstr "Kobler til %s via %s-mellomtjener"
 
-#: ../src/engine/sftp/connect.cpp:40 ../src/engine/storj/connect.cpp:33
-#: ../src/engine/controlsocket.cpp:818
+#: ../src/engine/controlsocket.cpp:818 ../src/engine/sftp/connect.cpp:40
+#: ../src/engine/storj/connect.cpp:33
 #, c-format
 msgid "Connecting to %s..."
 msgstr "Kobler til %s …"
@@ -2429,7 +2430,7 @@ msgstr "Tilkoblingsforsøk mislyktes med «%s». Prøver neste adresse."
 msgid "Connection attempt failed with \"%s\"."
 msgstr "Tilkoblingsforsøk mislyktes med «%s»."
 
-#: ../src/engine/engineprivate.cpp:723 ../src/engine/controlsocket.cpp:177
+#: ../src/engine/controlsocket.cpp:177 ../src/engine/engineprivate.cpp:723
 msgid "Connection attempt interrupted by user"
 msgstr "Tilkoblingsforsøket ble avbrutt av bruker"
 
@@ -2562,7 +2563,7 @@ msgstr "Klarte ikke å kode kommandoer slik at tjeneren forstår dem"
 msgid "Could not convert private key"
 msgstr "Klarte ikke å konvertere privatnøkkel"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
 msgid "Could not copy URLs"
 msgstr "Klarte ikke å kopiere nettadresser"
@@ -2620,7 +2621,7 @@ msgstr ""
 msgid "Could not establish connection to server"
 msgstr "Klarte ikke å opprette forbindelse med tjeneren"
 
-#: ../src/interface/FileZilla.cpp:343
+#: ../src/interface/FileZilla.cpp:350
 msgid ""
 "Could not find the resource files for TabFTP, closing TabFTP.\n"
 "You can specify the data directory of TabFTP by setting the FZ_DATADIR "
@@ -2631,8 +2632,8 @@ msgstr ""
 msgid "Could not generate custom login sequence."
 msgstr "Klarte ikke å lage tilpasset innloggingssekvens."
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Could not generate key"
 msgstr "Klarte ikke å lage nøkkel"
 
@@ -2741,9 +2742,9 @@ msgstr ""
 msgid "Could not open '%s'"
 msgstr ""
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
-#: ../src/interface/aboutdialog.cpp:222
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
+#: ../src/interface/aboutdialog.cpp:222
 msgid "Could not open clipboard"
 msgstr "Klarte ikke å åpne utklippstavle"
 
@@ -2797,8 +2798,8 @@ msgstr "Klarte ikke å sende kommando til fzstorj."
 msgid "Could not start transfer"
 msgstr "Klarte ikke å starte overføring"
 
-#: ../src/interface/sitemanager.cpp:329
 #: ../src/interface/sitemanager_dialog.cpp:799
+#: ../src/interface/sitemanager.cpp:329
 #, c-format
 msgid ""
 "Could not write \"%s\", any changes to the Site Manager could not be saved: "
@@ -2817,14 +2818,14 @@ msgstr "Klarte ikke å lagre «%s». Bokmerket er ikke lagt til: %s"
 msgid "Could not write \"%s\", the global bookmarks could no be saved: %s"
 msgstr "Klarte ikke å lagre «%s». Globale bokmerker ble ikke lagret: %s"
 
-#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #: ../src/interface/sitemanager_dialog.cpp:1970
+#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #, c-format
 msgid "Could not write \"%s\", the selected sites could not be exported: %s"
 msgstr "Klarte ikke å lagre «%s». Valgte tjenere er ikke eksportert: %s"
 
-#: ../src/interface/verifycertdialog.cpp:29
 #: ../src/interface/xmlfunctions.cpp:16 ../src/interface/Options.cpp:185
+#: ../src/interface/verifycertdialog.cpp:29
 #, c-format
 msgid "Could not write \"%s\":"
 msgstr "Klarte ikke å lagre «%s»."
@@ -2859,15 +2860,15 @@ msgstr "Lag manglende lokal &mappe, og gå inn i den"
 msgid "Create &missing remote directory and enter it"
 msgstr "Lag manglende ekstern &mappe, og gå inn i den"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "Create a new subdirectory in the current directory"
 msgstr "Lag en ny undermappe i gjeldende mappe"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create a new subdirectory in the current directory and change into it"
@@ -2877,15 +2878,15 @@ msgstr "Lag en ny undermappe i gjeldende mappe, og gå inn i den"
 msgid "Create a new, empty file in the current directory"
 msgstr "Lag en tom fil i gjeldende mappe"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create director&y and enter it"
 msgstr "Lag map&pe, og gå inn i den"
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Create directory"
@@ -2899,8 +2900,8 @@ msgstr "Lag tom fil"
 msgid "Creating directory"
 msgstr "Oppretter mappe"
 
-#: ../src/engine/sftp/mkd.cpp:35 ../src/engine/storj/mkd.cpp:25
-#: ../src/engine/ftp/mkd.cpp:37
+#: ../src/engine/ftp/mkd.cpp:37 ../src/engine/sftp/mkd.cpp:35
+#: ../src/engine/storj/mkd.cpp:25
 #, c-format
 msgid "Creating directory '%s'..."
 msgstr "Oppretter mappa «%s» …"
@@ -3002,9 +3003,8 @@ msgstr "&Desimalprefikser bruker SI-symboler (f.eks. 1 KB = 1000 byte)"
 msgid "D&efault"
 msgstr "&Standard"
 
-#: ../src/interface/search.cpp:1264 ../src/interface/search.cpp:1275
-#: ../src/interface/RemoteListView.cpp:1182
-#: ../src/interface/RemoteTreeView.cpp:909
+#: ../src/interface/RemoteListView.cpp:1182 ../src/interface/search.cpp:1264
+#: ../src/interface/search.cpp:1275 ../src/interface/RemoteTreeView.cpp:909
 msgid "D&elete"
 msgstr "&Slett"
 
@@ -3016,8 +3016,8 @@ msgstr "Sammenl&ikning av mapper"
 msgid "D&isable all"
 msgstr "Slå &av alle"
 
-#: ../src/interface/asksavepassworddialog.cpp:44
 #: ../src/interface/settings/optionspage_passwords.cpp:45
+#: ../src/interface/asksavepassworddialog.cpp:44
 msgid "D&o not save passwords"
 msgstr "&Ikke lagre passord"
 
@@ -3108,8 +3108,8 @@ msgstr "Standard overføringstype:"
 msgid "Default transfer type:"
 msgstr "Standard overføringstype:"
 
-#: ../src/interface/netconfwizard.cpp:159
 #: ../src/interface/settings/optionspage_connection_active.cpp:87
+#: ../src/interface/netconfwizard.cpp:159
 msgid "Default: http://ip.tabftp.org/ip.php"
 msgstr "Standard: http://ip.tabftp.org/ip.php"
 
@@ -3167,12 +3167,12 @@ msgstr "Sletter symbolsk lenke"
 msgid "Desktop"
 msgstr "Skrivebord"
 
-#: ../src/interface/verifycertdialog.cpp:327
 #: ../src/interface/verifyhostkeydialog.cpp:58
+#: ../src/interface/verifycertdialog.cpp:327
 msgid "Details"
 msgstr "Detaljer"
 
-#: ../src/interface/sitemanager_dialog.cpp:724 ../src/interface/import.cpp:92
+#: ../src/interface/import.cpp:92 ../src/interface/sitemanager_dialog.cpp:724
 msgid "Detected newer version of TabFTP"
 msgstr ""
 
@@ -3192,12 +3192,12 @@ msgstr "Mappe"
 msgid "Directory access permissions"
 msgstr "Mappetillatelser"
 
-#: ../src/interface/Mainfrm.cpp:2580 ../src/interface/Mainfrm.cpp:2601
-#: ../src/interface/filelistctrl.cpp:495 ../src/interface/view.cpp:116
-#: ../src/interface/toolbar.cpp:112
-#: ../src/interface/sitemanager_controls.cpp:1161
 #: ../src/interface/sitemanager_dialog.cpp:283
 #: ../src/interface/settings/optionspage_filelists.cpp:64
+#: ../src/interface/view.cpp:116 ../src/interface/Mainfrm.cpp:2580
+#: ../src/interface/Mainfrm.cpp:2601 ../src/interface/filelistctrl.cpp:495
+#: ../src/interface/toolbar.cpp:112
+#: ../src/interface/sitemanager_controls.cpp:1161
 msgid "Directory comparison"
 msgstr "Sammenlikning av mapper"
 
@@ -3249,9 +3249,9 @@ msgstr ""
 msgid "Disconnect from server"
 msgstr "Koble fra tjener"
 
-#: ../src/interface/queue.cpp:398 ../src/engine/ftp/ftpcontrolsocket.cpp:67
-#: ../src/engine/controlsocket.cpp:54 ../src/engine/controlsocket.cpp:739
-#: ../src/engine/controlsocket.cpp:838
+#: ../src/interface/queue.cpp:398 ../src/engine/controlsocket.cpp:54
+#: ../src/engine/controlsocket.cpp:739 ../src/engine/controlsocket.cpp:838
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:67
 msgid "Disconnected from server"
 msgstr "Koblet fra tjener"
 
@@ -3337,8 +3337,8 @@ msgstr "Handling ved dobbeltklikk"
 msgid "Download"
 msgstr "Last ned"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:78
 #: ../src/interface/speedlimits_dialog.cpp:65
+#: ../src/interface/settings/optionspage_transfer.cpp:78
 msgid "Download &limit:"
 msgstr "Ned&lastingsgrense:"
 
@@ -3382,16 +3382,16 @@ msgstr "Laster ned %s"
 msgid "Downloading update..."
 msgstr "Laster ned oppdatering …"
 
-#: ../src/interface/LocalTreeView.cpp:118 ../src/interface/QueueView.cpp:104
 #: ../src/interface/RemoteListView.cpp:120
-#: ../src/interface/RemoteTreeView.cpp:91
+#: ../src/interface/LocalTreeView.cpp:118
+#: ../src/interface/RemoteTreeView.cpp:91 ../src/interface/QueueView.cpp:104
 #: ../src/interface/LocalListView.cpp:122
 msgid ""
 "Drag&drop between different instances of TabFTP has not been implemented yet."
 msgstr ""
 
-#: ../src/interface/LocalTreeView.cpp:143 ../src/interface/QueueView.cpp:118
-#: ../src/interface/RemoteTreeView.cpp:96
+#: ../src/interface/LocalTreeView.cpp:143
+#: ../src/interface/RemoteTreeView.cpp:96 ../src/interface/QueueView.cpp:118
 #: ../src/interface/LocalListView.cpp:146
 msgid "Drag&drop between different servers has not been implemented yet."
 msgstr ""
@@ -3422,8 +3422,8 @@ msgstr "&Kjør"
 msgid "E&xit"
 msgstr "&Avslutt"
 
-#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 #: ../src/interface/queueview_successful.cpp:34
+#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 msgid "E&xport..."
 msgstr "&Eksporter …"
 
@@ -3639,8 +3639,8 @@ msgstr ""
 msgid "Entered file would transfer as binary"
 msgstr ""
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Error"
 msgstr "Feil"
 
@@ -3661,21 +3661,22 @@ msgstr "Feil ved importering"
 msgid "Error loading queue"
 msgstr "Feil ved lasting av kø"
 
-#: ../src/interface/wrapengine.cpp:970 ../src/interface/sitemanager.cpp:44
-#: ../src/interface/sitemanager.cpp:281 ../src/interface/sitemanager.cpp:358
-#: ../src/interface/sitemanager.cpp:446 ../src/interface/sitemanager.cpp:544
-#: ../src/interface/sitemanager.cpp:600 ../src/interface/search.cpp:1839
-#: ../src/interface/search.cpp:1873 ../src/interface/bookmarks_dialog.cpp:235
+#: ../src/interface/sitemanager_dialog.cpp:717
+#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/sitemanager.cpp:44 ../src/interface/sitemanager.cpp:281
+#: ../src/interface/sitemanager.cpp:358 ../src/interface/sitemanager.cpp:446
+#: ../src/interface/sitemanager.cpp:544 ../src/interface/sitemanager.cpp:600
+#: ../src/interface/osx_sandbox_userdirs.cpp:67
+#: ../src/interface/osx_sandbox_userdirs.cpp:138
+#: ../src/interface/search.cpp:1839 ../src/interface/search.cpp:1873
+#: ../src/interface/wrapengine.cpp:970 ../src/interface/Options.cpp:156
+#: ../src/interface/bookmarks_dialog.cpp:235
 #: ../src/interface/bookmarks_dialog.cpp:397
 #: ../src/interface/bookmarks_dialog.cpp:853
 #: ../src/interface/bookmarks_dialog.cpp:893
-#: ../src/interface/bookmarks_dialog.cpp:946 ../src/interface/Options.cpp:156
-#: ../src/interface/sitemanager_dialog.cpp:717
-#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/bookmarks_dialog.cpp:946
 #: ../src/interface/filter_manager.cpp:527
 #: ../src/interface/filter_manager.cpp:570
-#: ../src/interface/osx_sandbox_userdirs.cpp:67
-#: ../src/interface/osx_sandbox_userdirs.cpp:138
 msgid "Error loading xml file"
 msgstr "Feil ved innlasting av xml-fil"
 
@@ -3683,21 +3684,20 @@ msgstr "Feil ved innlasting av xml-fil"
 msgid "Error saving queue"
 msgstr "Feil ved lagring av kø"
 
-#: ../src/interface/fzputtygen_interface.cpp:182
-#: ../src/interface/fzputtygen_interface.cpp:197
 #: ../src/interface/storj_key_interface.cpp:53
 #: ../src/interface/storj_key_interface.cpp:68
+#: ../src/interface/fzputtygen_interface.cpp:182
+#: ../src/interface/fzputtygen_interface.cpp:197
 msgid "Error starting program"
 msgstr "Feil ved oppstart av program"
 
-#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
-#: ../src/interface/sitemanager.cpp:480
-#: ../src/interface/verifycertdialog.cpp:30
-#: ../src/interface/bookmarks_dialog.cpp:433
-#: ../src/interface/bookmarks_dialog.cpp:988
-#: ../src/interface/xmlfunctions.cpp:20 ../src/interface/Options.cpp:190
 #: ../src/interface/sitemanager_dialog.cpp:800
 #: ../src/interface/sitemanager_dialog.cpp:1971
+#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
+#: ../src/interface/sitemanager.cpp:480 ../src/interface/xmlfunctions.cpp:20
+#: ../src/interface/Options.cpp:190 ../src/interface/verifycertdialog.cpp:30
+#: ../src/interface/bookmarks_dialog.cpp:433
+#: ../src/interface/bookmarks_dialog.cpp:988
 msgid "Error writing xml file"
 msgstr "Feil ved skriving til xml-fil"
 
@@ -3780,8 +3780,8 @@ msgstr "FTP - Usikret File Transfer Protocol"
 msgid "FTP Keep-alive"
 msgstr "Bevaring av FTP-tilkobling"
 
-#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 #: ../src/interface/settings/settingsdialog.cpp:126
+#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 msgid "FTP Proxy"
 msgstr "FTP-mellomtjener"
 
@@ -4008,8 +4008,8 @@ msgstr "Fila er endret"
 msgid "File lists"
 msgstr "Fillister"
 
-#: ../src/interface/edithandler.cpp:1903 ../src/interface/FileZilla.cpp:489
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/FileZilla.cpp:496 ../src/interface/edithandler.cpp:1903
 msgid "File not found"
 msgstr "Fil ikke funnet"
 
@@ -4057,15 +4057,15 @@ msgstr "Filoverføring pågår fremdeles."
 msgid "Filelist status &bars"
 msgstr "Status&bar til filliste"
 
-#: ../src/interface/search.cpp:164 ../src/interface/edithandler.cpp:1391
 #: ../src/interface/RemoteListView.cpp:442
-#: ../src/interface/filter_conditions_dialog.cpp:100
 #: ../src/interface/settings/optionspage_connection_sftp.cpp:85
-#: ../src/interface/LocalListView.cpp:314
+#: ../src/interface/search.cpp:164
+#: ../src/interface/filter_conditions_dialog.cpp:100
+#: ../src/interface/edithandler.cpp:1391 ../src/interface/LocalListView.cpp:314
 msgid "Filename"
 msgstr "Filnavn"
 
-#: ../src/engine/sftp/delete.cpp:16 ../src/engine/ftp/delete.cpp:31
+#: ../src/engine/ftp/delete.cpp:31 ../src/engine/sftp/delete.cpp:16
 #, c-format
 msgid "Filename cannot be constructed for directory %s and filename %s"
 msgstr "Klarte ikke å konstruere filnavn for mappa %s og filnavnet %s"
@@ -4078,8 +4078,8 @@ msgstr "Ugyldig filnavn"
 msgid "Filename unchanged"
 msgstr "Filnavn uendret"
 
-#: ../src/interface/edithandler.cpp:795
 #: ../src/interface/settings/optionspage_logging.cpp:50
+#: ../src/interface/edithandler.cpp:795
 msgid "Filename:"
 msgstr "Filnavn:"
 
@@ -4101,7 +4101,7 @@ msgstr "Filer som er åpnet for redigering nå"
 msgid "Files matching a filter rule are removed from directory listings."
 msgstr "Filer som samsvarer med filterregel blir fjernet fra mappevisning."
 
-#: ../src/interface/search.cpp:166 ../src/interface/RemoteListView.cpp:443
+#: ../src/interface/RemoteListView.cpp:443 ../src/interface/search.cpp:166
 #: ../src/interface/filter_conditions_dialog.cpp:104
 #: ../src/interface/LocalListView.cpp:315
 msgid "Filesize"
@@ -4111,7 +4111,7 @@ msgstr "Filstørrelse"
 msgid "Filesize format"
 msgstr "Filstørrelser"
 
-#: ../src/interface/search.cpp:167 ../src/interface/RemoteListView.cpp:444
+#: ../src/interface/RemoteListView.cpp:444 ../src/interface/search.cpp:167
 #: ../src/interface/LocalListView.cpp:316
 msgid "Filetype"
 msgstr "Filtype"
@@ -4363,10 +4363,10 @@ msgstr "Vertsnavnet begynner med «[», men slutter ikke på «]»."
 msgid "Host unreachable"
 msgstr "Fikk ikke forbindelse med tjeneren"
 
+#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/verifycertdialog.cpp:350
 #: ../src/interface/verifycertdialog.cpp:626
 #: ../src/interface/verifycertdialog.cpp:696
-#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/loginmanager.cpp:37 ../src/interface/loginmanager.cpp:165
 msgid "Host:"
 msgstr "Vertsnavn:"
@@ -4611,8 +4611,8 @@ msgid ""
 "TabFTP has no influence on the ports your system chooses."
 msgstr ""
 
-#: ../src/interface/netconfwizard.cpp:143
 #: ../src/interface/settings/optionspage_connection_active.cpp:74
+#: ../src/interface/netconfwizard.cpp:143
 msgid ""
 "In order to use active mode, TabFTP needs to know your external IP address."
 msgstr ""
@@ -4731,7 +4731,7 @@ msgstr "Ugyldig filsti"
 msgid "Invalid port given. The port has to be a value from 1 to 65535."
 msgstr "Ugyldig port angitt. Porten må være en verdi mellom 1 og 65535."
 
-#: ../src/interface/quickconnectbar.cpp:173 ../src/commonui/site.cpp:207
+#: ../src/commonui/site.cpp:207 ../src/interface/quickconnectbar.cpp:173
 msgid ""
 "Invalid protocol specified. Valid protocols are:\n"
 "ftp:// for normal FTP with optional encryption,\n"
@@ -4841,7 +4841,7 @@ msgstr "Språk"
 msgid "Language changed"
 msgstr "Språk endret"
 
-#: ../src/interface/search.cpp:168 ../src/interface/RemoteListView.cpp:445
+#: ../src/interface/RemoteListView.cpp:445 ../src/interface/search.cpp:168
 #: ../src/interface/LocalListView.cpp:317
 msgid "Last modified"
 msgstr "Sist endret"
@@ -4855,8 +4855,8 @@ msgid "Leave empty to keep existing data."
 msgstr ""
 
 #. @translator: Keep this string as short as possible
-#: ../src/interface/sitemanager_controls.cpp:377
 #: ../src/interface/settings/optionspage_passwords.cpp:95
+#: ../src/interface/sitemanager_controls.cpp:377
 msgid "Leave empty to keep existing password."
 msgstr "La feltet stå tomt for å beholde gjeldende passord."
 
@@ -4898,7 +4898,7 @@ msgid "Lo&west available port:"
 msgstr "L&avest tilgjengelig port:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:264
+#: ../src/interface/context_control.cpp:284
 msgid "Local"
 msgstr "Lokal"
 
@@ -4964,8 +4964,8 @@ msgstr "Loggfil"
 msgid "Logged in"
 msgstr "Logget inn"
 
-#: ../src/interface/settings/optionspage_logging.cpp:40
 #: ../src/interface/settings/settingsdialog.cpp:151
+#: ../src/interface/settings/optionspage_logging.cpp:40
 msgid "Logging"
 msgstr "Loggføring"
 
@@ -5121,9 +5121,9 @@ msgstr "Min Datamaskin"
 msgid "My Documents"
 msgstr "Mine Dokumenter"
 
-#: ../src/interface/sitemanager.cpp:203
 #: ../src/interface/sitemanager_dialog.cpp:703
 #: ../src/interface/sitemanager_dialog.cpp:706
+#: ../src/interface/sitemanager.cpp:203
 msgid "My Sites"
 msgstr "Tjenere"
 
@@ -5140,8 +5140,8 @@ msgstr "N/a"
 msgid "Name"
 msgstr "Navn"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Name already exists"
 msgstr "Navnet finnes allerede"
 
@@ -5199,11 +5199,12 @@ msgstr ""
 msgid "New &tab"
 msgstr "Ny &fane"
 
-#: ../src/interface/bookmarks_dialog.cpp:331
 #: ../src/interface/sitemanager_dialog.cpp:332
+#: ../src/interface/bookmarks_dialog.cpp:331
 msgid "New Book&mark"
 msgstr "Nytt bok&merke"
 
+#: ../src/interface/sitemanager_dialog.cpp:1888
 #: ../src/interface/sitemanager.cpp:389
 #: ../src/interface/bookmarks_dialog.cpp:57
 #: ../src/interface/bookmarks_dialog.cpp:122
@@ -5219,12 +5220,11 @@ msgstr "Nytt bok&merke"
 #: ../src/interface/bookmarks_dialog.cpp:680
 #: ../src/interface/bookmarks_dialog.cpp:701
 #: ../src/interface/bookmarks_dialog.cpp:958
-#: ../src/interface/sitemanager_dialog.cpp:1888
 msgid "New bookmark"
 msgstr "Nytt bokmerke"
 
-#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteListView.cpp:1452
+#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteTreeView.cpp:1305
 msgid "New directory"
 msgstr "Ny mappe"
@@ -5242,8 +5242,8 @@ msgstr "Nytt filter"
 msgid "New folder"
 msgstr "Ny mappe"
 
-#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 #: ../src/interface/sitemanager_dialog.cpp:1861
+#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 msgid "New site"
 msgstr "Ny tjener"
 
@@ -5348,9 +5348,10 @@ msgstr "Ingen støttede SOCKS5-autentiseringssmetoder"
 msgid "No username given."
 msgstr "Brukernavn ikke angitt."
 
-#: ../src/interface/sitemanager.cpp:25 ../src/interface/verifycertdialog.cpp:98
+#: ../src/interface/sitemanager.cpp:25
 #: ../src/interface/settings/optionspage_filelists.cpp:84
 #: ../src/interface/settings/optionspage_filelists.cpp:90
+#: ../src/interface/verifycertdialog.cpp:98
 msgid "None"
 msgstr "Ingen"
 
@@ -5419,14 +5420,13 @@ msgstr "Antall desimalplasser:"
 msgid "Number of retries has to be between 0 and 99."
 msgstr "Antall forsøk må være mellom 0 og 99."
 
-#: ../src/interface/verifycertdialog.cpp:389
-#: ../src/interface/edithandler.cpp:1205 ../src/interface/edithandler.cpp:1488
-#: ../src/interface/edithandler.cpp:1797
-#: ../src/interface/welcome_dialog.cpp:119 ../src/interface/listctrlex.cpp:742
-#: ../src/interface/filteredit.cpp:140
 #: ../src/interface/sftp_crypt_info_dlg.cpp:48
-#: ../src/interface/aboutdialog.cpp:133
+#: ../src/interface/welcome_dialog.cpp:119
 #: ../src/interface/settings/settingsdialog.cpp:71
+#: ../src/interface/verifycertdialog.cpp:389
+#: ../src/interface/aboutdialog.cpp:133 ../src/interface/edithandler.cpp:1205
+#: ../src/interface/edithandler.cpp:1488 ../src/interface/edithandler.cpp:1797
+#: ../src/interface/listctrlex.cpp:742 ../src/interface/filteredit.cpp:140
 #: ../src/interface/filter_manager.cpp:123
 msgid "OK"
 msgstr "OK"
@@ -5551,8 +5551,8 @@ msgstr "Andre SFTP-valg"
 msgid "Other:"
 msgstr "Annet:"
 
-#: ../src/interface/verifycertdialog.cpp:283
 #: ../src/interface/settings/optionspage_connection_ftp.cpp:37
+#: ../src/interface/verifycertdialog.cpp:283
 msgid "Overview"
 msgstr "Oversikt"
 
@@ -5597,7 +5597,7 @@ msgstr "Egen oppbyggingstype: %s\n"
 msgid "Owner permissions"
 msgstr "Eiertillatelser"
 
-#: ../src/interface/search.cpp:170 ../src/interface/RemoteListView.cpp:447
+#: ../src/interface/RemoteListView.cpp:447 ../src/interface/search.cpp:170
 msgid "Owner/Group"
 msgstr "Eier/Gruppe"
 
@@ -5629,7 +5629,7 @@ msgstr ""
 msgid "Pa&ssive (recommended)"
 msgstr "Pa&ssiv (anbefalt)"
 
-#: ../src/interface/Mainfrm.cpp:2775
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
 msgid "Parameter not a valid URL"
 msgstr "Parameteret er ikke en gyldig nettadresse"
 
@@ -5663,8 +5663,8 @@ msgstr "Passiv modus har blitt satt som standard overføringstype."
 msgid "Password required"
 msgstr "Passord nødvendig"
 
-#: ../src/interface/settings/optionspage_passwords.cpp:41
 #: ../src/interface/settings/settingsdialog.cpp:138
+#: ../src/interface/settings/optionspage_passwords.cpp:41
 msgid "Passwords"
 msgstr "Passord"
 
@@ -5673,13 +5673,13 @@ msgstr "Passord"
 msgid "Path"
 msgstr "Sti"
 
-#: ../src/engine/sftp/rmd.cpp:14 ../src/engine/ftp/rmd.cpp:28
-#: ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/ftp/rmd.cpp:28 ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/sftp/rmd.cpp:14
 #, c-format
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "Klarte ikke å konstruere sti for for mappa %s og undermappa %s"
 
-#: ../src/interface/Mainfrm.cpp:2733
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
 msgid "Path not found:"
 msgstr "Fant ikke sti:"
 
@@ -5700,7 +5700,7 @@ msgstr "Fjern ventende handlinger"
 msgid "Permission"
 msgstr "Tillatelse"
 
-#: ../src/interface/search.cpp:169 ../src/interface/RemoteListView.cpp:446
+#: ../src/interface/RemoteListView.cpp:446 ../src/interface/search.cpp:169
 msgid "Permissions"
 msgstr "Tillatelser"
 
@@ -5767,8 +5767,8 @@ msgid ""
 "Please enter a date of the form YYYY-MM-DD such as for example 2010-07-18."
 msgstr "Skriv inn en dato i formatet ÅÅÅÅ-MM-DD, som f.eks.2010-07-18."
 
-#: ../src/interface/settings/optionspage_transfer.cpp:201
 #: ../src/interface/speedlimits_dialog.cpp:110
+#: ../src/interface/settings/optionspage_transfer.cpp:201
 #, c-format
 msgid "Please enter a download speed limit greater or equal to 0 %s/s."
 msgstr "Velg en nedlastingsgrense som er høyere eller lik 0 %s/s."
@@ -5840,8 +5840,8 @@ msgstr "Skriv inn en gyldig portrekkevidde."
 msgid "Please enter an URL where to get your external address from"
 msgstr "Skriv inn en adresse til et sted hvor ekstern adresse kan hentes fra"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:206
 #: ../src/interface/speedlimits_dialog.cpp:116
+#: ../src/interface/settings/optionspage_transfer.cpp:206
 #, c-format
 msgid "Please enter an upload speed limit greater or equal to 0 %s/s."
 msgstr "Skriv inn en opplastingsgrense som er høyere eller lik 0 %s/s."
@@ -5872,8 +5872,8 @@ msgstr ""
 "systemer.\n"
 "Bruk anførselstegn rundt kommandoer og argumenter som inneholder mellomrom."
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Please enter the name of the directory which should be created:"
@@ -6041,8 +6041,8 @@ msgstr "Tildel plass i filsystemet før nedlasting"
 msgid "Preallocation"
 msgstr "Forhåndstildeling"
 
-#: ../src/interface/sitemanager.cpp:202
 #: ../src/interface/sitemanager_dialog.cpp:1538
+#: ../src/interface/sitemanager.cpp:202
 msgid "Predefined Sites"
 msgstr "Forhåndsdefinerte tjenere"
 
@@ -6215,10 +6215,10 @@ msgstr "Hurtigsøk:"
 msgid "Quick search cannot be opened if comparing directories."
 msgstr "Du kan ikke bruke hurtigsøk og sammenlikne mapper samtidig."
 
-#: ../src/interface/edithandler.cpp:1785
 #: ../src/interface/settings/optionspage_edit_associations.cpp:33
 #: ../src/interface/settings/optionspage_edit.cpp:41
 #: ../src/interface/settings/optionspage_edit.cpp:78
+#: ../src/interface/edithandler.cpp:1785
 msgid "Quoting rules"
 msgstr ""
 
@@ -6230,8 +6230,8 @@ msgstr "Start syst&emet på nytt"
 msgid "R&emote directory tree"
 msgstr "&Eksternt mappetre"
 
-#: ../src/interface/queueview_failed.cpp:40
 #: ../src/interface/queueview_successful.cpp:30
+#: ../src/interface/queueview_failed.cpp:40
 msgid "R&eset and requeue selected files"
 msgstr "&Nullstill og legg tilbake valgte filer i kø"
 
@@ -6277,7 +6277,7 @@ msgstr ""
 msgid "Really cancel current operation?"
 msgstr "Er du sikker på at du vil avbryte gjeldende handling?"
 
-#: ../src/interface/search.cpp:1736 ../src/interface/RemoteListView.cpp:1534
+#: ../src/interface/RemoteListView.cpp:1534 ../src/interface/search.cpp:1736
 #, c-format
 msgid "Really delete %d directory with its contents from the server?"
 msgid_plural ""
@@ -6285,14 +6285,14 @@ msgid_plural ""
 msgstr[0] "Er du sikker på at du vil slette %d mappe fra tjenermaskinen?"
 msgstr[1] "Er du sikker på at du vil slette %d mapper fra tjenermaskinen?"
 
-#: ../src/interface/search.cpp:1733 ../src/interface/RemoteListView.cpp:1531
+#: ../src/interface/RemoteListView.cpp:1531 ../src/interface/search.cpp:1733
 #, c-format
 msgid "Really delete %d file from the server?"
 msgid_plural "Really delete %d files from the server?"
 msgstr[0] "Er du sikker på at du vil slette %d fil fra tjeneren?"
 msgstr[1] "Er du sikker på at du vil slette %d filer fra tjeneren?"
 
-#: ../src/interface/search.cpp:1741 ../src/interface/RemoteListView.cpp:1539
+#: ../src/interface/RemoteListView.cpp:1539 ../src/interface/search.cpp:1741
 #, c-format
 msgid "Really delete %s and %s from the server?"
 msgstr "Er du sikker på at du vil slette %s og %s fra tjeneren?"
@@ -6345,7 +6345,7 @@ msgstr "Versjonsinformasjon inneholder ugyldig(e) tegn"
 msgid "Received multi-line response with more than %u lines."
 msgstr ""
 
-#: ../src/engine/sftp/list.cpp:131 ../src/engine/ftp/ftpcontrolsocket.cpp:113
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:113 ../src/engine/sftp/list.cpp:131
 msgid "Received too long response line from server, closing connection."
 msgstr ""
 
@@ -6446,9 +6446,9 @@ msgstr ""
 "absolutt filsti som støttes av tjenertypen (%s) som er valgt på "
 "hovedtjeneren."
 
+#: ../src/interface/sitemanager_dialog.cpp:935
 #: ../src/interface/bookmarks_dialog.cpp:546
 #: ../src/interface/bookmarks_dialog.cpp:551
-#: ../src/interface/sitemanager_dialog.cpp:935
 msgid "Remote path cannot be parsed. Make sure it is a valid absolute path."
 msgstr ""
 "Klarte ikke å tolke ekstern filsti. Kontroller at stien er en gyldig og "
@@ -6474,13 +6474,13 @@ msgstr ""
 msgid "Remote site:"
 msgstr "Ekstern tjener:"
 
-#: ../src/interface/queueview_failed.cpp:35
 #: ../src/interface/queueview_successful.cpp:25
+#: ../src/interface/queueview_failed.cpp:35
 msgid "Remove &all"
 msgstr "Fjern &alle"
 
-#: ../src/interface/queueview_failed.cpp:39
 #: ../src/interface/queueview_successful.cpp:29
+#: ../src/interface/queueview_failed.cpp:39
 msgid "Remove &selected"
 msgstr "Fjern &valgte"
 
@@ -6500,7 +6500,7 @@ msgstr "Gi nytt navn til valgt mappe"
 msgid "Rename selected files and directories"
 msgstr "Gi nytt navn til valgte filer og mapper"
 
-#: ../src/engine/sftp/rename.cpp:21 ../src/engine/ftp/rename.cpp:22
+#: ../src/engine/ftp/rename.cpp:22 ../src/engine/sftp/rename.cpp:21
 #, c-format
 msgid "Renaming '%s' to '%s'"
 msgstr "Endrer navn fra «%s» til «%s»"
@@ -6578,13 +6578,13 @@ msgstr ""
 "Å gjenoppta overføring av ASCII-filer kan skape problemer hvis tjener og "
 "klient bruker ulike formater for linjeendelse."
 
-#: ../src/engine/sftp/list.cpp:32 ../src/engine/storj/list.cpp:26
-#: ../src/engine/ftp/list.cpp:68
+#: ../src/engine/ftp/list.cpp:68 ../src/engine/sftp/list.cpp:32
+#: ../src/engine/storj/list.cpp:26
 #, c-format
 msgid "Retrieving directory listing of \"%s\"..."
 msgstr "Mottar mappeliste for «%s» …"
 
-#: ../src/engine/sftp/list.cpp:29 ../src/engine/ftp/list.cpp:65
+#: ../src/engine/ftp/list.cpp:65 ../src/engine/sftp/list.cpp:29
 msgid "Retrieving directory listing..."
 msgstr "Mottar mappeliste …"
 
@@ -6652,7 +6652,7 @@ msgstr ""
 msgid "SFTP"
 msgstr "SFTP"
 
-#: ../src/interface/FileZilla.cpp:468
+#: ../src/interface/FileZilla.cpp:475
 msgid "SFTP support"
 msgstr "SFTP-støtte"
 
@@ -6670,8 +6670,8 @@ msgstr "SOCKS5 støtter ikke brukernavn og passord på over 255 tegn."
 msgid "SQLite:"
 msgstr "SQLite:"
 
-#: ../src/interface/asksavepassworddialog.cpp:45
 #: ../src/interface/settings/optionspage_passwords.cpp:47
+#: ../src/interface/asksavepassworddialog.cpp:45
 msgid "Sa&ve passwords protected by a master password"
 msgstr "&Beskytt lagrede passord med et hovedpassord"
 
@@ -6683,8 +6683,8 @@ msgstr ""
 msgid "Satellite:"
 msgstr ""
 
-#: ../src/interface/asksavepassworddialog.cpp:43
 #: ../src/interface/settings/optionspage_passwords.cpp:43
+#: ../src/interface/asksavepassworddialog.cpp:43
 msgid "Sav&e passwords"
 msgstr "&Lagre passord"
 
@@ -6772,8 +6772,8 @@ msgid ""
 "Select default action to perform if target file of a transfer already exists."
 msgstr "Velg hva som skal skje som standard når målfiler finnes allerede."
 
-#: ../src/interface/edithandler.cpp:1882
 #: ../src/interface/settings/optionspage_edit.cpp:173
+#: ../src/interface/edithandler.cpp:1882
 msgid "Select default editor"
 msgstr "Velg standard redigeringsprogram"
 
@@ -6899,8 +6899,8 @@ msgstr "%s og %s er valgt. Total størrelse: %s"
 msgid "Selected %s and %s. Total size: At least %s"
 msgstr "%s og %s er valgt. Total størrelse: minst %s"
 
-#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 msgid "Selected editor does not exist."
 msgstr "Valgt redigeringsprogram finnes ikke."
 
@@ -7073,8 +7073,8 @@ msgstr "Krypteringsmetode (tjener til klient):"
 msgid "Server/Local file"
 msgstr "Tjener-/lokal fil"
 
-#: ../src/interface/edithandler.cpp:810
 #: ../src/interface/manual_transfer.cpp:133
+#: ../src/interface/edithandler.cpp:810
 msgid "Server:"
 msgstr "Tjener:"
 
@@ -7086,7 +7086,7 @@ msgstr "Detaljer om økt"
 msgid "Set &Priority"
 msgstr "Velg &prioritet"
 
-#: ../src/engine/sftp/chmod.cpp:18 ../src/engine/ftp/chmod.cpp:18
+#: ../src/engine/ftp/chmod.cpp:18 ../src/engine/sftp/chmod.cpp:18
 #, c-format
 msgid "Setting permissions of '%s' to '%s'"
 msgstr "Endrer tillatelser for «%s» til «%s»"
@@ -7160,6 +7160,9 @@ msgstr "Tjeneroppsett"
 msgid "Site Manager - Cannot remember password"
 msgstr "Tjeneroppsett - klarte ikke å lagre passord"
 
+#: ../src/interface/sitemanager_dialog.cpp:937
+#: ../src/interface/sitemanager_dialog.cpp:946
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/sitemanager_controls.cpp:706
 #: ../src/interface/sitemanager_controls.cpp:717
 #: ../src/interface/sitemanager_controls.cpp:775
@@ -7176,9 +7179,6 @@ msgstr "Tjeneroppsett - klarte ikke å lagre passord"
 #: ../src/interface/sitemanager_controls.cpp:1723
 #: ../src/interface/sitemanager_controls.cpp:1737
 #: ../src/interface/sitemanager_controls.cpp:1761
-#: ../src/interface/sitemanager_dialog.cpp:937
-#: ../src/interface/sitemanager_dialog.cpp:946
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid "Site Manager - Invalid data"
 msgstr "Tjeneroppsett - ugyldige data"
 
@@ -7248,8 +7248,8 @@ msgstr "Hopper over opplasting av %s"
 msgid "Some files are still being edited or need to be uploaded."
 msgstr "Noen eksterne filer blir fremdeles redigert eller må lastes opp."
 
-#: ../src/interface/netconfwizard.cpp:130
 #: ../src/interface/settings/optionspage_connection_passive.cpp:34
+#: ../src/interface/netconfwizard.cpp:130
 msgid ""
 "Some misconfigured remote servers which are behind a router, may reply with "
 "their local IP address."
@@ -7294,8 +7294,8 @@ msgstr "Kildefil:"
 msgid "Speed Limits"
 msgstr "Fartsgrenser"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:71
 #: ../src/interface/speedlimits_dialog.cpp:41
+#: ../src/interface/settings/optionspage_transfer.cpp:71
 msgid "Speed limits"
 msgstr "Fartsgrenser"
 
@@ -7336,16 +7336,14 @@ msgstr "Åpne tjeneroppsett ved oppstart"
 msgid "Started update check on %s\n"
 msgstr "Begynte å se etter oppdateringer %s\n"
 
-#: ../src/engine/sftp/filetransfer.cpp:36
+#: ../src/engine/ftp/filetransfer.cpp:46 ../src/engine/sftp/filetransfer.cpp:36
 #: ../src/engine/storj/file_transfer.cpp:40
-#: ../src/engine/ftp/filetransfer.cpp:46
 #, c-format
 msgid "Starting download of %s"
 msgstr "Starter nedlasting av %s"
 
-#: ../src/engine/sftp/filetransfer.cpp:39
+#: ../src/engine/ftp/filetransfer.cpp:49 ../src/engine/sftp/filetransfer.cpp:39
 #: ../src/engine/storj/file_transfer.cpp:43
-#: ../src/engine/ftp/filetransfer.cpp:49
 #, c-format
 msgid "Starting upload of %s"
 msgstr "Starter opplasting av %s"
@@ -7358,7 +7356,7 @@ msgstr "Starter lokal filliste på valgt sti"
 msgid "State or province:"
 msgstr "Stat eller provins:"
 
-#: ../src/interface/edithandler.cpp:1394 ../src/interface/queue.cpp:1330
+#: ../src/interface/queue.cpp:1330 ../src/interface/edithandler.cpp:1394
 msgid "Status"
 msgstr "Status"
 
@@ -7388,7 +7386,7 @@ msgstr ""
 msgid "Storj - Decentralized Cloud Storage"
 msgstr "Storj - desentralisert fjernlagring"
 
-#: ../src/interface/FileZilla.cpp:475
+#: ../src/interface/FileZilla.cpp:482
 msgid "Storj support"
 msgstr "Storj-støtte"
 
@@ -7420,14 +7418,14 @@ msgstr ""
 "Symbolske lenker til filer påvirkes ikke av dette valget, da slike alltid "
 "slettes."
 
-#: ../src/interface/state.cpp:286 ../src/interface/state.cpp:319
-#: ../src/interface/state.cpp:326 ../src/interface/state.cpp:337
-#: ../src/interface/state.cpp:436 ../src/interface/state.cpp:444
-#: ../src/interface/state.cpp:452 ../src/interface/state.cpp:1107
-#: ../src/interface/state.cpp:1172 ../src/interface/state.cpp:1180
-#: ../src/interface/state.cpp:1187 ../src/interface/state.cpp:1196
-#: ../src/interface/state.cpp:1203 ../src/interface/state.cpp:1239
-#: ../src/interface/toolbar.cpp:113
+#: ../src/interface/toolbar.cpp:113 ../src/interface/state.cpp:286
+#: ../src/interface/state.cpp:319 ../src/interface/state.cpp:326
+#: ../src/interface/state.cpp:337 ../src/interface/state.cpp:436
+#: ../src/interface/state.cpp:444 ../src/interface/state.cpp:452
+#: ../src/interface/state.cpp:1107 ../src/interface/state.cpp:1172
+#: ../src/interface/state.cpp:1180 ../src/interface/state.cpp:1187
+#: ../src/interface/state.cpp:1196 ../src/interface/state.cpp:1203
+#: ../src/interface/state.cpp:1239
 msgid "Synchronized browsing"
 msgstr "Synkronisert filbehandling"
 
@@ -7440,10 +7438,11 @@ msgstr "Synkronisert filbehandling er avslått."
 msgid "Syntax error"
 msgstr "Syntaksfeil"
 
-#: ../src/interface/Mainfrm.cpp:2735 ../src/interface/Mainfrm.cpp:2777
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
-#: ../src/interface/cmdline.cpp:104
+#: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
+#: ../src/interface/Mainfrm.cpp:2908
 msgid "Syntax error in command line"
 msgstr "Syntaksfeil på kommandolinja"
 
@@ -7487,7 +7486,7 @@ msgstr ""
 msgid "TTL expired"
 msgstr "TTL utløpt"
 
-#: ../src/interface/FileZilla.cpp:344
+#: ../src/interface/FileZilla.cpp:351
 msgid "TabFTP Error"
 msgstr ""
 
@@ -7517,7 +7516,7 @@ msgstr "Målfila finnes allerede"
 msgid "Target file:"
 msgstr "Målfil:"
 
-#: ../src/interface/file_utils.cpp:407 ../src/interface/RemoteListView.cpp:2908
+#: ../src/interface/RemoteListView.cpp:2908 ../src/interface/file_utils.cpp:407
 msgid "Target filename already exists!"
 msgstr "Målfila finnes allerede!"
 
@@ -7620,8 +7619,8 @@ msgstr ""
 msgid "The entered filter name already exists, please choose a different name."
 msgstr "Aktuelt filternavn finnes allerede. Velg et annet navn."
 
-#: ../src/interface/asksavepassworddialog.cpp:99
 #: ../src/interface/settings/optionspage_passwords.cpp:200
+#: ../src/interface/asksavepassworddialog.cpp:99
 msgid "The entered passwords are not the same."
 msgstr "Du skrev inn to ulike passord."
 
@@ -7690,7 +7689,7 @@ msgstr ""
 "Klarte ikke å åpne fila «%s».\n"
 "Tilordnet program mislyktes"
 
-#: ../src/interface/sitemanager_dialog.cpp:723 ../src/interface/import.cpp:91
+#: ../src/interface/import.cpp:91 ../src/interface/sitemanager_dialog.cpp:723
 #, c-format
 msgid ""
 "The file '%s' has been created by a more recent version of TabFTP.\n"
@@ -7777,8 +7776,8 @@ msgstr ""
 "Den laveste tilgjengelige porten må være mindre eller lik den høyeste "
 "tilgjengelige porten."
 
-#: ../src/interface/asksavepassworddialog.cpp:104
 #: ../src/interface/settings/optionspage_passwords.cpp:209
+#: ../src/interface/asksavepassworddialog.cpp:104
 msgid "The master password needs to be at least 8 characters long."
 msgstr "Hovedpassord må bestå av minst 8 tegn."
 
@@ -8135,8 +8134,8 @@ msgstr "Vil du godkjenne verten og fortsette med å koble til?"
 msgid "Try again"
 msgstr "Prøv igjen"
 
-#: ../src/interface/edithandler.cpp:1392
 #: ../src/interface/bookmarks_dialog.cpp:65
+#: ../src/interface/edithandler.cpp:1392
 msgid "Type"
 msgstr "Type"
 
@@ -8173,9 +8172,9 @@ msgstr ""
 msgid "Unit:"
 msgstr "Enhet:"
 
-#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/interface/verifyhostkeydialog.cpp:63
 #: ../src/interface/sftp_crypt_info_dlg.cpp:31
+#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/engine/sizeformatting.cpp:147
 msgid "Unknown"
 msgstr "Ukjent"
@@ -8354,8 +8353,8 @@ msgstr "Bruk &selvvalgt redigeringsprogram:"
 msgid "Use &default editor for text files"
 msgstr "Bruk &standard redigeringsprogram for tekstfiler"
 
-#: ../src/interface/bookmarks_dialog.cpp:102
 #: ../src/interface/sitemanager_dialog.cpp:282
+#: ../src/interface/bookmarks_dialog.cpp:102
 msgid "Use &synchronized browsing"
 msgstr "Bruk &synkronisert filbehandling"
 
@@ -8407,8 +8406,8 @@ msgstr "Bruk følgende porter:"
 msgid "Use the server's external IP address instead"
 msgstr "Bruk tjenerens eksterne IP-adresse i stedet"
 
-#: ../src/interface/netconfwizard.cpp:153
 #: ../src/interface/settings/optionspage_connection_active.cpp:82
+#: ../src/interface/netconfwizard.cpp:153
 msgid ""
 "Use this if you're behind a router and have a static external IP address."
 msgstr ""
@@ -8709,8 +8708,8 @@ msgstr "Du må skrive inn en ekstern mappe."
 msgid "You have to enter a resolver."
 msgstr ""
 
-#: ../src/interface/netconfwizard.cpp:337
 #: ../src/interface/settings/optionspage_connection_active.cpp:175
+#: ../src/interface/netconfwizard.cpp:337
 msgid "You have to enter a valid IPv4 address."
 msgstr "Du må skrive inn en gyldig IPv4-adresse."
 
@@ -8778,15 +8777,15 @@ msgstr ""
 msgid "You need to enter an access grant."
 msgstr ""
 
+#: ../src/interface/sitemanager_dialog.cpp:946
 #: ../src/interface/bookmarks_dialog.cpp:142
 #: ../src/interface/bookmarks_dialog.cpp:561
-#: ../src/interface/sitemanager_dialog.cpp:946
 msgid "You need to enter at least one path, empty bookmarks are not supported."
 msgstr "Du må skrive inn minst én filsti. Tomme bokmerker støttes ikke."
 
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/bookmarks_dialog.cpp:148
 #: ../src/interface/bookmarks_dialog.cpp:567
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid ""
 "You need to enter both a local and a remote path to enable synchronized "
 "browsing for this bookmark."

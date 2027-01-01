@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kab\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2026-01-16 20:13+0800\n"
+"POT-Creation-Date: 2027-01-01 20:28+0800\n"
 "PO-Revision-Date: 2020-05-15 11:09+0100\n"
 "Last-Translator: Yacine Bouklif <yacinebouklif@gmail.com>\n"
 "Language-Team: kabyle\n"
@@ -43,18 +43,18 @@ msgid_plural "%d directories"
 msgstr[0] "%d n ukaram"
 msgstr[1] "%d n yikaramen"
 
-#: ../src/interface/search.cpp:1331 ../src/interface/search.cpp:1740
-#: ../src/interface/RemoteListView.cpp:1538
+#: ../src/interface/RemoteListView.cpp:1538 ../src/interface/search.cpp:1331
+#: ../src/interface/search.cpp:1740
 #, c-format
 msgid "%d directory with its contents"
 msgid_plural "%d directories with their contents"
 msgstr[0] "%d n ukaram akked ugbur-ines"
 msgstr[1] "%d n yikaramen akked yigburen-nnsen"
 
-#: ../src/interface/search.cpp:1330 ../src/interface/search.cpp:1739
-#: ../src/interface/filelist_statusbar.cpp:59
-#: ../src/interface/filelist_statusbar.cpp:84
 #: ../src/interface/RemoteListView.cpp:1537
+#: ../src/interface/filelist_statusbar.cpp:59
+#: ../src/interface/filelist_statusbar.cpp:84 ../src/interface/search.cpp:1330
+#: ../src/interface/search.cpp:1739
 #, c-format
 msgid "%d file"
 msgid_plural "%d files"
@@ -143,7 +143,7 @@ msgid_plural "%s bytes"
 msgstr[0] "%s n uṭamḍan"
 msgstr[1] "%s n yiṭamḍanen"
 
-#: ../src/interface/FileZilla.cpp:488
+#: ../src/interface/FileZilla.cpp:495
 #, c-format
 msgid ""
 "%s could not be found. Without this component of TabFTP, %s will not work.\n"
@@ -199,9 +199,9 @@ msgstr "ID n umiḍan:"
 msgid "&Account:"
 msgstr "A&miḍan:"
 
+#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 #: ../src/interface/netconfwizard.cpp:111
 #: ../src/interface/sitemanager_controls.cpp:1309
-#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 msgid "&Active"
 msgstr "U&rmid"
 
@@ -270,8 +270,9 @@ msgstr ""
 msgid "&Ask your operating system for the external IP address"
 msgstr "S&teqsi anagraw n wammud inek ɣef tansa IP tuffiɣt"
 
-#: ../src/interface/statusbar.cpp:578 ../src/interface/menu_bar.cpp:100
+#: ../src/interface/menu_bar.cpp:100
 #: ../src/interface/settings/optionspage_filetype.cpp:48
+#: ../src/interface/statusbar.cpp:578
 msgid "&Auto"
 msgstr "A&wurman"
 
@@ -283,8 +284,9 @@ msgstr "Tifin ta&wurmant"
 msgid "&Background color:"
 msgstr "Ini n u&gilal:"
 
-#: ../src/interface/statusbar.cpp:580 ../src/interface/menu_bar.cpp:102
+#: ../src/interface/menu_bar.cpp:102
 #: ../src/interface/settings/optionspage_filetype.cpp:52
+#: ../src/interface/statusbar.cpp:580
 msgid "&Binary"
 msgstr "&Imisin"
 
@@ -303,11 +305,11 @@ msgstr "I&nurifen"
 msgid "&Browse"
 msgstr ""
 
-#: ../src/interface/search.cpp:1343 ../src/interface/edithandler.cpp:1792
-#: ../src/interface/bookmarks_dialog.cpp:94
-#: ../src/interface/sitemanager_controls.cpp:1144
 #: ../src/interface/sitemanager_dialog.cpp:277
 #: ../src/interface/settings/optionspage_edit.cpp:71
+#: ../src/interface/search.cpp:1343 ../src/interface/bookmarks_dialog.cpp:94
+#: ../src/interface/edithandler.cpp:1792
+#: ../src/interface/sitemanager_controls.cpp:1144
 msgid "&Browse..."
 msgstr "&Snirem..."
 
@@ -355,14 +357,14 @@ msgstr "&Nɣel tuqqna tamirant ɣer umsefrak n yisemlen..."
 msgid "&Copy to clipboard"
 msgstr "&Nɣel ɣer tecfawit"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "&Create directory"
 msgstr "S&nulfu-d akaram"
 
-#: ../src/interface/context_control.cpp:653
+#: ../src/interface/context_control.cpp:666
 msgid "&Create new tab"
 msgstr "S&nulfu-d iccer amaynu"
 
@@ -386,11 +388,10 @@ msgstr "Tigawt n &lexṣas ɣef yifuyla i yellan..."
 msgid "&Delay between failed login attempts:"
 msgstr "A&menḍar gar yineɛruḍen n unekcum ur neddi ara:"
 
+#: ../src/interface/sitemanager_dialog.cpp:334
 #: ../src/interface/LocalTreeView.cpp:1167
 #: ../src/interface/bookmarks_dialog.cpp:333
-#: ../src/interface/filteredit.cpp:100
-#: ../src/interface/sitemanager_dialog.cpp:334
-#: ../src/interface/LocalListView.cpp:891
+#: ../src/interface/filteredit.cpp:100 ../src/interface/LocalListView.cpp:891
 msgid "&Delete"
 msgstr "&Kkes"
 
@@ -486,8 +487,8 @@ msgstr "Ẓreg"
 msgid "&Edit filter rules..."
 msgstr "Ẓreg ilugan n testayt..."
 
-#: ../src/interface/statusbar.cpp:568 ../src/interface/menu_bar.cpp:71
-#: ../src/interface/menu_bar.cpp:110 ../src/interface/Mainfrm.cpp:2630
+#: ../src/interface/menu_bar.cpp:71 ../src/interface/menu_bar.cpp:110
+#: ../src/interface/statusbar.cpp:568 ../src/interface/Mainfrm.cpp:2630
 msgid "&Enable"
 msgstr "Sermed"
 
@@ -495,8 +496,8 @@ msgstr "Sermed"
 msgid "&Enable compression"
 msgstr "Sermed askussem"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:73
 #: ../src/interface/speedlimits_dialog.cpp:56
+#: ../src/interface/settings/optionspage_transfer.cpp:73
 msgid "&Enable speed limits"
 msgstr "Sermed tilisa n urured"
 
@@ -520,8 +521,8 @@ msgstr "Selkem"
 msgid "&Export Site Manager entries"
 msgstr "Sifeḍ inekcumen n umsefrak n yisemlen"
 
-#: ../src/interface/menu_bar.cpp:39
 #: ../src/interface/sitemanager_dialog.cpp:1919
+#: ../src/interface/menu_bar.cpp:39
 msgid "&Export..."
 msgstr "Sifeḍ..."
 
@@ -610,8 +611,8 @@ msgstr "&HTTP/1.1 s useqdec n tarrayt CONNECT"
 msgid "&Help"
 msgstr "Tallelt"
 
-#: ../src/interface/menu_bar.cpp:76 ../src/interface/Mainfrm.cpp:2637
-#: ../src/interface/search.cpp:698
+#: ../src/interface/menu_bar.cpp:76 ../src/interface/search.cpp:698
+#: ../src/interface/Mainfrm.cpp:2637
 msgid "&Hide identical files"
 msgstr "Ffer ifuyla yugdan"
 
@@ -677,8 +678,8 @@ msgstr "Eg talast i wemḍan n tuqqniwin ɣef tikkelt"
 msgid "&Local directory tree"
 msgstr "Aseklu n yikaramen idiganen"
 
-#: ../src/interface/bookmarks_dialog.cpp:87
 #: ../src/interface/sitemanager_dialog.cpp:271
+#: ../src/interface/bookmarks_dialog.cpp:87
 msgid "&Local directory:"
 msgstr "Akaram adigan:"
 
@@ -754,14 +755,14 @@ msgstr "Lqem amaynut yewjed !"
 msgid "&Next >"
 msgstr "Uḍfir >"
 
-#: ../src/interface/edithandler.cpp:834 ../src/interface/edithandler.cpp:1215
-#: ../src/interface/dialogex.cpp:325
+#: ../src/interface/dialogex.cpp:325 ../src/interface/edithandler.cpp:834
+#: ../src/interface/edithandler.cpp:1215
 msgid "&No"
 msgstr "Ala"
 
-#: ../src/interface/QueueView.cpp:1822
 #: ../src/interface/settings/optionspage_proxy.cpp:48
 #: ../src/interface/settings/optionspage_ftpproxy.cpp:49
+#: ../src/interface/QueueView.cpp:1822
 msgid "&None"
 msgstr "Ulac"
 
@@ -773,22 +774,21 @@ msgstr "Amagnu"
 msgid "&Numeric value:"
 msgstr "Azal umḍin:"
 
+#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/inputdialog.cpp:27
+#: ../src/interface/verifyhostkeydialog.cpp:73
+#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/manual_transfer.cpp:179
+#: ../src/interface/osx_sandbox_userdirs.cpp:311
+#: ../src/interface/asksavepassworddialog.cpp:65
 #: ../src/interface/verifycertdialog.cpp:636
 #: ../src/interface/verifycertdialog.cpp:706
-#: ../src/interface/asksavepassworddialog.cpp:65
-#: ../src/interface/inputdialog.cpp:27
-#: ../src/interface/bookmarks_dialog.cpp:338
-#: ../src/interface/clearprivatedata.cpp:52
-#: ../src/interface/verifyhostkeydialog.cpp:73
-#: ../src/interface/manual_transfer.cpp:179
-#: ../src/interface/chmoddialog.cpp:155
-#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/bookmarks_dialog.cpp:338 ../src/interface/dialogex.cpp:313
 #: ../src/interface/loginmanager.cpp:71 ../src/interface/loginmanager.cpp:237
-#: ../src/interface/loginmanager.cpp:348 ../src/interface/dialogex.cpp:313
-#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/loginmanager.cpp:348 ../src/interface/chmoddialog.cpp:155
 #: ../src/interface/fileexistsdlg.cpp:100
-#: ../src/interface/osx_sandbox_userdirs.cpp:311
-#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/clearprivatedata.cpp:52
 msgid "&OK"
 msgstr "Ih"
 
@@ -867,8 +867,8 @@ msgstr ""
 msgid "&Remember password until TabFTP is closed"
 msgstr ""
 
-#: ../src/interface/bookmarks_dialog.cpp:98
 #: ../src/interface/sitemanager_dialog.cpp:279
+#: ../src/interface/bookmarks_dialog.cpp:98
 msgid "&Remote directory:"
 msgstr "Akaram agemmaḍ:"
 
@@ -888,17 +888,17 @@ msgstr "Kkes"
 msgid "&Remove key"
 msgstr "Kkes tasarut"
 
-#: ../src/interface/QueueView.cpp:1809
 #: ../src/interface/osx_sandbox_userdirs.cpp:306
+#: ../src/interface/QueueView.cpp:1809
 msgid "&Remove selected"
 msgstr "Kkes tafrayt"
 
-#: ../src/interface/LocalTreeView.cpp:1168
-#: ../src/interface/bookmarks_dialog.cpp:332
-#: ../src/interface/filteredit.cpp:101 ../src/interface/RemoteListView.cpp:1183
-#: ../src/interface/RemoteTreeView.cpp:910
 #: ../src/interface/sitemanager_dialog.cpp:333
-#: ../src/interface/LocalListView.cpp:892
+#: ../src/interface/RemoteListView.cpp:1183
+#: ../src/interface/LocalTreeView.cpp:1168
+#: ../src/interface/RemoteTreeView.cpp:910
+#: ../src/interface/bookmarks_dialog.cpp:332
+#: ../src/interface/filteredit.cpp:101 ../src/interface/LocalListView.cpp:892
 msgid "&Rename"
 msgstr "Snifel isem"
 
@@ -1149,7 +1149,7 @@ msgstr ""
 msgid "&View"
 msgstr "Tamuɣli"
 
-#: ../src/interface/search.cpp:1274 ../src/interface/RemoteListView.cpp:1173
+#: ../src/interface/RemoteListView.cpp:1173 ../src/interface/search.cpp:1274
 msgid "&View/Edit"
 msgstr "Tamuɣli/Taẓrigt"
 
@@ -1165,8 +1165,8 @@ msgstr "Deg unadi n yileqman, nadi ɣef:"
 msgid "&Write"
 msgstr "Aru"
 
-#: ../src/interface/edithandler.cpp:831 ../src/interface/edithandler.cpp:1212
-#: ../src/interface/dialogex.cpp:321
+#: ../src/interface/dialogex.cpp:321 ../src/interface/edithandler.cpp:831
+#: ../src/interface/edithandler.cpp:1212
 msgid "&Yes"
 msgstr "Ih"
 
@@ -1246,10 +1246,10 @@ msgstr ""
 msgid "(example: %Y-%m-%d)"
 msgstr "(amedya: %Y-%m-%d)"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:84
-#: ../src/interface/settings/optionspage_transfer.cpp:92
 #: ../src/interface/speedlimits_dialog.cpp:68
 #: ../src/interface/speedlimits_dialog.cpp:72
+#: ../src/interface/settings/optionspage_transfer.cpp:84
+#: ../src/interface/settings/optionspage_transfer.cpp:92
 #, c-format
 msgid "(in %s/s)"
 msgstr "(en %s/s)"
@@ -1358,8 +1358,8 @@ msgstr "Yella yakan unurif s yisem-agi. Sekcem awal-nniḍen."
 msgid "A default editor needs to be set."
 msgstr "Ilaq ad tesbaduḍ amaẓrag n lexṣas."
 
-#: ../src/interface/state.cpp:919 ../src/interface/RemoteListView.cpp:272
-#: ../src/interface/RemoteTreeView.cpp:115
+#: ../src/interface/RemoteListView.cpp:272
+#: ../src/interface/RemoteTreeView.cpp:115 ../src/interface/state.cpp:919
 msgid "A directory cannot be dragged into one of its subdirectories."
 msgstr "Akaram ulamek ara t-tesmuttiḍ ɣer yiwen gar yikaramen-agi inaddawen."
 
@@ -1385,7 +1385,7 @@ msgstr ""
 "Afaylu s yisem-agi la d-yettili usiẓreg ines. Ttxil-k medl-it sakin ɛreḍ "
 "tikkelt-nniḍen."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid ""
 "A local filename could not be decoded.\n"
 "Please make sure the LC_CTYPE (or LC_ALL) environment variable is set "
@@ -1399,8 +1399,8 @@ msgstr ""
 "Skud ur tseɣtḍ ara ayagi, ad xaṣṣen yifuyla di tebdart.\n"
 "Ulacilɣa-nniḍe ara yettwabeqqeḍen di tɣimit-agi."
 
-#: ../src/interface/asksavepassworddialog.cpp:61
 #: ../src/interface/settings/optionspage_passwords.cpp:60
+#: ../src/interface/asksavepassworddialog.cpp:61
 msgid ""
 "A lost master password cannot be recovered! Please thoroughly memorize your "
 "password."
@@ -1437,8 +1437,9 @@ msgstr ""
 "Tamhelt tanmeggagt la tetteddu yerna inig yemtawan yermed.\n"
 "Ad tesnseḍ inig yemtawan u ad tekkemeleḍ asiẓreg n ukaram?"
 
-#: ../src/interface/statusbar.cpp:579 ../src/interface/menu_bar.cpp:101
+#: ../src/interface/menu_bar.cpp:101
 #: ../src/interface/settings/optionspage_filetype.cpp:50
+#: ../src/interface/statusbar.cpp:579
 msgid "A&SCII"
 msgstr "A&SCII"
 
@@ -1824,8 +1825,8 @@ msgstr "Agalis aberkan"
 msgid "Blue"
 msgstr "Anili"
 
-#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 #: ../src/interface/sitemanager_dialog.cpp:388
+#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 msgid "Bookmark"
 msgstr "Anurif"
 
@@ -1872,12 +1873,12 @@ msgstr "Kkes kulec"
 msgid "C&omparative search"
 msgstr "Anadi s usnemhel"
 
-#: ../src/interface/search.cpp:1282 ../src/interface/RemoteListView.cpp:1184
+#: ../src/interface/RemoteListView.cpp:1184 ../src/interface/search.cpp:1282
 #: ../src/interface/RemoteTreeView.cpp:911
 msgid "C&opy URL(s) to clipboard"
 msgstr "Nɣel tansa (win) n URL ɣer tecfawit"
 
-#: ../src/interface/search.cpp:1278 ../src/interface/RemoteListView.cpp:1185
+#: ../src/interface/RemoteListView.cpp:1185 ../src/interface/search.cpp:1278
 #: ../src/interface/RemoteTreeView.cpp:912
 msgid "C&opy URL(s) with password to clipboard"
 msgstr "Nɣel tansa (win) n URL s wawal n uɛeddi ɣer tecfawit"
@@ -1902,26 +1903,26 @@ msgstr "Timeẓluyin n CPU:"
 msgid "Calculating timezone offset of server..."
 msgstr "Asiḍen n usekḥer n tmennaḍt tasragant n uqeddac..."
 
+#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/sitemanager_dialog.cpp:349
+#: ../src/interface/inputdialog.cpp:31
+#: ../src/interface/verifyhostkeydialog.cpp:77
+#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/manual_transfer.cpp:184
+#: ../src/interface/osx_sandbox_userdirs.cpp:315
+#: ../src/interface/settings/settingsdialog.cpp:75
+#: ../src/interface/asksavepassworddialog.cpp:69
 #: ../src/interface/verifycertdialog.cpp:393
 #: ../src/interface/verifycertdialog.cpp:643
 #: ../src/interface/verifycertdialog.cpp:713
-#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
-#: ../src/interface/asksavepassworddialog.cpp:69
-#: ../src/interface/inputdialog.cpp:31
-#: ../src/interface/bookmarks_dialog.cpp:342
-#: ../src/interface/clearprivatedata.cpp:56 ../src/interface/listctrlex.cpp:745
-#: ../src/interface/verifyhostkeydialog.cpp:77
-#: ../src/interface/manual_transfer.cpp:184
-#: ../src/interface/chmoddialog.cpp:160 ../src/interface/filteredit.cpp:143
-#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/bookmarks_dialog.cpp:342 ../src/interface/dialogex.cpp:317
 #: ../src/interface/loginmanager.cpp:75 ../src/interface/loginmanager.cpp:241
-#: ../src/interface/loginmanager.cpp:353 ../src/interface/dialogex.cpp:317
-#: ../src/interface/sitemanager_dialog.cpp:349
-#: ../src/interface/settings/settingsdialog.cpp:75
-#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/loginmanager.cpp:353 ../src/interface/chmoddialog.cpp:160
+#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
+#: ../src/interface/listctrlex.cpp:745 ../src/interface/filteredit.cpp:143
 #: ../src/interface/fileexistsdlg.cpp:104
-#: ../src/interface/osx_sandbox_userdirs.cpp:315
-#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/clearprivatedata.cpp:56
 msgid "Cancel"
 msgstr "Sefsex"
 
@@ -1950,7 +1951,7 @@ msgid ""
 msgstr ""
 "Ulamek abeddel n ukaram, tella yakan temhelt n usnirem imtawan i yetteddun."
 
-#: ../src/interface/context_control.cpp:468
+#: ../src/interface/context_control.cpp:481
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1958,7 +1959,7 @@ msgstr ""
 "D awezɣi amdal n yiccer ticki ur yestufa ara.\n"
 "Tebɣiḍ ad tsefsxeḍ tamhelt tamirant u ad tmedleḍ iccer?"
 
-#: ../src/interface/context_control.cpp:600
+#: ../src/interface/context_control.cpp:613
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -1999,8 +2000,8 @@ msgstr ""
 msgid "Cannot load key file"
 msgstr "D awezɣi asali n ufaylu yufraren"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Cannot rename entry"
 msgstr "D awezɣi abeddel n yisem n unekcum"
 
@@ -2080,7 +2081,7 @@ msgstr "Beddel iraten n ufaylu"
 msgid "Change the file permissions."
 msgstr "Beddel tisirag n ufaylu."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid "Character encoding issue"
 msgstr "Ugur n usettengel n yisekkilen"
 
@@ -2150,9 +2151,9 @@ msgstr "Fren afaylu yufraren"
 msgid "Choose the default local directory"
 msgstr "Fren akaram adigan n lexṣas"
 
+#: ../src/interface/sitemanager_dialog.cpp:1987
 #: ../src/interface/bookmarks_dialog.cpp:195
 #: ../src/interface/bookmarks_dialog.cpp:487
-#: ../src/interface/sitemanager_dialog.cpp:1987
 msgid "Choose the local directory"
 msgstr "Fren akaram adigan"
 
@@ -2160,7 +2161,7 @@ msgstr "Fren akaram adigan"
 msgid "Cipher:"
 msgstr "Awgelhen:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:655
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
 msgid "Cl&ose tab"
 msgstr "Mdel iccer"
 
@@ -2242,10 +2243,10 @@ msgstr "Tawila n ujgu"
 msgid "Command and its arguments need to be properly quoted."
 msgstr ""
 
-#: ../src/interface/fzputtygen_interface.cpp:218
-#: ../src/interface/fzputtygen_interface.cpp:242
 #: ../src/interface/storj_key_interface.cpp:89
 #: ../src/interface/storj_key_interface.cpp:113
+#: ../src/interface/fzputtygen_interface.cpp:218
+#: ../src/interface/fzputtygen_interface.cpp:242
 msgid "Command failed"
 msgstr "Anezḍay ur yeddi ara"
 
@@ -2349,10 +2350,10 @@ msgstr ""
 msgid "Confirm deletion"
 msgstr "Sentem tukksa"
 
-#: ../src/interface/file_utils.cpp:375 ../src/interface/search.cpp:1695
-#: ../src/interface/search.cpp:2110 ../src/interface/edithandler.cpp:1102
-#: ../src/interface/RemoteListView.cpp:1542
+#: ../src/interface/RemoteListView.cpp:1542 ../src/interface/search.cpp:1695
+#: ../src/interface/search.cpp:2110 ../src/interface/file_utils.cpp:375
 #: ../src/interface/RemoteTreeView.cpp:1092
+#: ../src/interface/edithandler.cpp:1102
 #: ../src/interface/LocalListView.cpp:2040
 msgid "Confirmation needed"
 msgstr "Ilaq usentem"
@@ -2392,13 +2393,13 @@ msgstr "Ala yetteqqen"
 msgid "Connecting to %s"
 msgstr "Tuqqna ɣer %s"
 
-#: ../src/engine/ftp/logon.cpp:104 ../src/engine/controlsocket.cpp:878
+#: ../src/engine/controlsocket.cpp:878 ../src/engine/ftp/logon.cpp:104
 #, c-format
 msgid "Connecting to %s through %s proxy"
 msgstr "Tuqqna ɣer %s s ttawil n upṛuksi %s"
 
-#: ../src/engine/sftp/connect.cpp:40 ../src/engine/storj/connect.cpp:33
-#: ../src/engine/controlsocket.cpp:818
+#: ../src/engine/controlsocket.cpp:818 ../src/engine/sftp/connect.cpp:40
+#: ../src/engine/storj/connect.cpp:33
 #, c-format
 msgid "Connecting to %s..."
 msgstr "Tuqqna ɣer %s..."
@@ -2421,7 +2422,7 @@ msgstr "Tuccḍa deg wenaɛruḍ n tuqqna s \"%s\", ɛreḍ tansa tuḍfirt."
 msgid "Connection attempt failed with \"%s\"."
 msgstr "Tuccḍa deg wenaɛruḍ n tuqqna s \"%s\"."
 
-#: ../src/engine/engineprivate.cpp:723 ../src/engine/controlsocket.cpp:177
+#: ../src/engine/controlsocket.cpp:177 ../src/engine/engineprivate.cpp:723
 msgid "Connection attempt interrupted by user"
 msgstr "Anaɛruḍ n tuqqna yeḥebs-it useqdac"
 
@@ -2554,7 +2555,7 @@ msgstr "D awezɣi aselket n unezḍay ɣer usettengel n uqeddac"
 msgid "Could not convert private key"
 msgstr "D awezɣi aselket n tsarut tamaẓlayt"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
 msgid "Could not copy URLs"
 msgstr "D awezɣi anɣel n tansiwin URL"
@@ -2612,7 +2613,7 @@ msgstr ""
 msgid "Could not establish connection to server"
 msgstr "D awezɣi aɣser n tuqqna ɣer uqeddac"
 
-#: ../src/interface/FileZilla.cpp:343
+#: ../src/interface/FileZilla.cpp:350
 msgid ""
 "Could not find the resource files for TabFTP, closing TabFTP.\n"
 "You can specify the data directory of TabFTP by setting the FZ_DATADIR "
@@ -2623,8 +2624,8 @@ msgstr ""
 msgid "Could not generate custom login sequence."
 msgstr "D awezɣi asirew n tummant n tuqqna yugnen."
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Could not generate key"
 msgstr "D awezɣi asirew n tsarut"
 
@@ -2732,9 +2733,9 @@ msgstr "D awezɣi awway n tiddi n '%s'"
 msgid "Could not open '%s'"
 msgstr "D awezɣi alday n '%s'"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
-#: ../src/interface/aboutdialog.cpp:222
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
+#: ../src/interface/aboutdialog.cpp:222
 msgid "Could not open clipboard"
 msgstr "D awezɣi alday n tecfawit"
 
@@ -2788,8 +2789,8 @@ msgstr "D awezɣi tuzna n unezḍay ɣer fzstorj."
 msgid "Could not start transfer"
 msgstr "D awezɣi asekker n usiweḍ"
 
-#: ../src/interface/sitemanager.cpp:329
 #: ../src/interface/sitemanager_dialog.cpp:799
+#: ../src/interface/sitemanager.cpp:329
 #, c-format
 msgid ""
 "Could not write \"%s\", any changes to the Site Manager could not be saved: "
@@ -2808,16 +2809,16 @@ msgstr "D awezɣi tira n \"%s\", anurif ulamek ara yettwarnu: %s"
 msgid "Could not write \"%s\", the global bookmarks could no be saved: %s"
 msgstr "D awezɣi tira n\"%s\", inurifen ijemmalen ur zmiren ara ad kelsen: %s"
 
-#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #: ../src/interface/sitemanager_dialog.cpp:1970
+#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #, c-format
 msgid "Could not write \"%s\", the selected sites could not be exported: %s"
 msgstr ""
 "D awezɣi tira n \"%s\", isemlen yettwafernen ulamek ara d-yili usifeḍ-nnsen: "
 "%s"
 
-#: ../src/interface/verifycertdialog.cpp:29
 #: ../src/interface/xmlfunctions.cpp:16 ../src/interface/Options.cpp:185
+#: ../src/interface/verifycertdialog.cpp:29
 #, c-format
 msgid "Could not write \"%s\":"
 msgstr "D awezɣi tira n \"%s\":"
@@ -2852,15 +2853,15 @@ msgstr "Snulfu-d akaram adigan i ixuṣen yerna kcem ɣur-s"
 msgid "Create &missing remote directory and enter it"
 msgstr "Snulfu-d akaram anemgag i ixuṣen yerna kcem ɣur-s"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "Create a new subdirectory in the current directory"
 msgstr "Snulfu-d akaram anaddaw deg wekaram amiran"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create a new subdirectory in the current directory and change into it"
@@ -2870,15 +2871,15 @@ msgstr "Snulfu-d karam anaddaw deg wekaram amiran u tkecmeḍ ɣer-s"
 msgid "Create a new, empty file in the current directory"
 msgstr "Snulfu-d afaylu amaynut ilem deg ukaram amiran"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create director&y and enter it"
 msgstr "Snulfu-d akaram u tkecmeḍ ɣer-s"
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Create directory"
@@ -2892,8 +2893,8 @@ msgstr "Snulfu-d afaylu ilem"
 msgid "Creating directory"
 msgstr "Snulfu-d akaram"
 
-#: ../src/engine/sftp/mkd.cpp:35 ../src/engine/storj/mkd.cpp:25
-#: ../src/engine/ftp/mkd.cpp:37
+#: ../src/engine/ftp/mkd.cpp:37 ../src/engine/sftp/mkd.cpp:35
+#: ../src/engine/storj/mkd.cpp:25
 #, c-format
 msgid "Creating directory '%s'..."
 msgstr "Asnulfu n ukaram '%s'..."
@@ -2996,9 +2997,8 @@ msgstr ""
 msgid "D&efault"
 msgstr "Lexṣas"
 
-#: ../src/interface/search.cpp:1264 ../src/interface/search.cpp:1275
-#: ../src/interface/RemoteListView.cpp:1182
-#: ../src/interface/RemoteTreeView.cpp:909
+#: ../src/interface/RemoteListView.cpp:1182 ../src/interface/search.cpp:1264
+#: ../src/interface/search.cpp:1275 ../src/interface/RemoteTreeView.cpp:909
 msgid "D&elete"
 msgstr "Kkes"
 
@@ -3010,8 +3010,8 @@ msgstr "Asnemhel n ukaram"
 msgid "D&isable all"
 msgstr "Sexsi akk"
 
-#: ../src/interface/asksavepassworddialog.cpp:44
 #: ../src/interface/settings/optionspage_passwords.cpp:45
+#: ../src/interface/asksavepassworddialog.cpp:44
 msgid "D&o not save passwords"
 msgstr "Ur seklas ara awalen n uɛeddi"
 
@@ -3102,8 +3102,8 @@ msgstr "Askar n usiweḍ s lexṣas:"
 msgid "Default transfer type:"
 msgstr "Anaw n usiweḍ s lexṣas:"
 
-#: ../src/interface/netconfwizard.cpp:159
 #: ../src/interface/settings/optionspage_connection_active.cpp:87
+#: ../src/interface/netconfwizard.cpp:159
 msgid "Default: http://ip.tabftp.org/ip.php"
 msgstr "Lexṣas: http://ip.tabftp.org/ip.php"
 
@@ -3156,12 +3156,12 @@ msgstr "Tukksa n yisɣewnen izamalen"
 msgid "Desktop"
 msgstr "Tanarit"
 
-#: ../src/interface/verifycertdialog.cpp:327
 #: ../src/interface/verifyhostkeydialog.cpp:58
+#: ../src/interface/verifycertdialog.cpp:327
 msgid "Details"
 msgstr "Isalan"
 
-#: ../src/interface/sitemanager_dialog.cpp:724 ../src/interface/import.cpp:92
+#: ../src/interface/import.cpp:92 ../src/interface/sitemanager_dialog.cpp:724
 msgid "Detected newer version of TabFTP"
 msgstr ""
 
@@ -3181,12 +3181,12 @@ msgstr "Akaram"
 msgid "Directory access permissions"
 msgstr "Tisirag n wadduf n ukaram"
 
-#: ../src/interface/Mainfrm.cpp:2580 ../src/interface/Mainfrm.cpp:2601
-#: ../src/interface/filelistctrl.cpp:495 ../src/interface/view.cpp:116
-#: ../src/interface/toolbar.cpp:112
-#: ../src/interface/sitemanager_controls.cpp:1161
 #: ../src/interface/sitemanager_dialog.cpp:283
 #: ../src/interface/settings/optionspage_filelists.cpp:64
+#: ../src/interface/view.cpp:116 ../src/interface/Mainfrm.cpp:2580
+#: ../src/interface/Mainfrm.cpp:2601 ../src/interface/filelistctrl.cpp:495
+#: ../src/interface/toolbar.cpp:112
+#: ../src/interface/sitemanager_controls.cpp:1161
 msgid "Directory comparison"
 msgstr "Asnemhel n ukaram"
 
@@ -3239,9 +3239,9 @@ msgstr ""
 msgid "Disconnect from server"
 msgstr "Senser seg uqeddac"
 
-#: ../src/interface/queue.cpp:398 ../src/engine/ftp/ftpcontrolsocket.cpp:67
-#: ../src/engine/controlsocket.cpp:54 ../src/engine/controlsocket.cpp:739
-#: ../src/engine/controlsocket.cpp:838
+#: ../src/interface/queue.cpp:398 ../src/engine/controlsocket.cpp:54
+#: ../src/engine/controlsocket.cpp:739 ../src/engine/controlsocket.cpp:838
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:67
 msgid "Disconnected from server"
 msgstr "Yenser seg weqeddac"
 
@@ -3326,8 +3326,8 @@ msgstr "Tigawt n usiti snat n tikal"
 msgid "Download"
 msgstr "Sider"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:78
 #: ../src/interface/speedlimits_dialog.cpp:65
+#: ../src/interface/settings/optionspage_transfer.cpp:78
 msgid "Download &limit:"
 msgstr "Talast n usider:"
 
@@ -3371,16 +3371,16 @@ msgstr "Asider n %s"
 msgid "Downloading update..."
 msgstr "Asider n uleqqem..."
 
-#: ../src/interface/LocalTreeView.cpp:118 ../src/interface/QueueView.cpp:104
 #: ../src/interface/RemoteListView.cpp:120
-#: ../src/interface/RemoteTreeView.cpp:91
+#: ../src/interface/LocalTreeView.cpp:118
+#: ../src/interface/RemoteTreeView.cpp:91 ../src/interface/QueueView.cpp:104
 #: ../src/interface/LocalListView.cpp:122
 msgid ""
 "Drag&drop between different instances of TabFTP has not been implemented yet."
 msgstr ""
 
-#: ../src/interface/LocalTreeView.cpp:143 ../src/interface/QueueView.cpp:118
-#: ../src/interface/RemoteTreeView.cpp:96
+#: ../src/interface/LocalTreeView.cpp:143
+#: ../src/interface/RemoteTreeView.cpp:96 ../src/interface/QueueView.cpp:118
 #: ../src/interface/LocalListView.cpp:146
 msgid "Drag&drop between different servers has not been implemented yet."
 msgstr "Zuɣer-sers gar waṭas n yiqeddacen ur yettwaẓẓa ara yakan."
@@ -3410,8 +3410,8 @@ msgstr "Selkem"
 msgid "E&xit"
 msgstr "Ffeɣ"
 
-#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 #: ../src/interface/queueview_successful.cpp:34
+#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 msgid "E&xport..."
 msgstr "Sifeḍ..."
 
@@ -3627,8 +3627,8 @@ msgstr ""
 msgid "Entered file would transfer as binary"
 msgstr ""
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Error"
 msgstr "Tuccḍa"
 
@@ -3649,21 +3649,22 @@ msgstr "Tuccḍa di tektert"
 msgid "Error loading queue"
 msgstr "Tuccḍa deg usali n udras"
 
-#: ../src/interface/wrapengine.cpp:970 ../src/interface/sitemanager.cpp:44
-#: ../src/interface/sitemanager.cpp:281 ../src/interface/sitemanager.cpp:358
-#: ../src/interface/sitemanager.cpp:446 ../src/interface/sitemanager.cpp:544
-#: ../src/interface/sitemanager.cpp:600 ../src/interface/search.cpp:1839
-#: ../src/interface/search.cpp:1873 ../src/interface/bookmarks_dialog.cpp:235
+#: ../src/interface/sitemanager_dialog.cpp:717
+#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/sitemanager.cpp:44 ../src/interface/sitemanager.cpp:281
+#: ../src/interface/sitemanager.cpp:358 ../src/interface/sitemanager.cpp:446
+#: ../src/interface/sitemanager.cpp:544 ../src/interface/sitemanager.cpp:600
+#: ../src/interface/osx_sandbox_userdirs.cpp:67
+#: ../src/interface/osx_sandbox_userdirs.cpp:138
+#: ../src/interface/search.cpp:1839 ../src/interface/search.cpp:1873
+#: ../src/interface/wrapengine.cpp:970 ../src/interface/Options.cpp:156
+#: ../src/interface/bookmarks_dialog.cpp:235
 #: ../src/interface/bookmarks_dialog.cpp:397
 #: ../src/interface/bookmarks_dialog.cpp:853
 #: ../src/interface/bookmarks_dialog.cpp:893
-#: ../src/interface/bookmarks_dialog.cpp:946 ../src/interface/Options.cpp:156
-#: ../src/interface/sitemanager_dialog.cpp:717
-#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/bookmarks_dialog.cpp:946
 #: ../src/interface/filter_manager.cpp:527
 #: ../src/interface/filter_manager.cpp:570
-#: ../src/interface/osx_sandbox_userdirs.cpp:67
-#: ../src/interface/osx_sandbox_userdirs.cpp:138
 msgid "Error loading xml file"
 msgstr "Tuccḍa deg usali n ufaylu xml"
 
@@ -3671,21 +3672,20 @@ msgstr "Tuccḍa deg usali n ufaylu xml"
 msgid "Error saving queue"
 msgstr "Tuccḍa deg wesekles n udras"
 
-#: ../src/interface/fzputtygen_interface.cpp:182
-#: ../src/interface/fzputtygen_interface.cpp:197
 #: ../src/interface/storj_key_interface.cpp:53
 #: ../src/interface/storj_key_interface.cpp:68
+#: ../src/interface/fzputtygen_interface.cpp:182
+#: ../src/interface/fzputtygen_interface.cpp:197
 msgid "Error starting program"
 msgstr "Tuccḍa deg wesekker n wahil"
 
-#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
-#: ../src/interface/sitemanager.cpp:480
-#: ../src/interface/verifycertdialog.cpp:30
-#: ../src/interface/bookmarks_dialog.cpp:433
-#: ../src/interface/bookmarks_dialog.cpp:988
-#: ../src/interface/xmlfunctions.cpp:20 ../src/interface/Options.cpp:190
 #: ../src/interface/sitemanager_dialog.cpp:800
 #: ../src/interface/sitemanager_dialog.cpp:1971
+#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
+#: ../src/interface/sitemanager.cpp:480 ../src/interface/xmlfunctions.cpp:20
+#: ../src/interface/Options.cpp:190 ../src/interface/verifycertdialog.cpp:30
+#: ../src/interface/bookmarks_dialog.cpp:433
+#: ../src/interface/bookmarks_dialog.cpp:988
 msgid "Error writing xml file"
 msgstr "Tuccḍa di tira n ufaylu xml"
 
@@ -3767,8 +3767,8 @@ msgstr "FTP - Aneggaf n usiweḍ n yifuyla war taɣellist"
 msgid "FTP Keep-alive"
 msgstr "Iɣewwaren mgal asenser"
 
-#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 #: ../src/interface/settings/settingsdialog.cpp:126
+#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 msgid "FTP Proxy"
 msgstr "Apṛuksi FTP"
 
@@ -4000,8 +4000,8 @@ msgstr "Afaylu yettwabeddel"
 msgid "File lists"
 msgstr "Tibdarin n yifuyla"
 
-#: ../src/interface/edithandler.cpp:1903 ../src/interface/FileZilla.cpp:489
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/FileZilla.cpp:496 ../src/interface/edithandler.cpp:1903
 msgid "File not found"
 msgstr "Afaylu ulac-it"
 
@@ -4049,15 +4049,15 @@ msgstr "Asiweḍ n ufaylu la yetteddu."
 msgid "Filelist status &bars"
 msgstr "Afeggag n waddad n tebdart n yisekla"
 
-#: ../src/interface/search.cpp:164 ../src/interface/edithandler.cpp:1391
 #: ../src/interface/RemoteListView.cpp:442
-#: ../src/interface/filter_conditions_dialog.cpp:100
 #: ../src/interface/settings/optionspage_connection_sftp.cpp:85
-#: ../src/interface/LocalListView.cpp:314
+#: ../src/interface/search.cpp:164
+#: ../src/interface/filter_conditions_dialog.cpp:100
+#: ../src/interface/edithandler.cpp:1391 ../src/interface/LocalListView.cpp:314
 msgid "Filename"
 msgstr "Isem n ufaylu"
 
-#: ../src/engine/sftp/delete.cpp:16 ../src/engine/ftp/delete.cpp:31
+#: ../src/engine/ftp/delete.cpp:31 ../src/engine/sftp/delete.cpp:16
 #, c-format
 msgid "Filename cannot be constructed for directory %s and filename %s"
 msgstr ""
@@ -4071,8 +4071,8 @@ msgstr "Isem n ufaylu d armeɣtu"
 msgid "Filename unchanged"
 msgstr "Isem n ufaylu ur ibeddel ara"
 
-#: ../src/interface/edithandler.cpp:795
 #: ../src/interface/settings/optionspage_logging.cpp:50
+#: ../src/interface/edithandler.cpp:795
 msgid "Filename:"
 msgstr "Isem n ufaylu:"
 
@@ -4096,7 +4096,7 @@ msgid "Files matching a filter rule are removed from directory listings."
 msgstr ""
 "Ifuyla inmeɣran akked yilugan n testayt ad ttwakksen si tebdart n yikaramen."
 
-#: ../src/interface/search.cpp:166 ../src/interface/RemoteListView.cpp:443
+#: ../src/interface/RemoteListView.cpp:443 ../src/interface/search.cpp:166
 #: ../src/interface/filter_conditions_dialog.cpp:104
 #: ../src/interface/LocalListView.cpp:315
 msgid "Filesize"
@@ -4106,7 +4106,7 @@ msgstr "Tiddi n ufaylu"
 msgid "Filesize format"
 msgstr "Amasal n tiddi n yifuyla"
 
-#: ../src/interface/search.cpp:167 ../src/interface/RemoteListView.cpp:444
+#: ../src/interface/RemoteListView.cpp:444 ../src/interface/search.cpp:167
 #: ../src/interface/LocalListView.cpp:316
 msgid "Filetype"
 msgstr "Anaw n ufaylu"
@@ -4361,10 +4361,10 @@ msgstr "Asneftaɣ yekker s '[' maca ulac akacbar n wemdal i yettwafen."
 msgid "Host unreachable"
 msgstr "D awezɣi adduf ɣer usneftaɣ"
 
+#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/verifycertdialog.cpp:350
 #: ../src/interface/verifycertdialog.cpp:626
 #: ../src/interface/verifycertdialog.cpp:696
-#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/loginmanager.cpp:37 ../src/interface/loginmanager.cpp:165
 msgid "Host:"
 msgstr "Asneftaɣ:"
@@ -4618,8 +4618,8 @@ msgid ""
 "TabFTP has no influence on the ports your system chooses."
 msgstr ""
 
-#: ../src/interface/netconfwizard.cpp:143
 #: ../src/interface/settings/optionspage_connection_active.cpp:74
+#: ../src/interface/netconfwizard.cpp:143
 msgid ""
 "In order to use active mode, TabFTP needs to know your external IP address."
 msgstr ""
@@ -4740,7 +4740,7 @@ msgstr ""
 "Tawwurt i d-yettunefken d tarmeɣtut. Tawwurt ilaq ad tesɛu azal gar 1 akked "
 "65535."
 
-#: ../src/interface/quickconnectbar.cpp:173 ../src/commonui/site.cpp:207
+#: ../src/commonui/site.cpp:207 ../src/interface/quickconnectbar.cpp:173
 msgid ""
 "Invalid protocol specified. Valid protocols are:\n"
 "ftp:// for normal FTP with optional encryption,\n"
@@ -4850,7 +4850,7 @@ msgstr "Tutlayt"
 msgid "Language changed"
 msgstr "Tutlayt tettwabeddel"
 
-#: ../src/interface/search.cpp:168 ../src/interface/RemoteListView.cpp:445
+#: ../src/interface/RemoteListView.cpp:445 ../src/interface/search.cpp:168
 #: ../src/interface/LocalListView.cpp:317
 msgid "Last modified"
 msgstr "Abeddel aneggaru"
@@ -4864,8 +4864,8 @@ msgid "Leave empty to keep existing data."
 msgstr "Anef-as d ilem iwakken ad tǧǧeḍ isefka yellan."
 
 #. @translator: Keep this string as short as possible
-#: ../src/interface/sitemanager_controls.cpp:377
 #: ../src/interface/settings/optionspage_passwords.cpp:95
+#: ../src/interface/sitemanager_controls.cpp:377
 msgid "Leave empty to keep existing password."
 msgstr "Anef-as d ilem iwakken ad tǧǧeḍ awal n uɛeddi yellan."
 
@@ -4907,7 +4907,7 @@ msgid "Lo&west available port:"
 msgstr "Tawwurt taddayt maḍi yestufan:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:264
+#: ../src/interface/context_control.cpp:284
 msgid "Local"
 msgstr "Adigan"
 
@@ -4973,8 +4973,8 @@ msgstr "Afaylu aɣmis"
 msgid "Logged in"
 msgstr "Yeqqen"
 
-#: ../src/interface/settings/optionspage_logging.cpp:40
 #: ../src/interface/settings/settingsdialog.cpp:151
+#: ../src/interface/settings/optionspage_logging.cpp:40
 msgid "Logging"
 msgstr "Tira n uɣmis"
 
@@ -5124,9 +5124,9 @@ msgstr "Aselkim-iw"
 msgid "My Documents"
 msgstr "Isemliyen-iw"
 
-#: ../src/interface/sitemanager.cpp:203
 #: ../src/interface/sitemanager_dialog.cpp:703
 #: ../src/interface/sitemanager_dialog.cpp:706
+#: ../src/interface/sitemanager.cpp:203
 msgid "My Sites"
 msgstr "Isemlen-iw"
 
@@ -5143,8 +5143,8 @@ msgstr "N/d"
 msgid "Name"
 msgstr "Isem"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Name already exists"
 msgstr "Isem yella yakan"
 
@@ -5202,11 +5202,12 @@ msgstr "Akaram amaynut"
 msgid "New &tab"
 msgstr "Iccer amaynut"
 
-#: ../src/interface/bookmarks_dialog.cpp:331
 #: ../src/interface/sitemanager_dialog.cpp:332
+#: ../src/interface/bookmarks_dialog.cpp:331
 msgid "New Book&mark"
 msgstr "Anurif amaynut"
 
+#: ../src/interface/sitemanager_dialog.cpp:1888
 #: ../src/interface/sitemanager.cpp:389
 #: ../src/interface/bookmarks_dialog.cpp:57
 #: ../src/interface/bookmarks_dialog.cpp:122
@@ -5222,12 +5223,11 @@ msgstr "Anurif amaynut"
 #: ../src/interface/bookmarks_dialog.cpp:680
 #: ../src/interface/bookmarks_dialog.cpp:701
 #: ../src/interface/bookmarks_dialog.cpp:958
-#: ../src/interface/sitemanager_dialog.cpp:1888
 msgid "New bookmark"
 msgstr "Anurif amaynut"
 
-#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteListView.cpp:1452
+#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteTreeView.cpp:1305
 msgid "New directory"
 msgstr "Akaram amaynut"
@@ -5245,8 +5245,8 @@ msgstr "Tastayt tamaynutt"
 msgid "New folder"
 msgstr "Akaram amaynut"
 
-#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 #: ../src/interface/sitemanager_dialog.cpp:1861
+#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 msgid "New site"
 msgstr "Asmel amaynut"
 
@@ -5351,9 +5351,10 @@ msgstr "Tarrayt n usesteb SOCKS5 ur tetteddu ara"
 msgid "No username given."
 msgstr "Ulac isem n useqdac i d-yettunefken."
 
-#: ../src/interface/sitemanager.cpp:25 ../src/interface/verifycertdialog.cpp:98
+#: ../src/interface/sitemanager.cpp:25
 #: ../src/interface/settings/optionspage_filelists.cpp:84
 #: ../src/interface/settings/optionspage_filelists.cpp:90
+#: ../src/interface/verifycertdialog.cpp:98
 msgid "None"
 msgstr "Ulac"
 
@@ -5425,14 +5426,13 @@ msgstr "Uḍḍun n yemrawanen:"
 msgid "Number of retries has to be between 0 and 99."
 msgstr "Amḍan n termitin ilaq ad yili gar 0 akked 99."
 
-#: ../src/interface/verifycertdialog.cpp:389
-#: ../src/interface/edithandler.cpp:1205 ../src/interface/edithandler.cpp:1488
-#: ../src/interface/edithandler.cpp:1797
-#: ../src/interface/welcome_dialog.cpp:119 ../src/interface/listctrlex.cpp:742
-#: ../src/interface/filteredit.cpp:140
 #: ../src/interface/sftp_crypt_info_dlg.cpp:48
-#: ../src/interface/aboutdialog.cpp:133
+#: ../src/interface/welcome_dialog.cpp:119
 #: ../src/interface/settings/settingsdialog.cpp:71
+#: ../src/interface/verifycertdialog.cpp:389
+#: ../src/interface/aboutdialog.cpp:133 ../src/interface/edithandler.cpp:1205
+#: ../src/interface/edithandler.cpp:1488 ../src/interface/edithandler.cpp:1797
+#: ../src/interface/listctrlex.cpp:742 ../src/interface/filteredit.cpp:140
 #: ../src/interface/filter_manager.cpp:123
 msgid "OK"
 msgstr "Ih"
@@ -5559,8 +5559,8 @@ msgstr "Tinefrunin-nniḍen n SFTP"
 msgid "Other:"
 msgstr "Wayeḍ:"
 
-#: ../src/interface/verifycertdialog.cpp:283
 #: ../src/interface/settings/optionspage_connection_ftp.cpp:37
+#: ../src/interface/verifycertdialog.cpp:283
 msgid "Overview"
 msgstr "Tamuɣli tajemmalt"
 
@@ -5605,7 +5605,7 @@ msgstr ""
 msgid "Owner permissions"
 msgstr "Tissirag n bab"
 
-#: ../src/interface/search.cpp:170 ../src/interface/RemoteListView.cpp:447
+#: ../src/interface/RemoteListView.cpp:447 ../src/interface/search.cpp:170
 msgid "Owner/Group"
 msgstr "Bab/Agraw"
 
@@ -5638,7 +5638,7 @@ msgstr ""
 msgid "Pa&ssive (recommended)"
 msgstr "Attwaɣ (yettusemter)"
 
-#: ../src/interface/Mainfrm.cpp:2775
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
 msgid "Parameter not a valid URL"
 msgstr "Aɣewwar mačči d URL tameɣtut"
 
@@ -5672,8 +5672,8 @@ msgstr "Askar attwaɣ yettusbadu d askar n lexṣas n usiweḍ."
 msgid "Password required"
 msgstr "Awal n uɛeddi yettwasra"
 
-#: ../src/interface/settings/optionspage_passwords.cpp:41
 #: ../src/interface/settings/settingsdialog.cpp:138
+#: ../src/interface/settings/optionspage_passwords.cpp:41
 msgid "Passwords"
 msgstr "Awalen n uɛeddi"
 
@@ -5682,13 +5682,13 @@ msgstr "Awalen n uɛeddi"
 msgid "Path"
 msgstr "Abrid"
 
-#: ../src/engine/sftp/rmd.cpp:14 ../src/engine/ftp/rmd.cpp:28
-#: ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/ftp/rmd.cpp:28 ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/sftp/rmd.cpp:14
 #, c-format
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "Abrid ulamek ara d-yenulfu i wekaram %s akked ukaram anaddaw %s"
 
-#: ../src/interface/Mainfrm.cpp:2733
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
 msgid "Path not found:"
 msgstr "Abrid ur yettwaf ara:"
 
@@ -5709,7 +5709,7 @@ msgstr "Yettraǧu tukksa"
 msgid "Permission"
 msgstr "Tissiregt"
 
-#: ../src/interface/search.cpp:169 ../src/interface/RemoteListView.cpp:446
+#: ../src/interface/RemoteListView.cpp:446 ../src/interface/search.cpp:169
 msgid "Permissions"
 msgstr "Tissirag"
 
@@ -5778,8 +5778,8 @@ msgid ""
 "Please enter a date of the form YYYY-MM-DD such as for example 2010-07-18."
 msgstr "Ttxil-k sekcem azemz s umasal YYYY-MM-DD amedya 2010-07-18."
 
-#: ../src/interface/settings/optionspage_transfer.cpp:201
 #: ../src/interface/speedlimits_dialog.cpp:110
+#: ../src/interface/settings/optionspage_transfer.cpp:201
 #, c-format
 msgid "Please enter a download speed limit greater or equal to 0 %s/s."
 msgstr "Ttxil-k sekcem talast n watug n usider ugar neɣ yugda 0 %s/s."
@@ -5845,8 +5845,8 @@ msgstr "Ttxil-k sekcem tagrumma n tewwura tameɣtut."
 msgid "Please enter an URL where to get your external address from"
 msgstr "Ttxil-k sekcem URL seg ara d-tawiḍ tansa-k tuffiɣt"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:206
 #: ../src/interface/speedlimits_dialog.cpp:116
+#: ../src/interface/settings/optionspage_transfer.cpp:206
 #, c-format
 msgid "Please enter an upload speed limit greater or equal to 0 %s/s."
 msgstr "Ttxil-k sekcem talast n urured n usiweḍ ugar neɣ tugda 0 %s/s."
@@ -5875,8 +5875,8 @@ msgstr ""
 "Isefk ad tsekcmeḍ s wudem ameɣtu inezḍayen akked tɣirtin-nnsen ma yella sɛan "
 "tallunin."
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Please enter the name of the directory which should be created:"
@@ -6036,8 +6036,8 @@ msgstr "Tllunt yettwaḥerran uqbel asider"
 msgid "Preallocation"
 msgstr ""
 
-#: ../src/interface/sitemanager.cpp:202
 #: ../src/interface/sitemanager_dialog.cpp:1538
+#: ../src/interface/sitemanager.cpp:202
 msgid "Predefined Sites"
 msgstr "Isemlen inurifen"
 
@@ -6210,10 +6210,10 @@ msgstr "Anadi s tɣawla:"
 msgid "Quick search cannot be opened if comparing directories."
 msgstr "Ulamek alday n unadi s tɣawla ma tesnemhaleḍ ikaramen."
 
-#: ../src/interface/edithandler.cpp:1785
 #: ../src/interface/settings/optionspage_edit_associations.cpp:33
 #: ../src/interface/settings/optionspage_edit.cpp:41
 #: ../src/interface/settings/optionspage_edit.cpp:78
+#: ../src/interface/edithandler.cpp:1785
 msgid "Quoting rules"
 msgstr ""
 
@@ -6225,8 +6225,8 @@ msgstr "Sekker tikkelt-nniḍen aselkim ticki"
 msgid "R&emote directory tree"
 msgstr "Aseklu n yikaramen inmeggagen"
 
-#: ../src/interface/queueview_failed.cpp:40
 #: ../src/interface/queueview_successful.cpp:30
+#: ../src/interface/queueview_failed.cpp:40
 msgid "R&eset and requeue selected files"
 msgstr "Ales awenez sakin ales i trusi n yifuyla deg wedras"
 
@@ -6272,7 +6272,7 @@ msgstr ""
 msgid "Really cancel current operation?"
 msgstr "Tebɣiḍ ad tsefsxeḍ tamhelt tamirant?"
 
-#: ../src/interface/search.cpp:1736 ../src/interface/RemoteListView.cpp:1534
+#: ../src/interface/RemoteListView.cpp:1534 ../src/interface/search.cpp:1736
 #, c-format
 msgid "Really delete %d directory with its contents from the server?"
 msgid_plural ""
@@ -6280,14 +6280,14 @@ msgid_plural ""
 msgstr[0] "Tebɣiḍ ad tekkseḍ %d n ukaram akked ugbur-ines seg weqeddac ?"
 msgstr[1] "Tebɣiḍ ad tekkseḍ %d n yikaramen akked ugbur-nsen seg weqeddac?"
 
-#: ../src/interface/search.cpp:1733 ../src/interface/RemoteListView.cpp:1531
+#: ../src/interface/RemoteListView.cpp:1531 ../src/interface/search.cpp:1733
 #, c-format
 msgid "Really delete %d file from the server?"
 msgid_plural "Really delete %d files from the server?"
 msgstr[0] "Tebɣiḍ ad tekkseḍ %d n ufaylu seg weqeddac ?"
 msgstr[1] "Tebɣiḍ ad tekkseḍ %d n yifuyla seg weqeddac ?"
 
-#: ../src/interface/search.cpp:1741 ../src/interface/RemoteListView.cpp:1539
+#: ../src/interface/RemoteListView.cpp:1539 ../src/interface/search.cpp:1741
 #, c-format
 msgid "Really delete %s and %s from the server?"
 msgstr "Tebɣiḍ ad tekkseḍ %s akked %s seg weqeddac ?"
@@ -6340,7 +6340,7 @@ msgstr "Tuṭṭfa n yisekkilen irmeɣta di telɣut n lqem"
 msgid "Received multi-line response with more than %u lines."
 msgstr ""
 
-#: ../src/engine/sftp/list.cpp:131 ../src/engine/ftp/ftpcontrolsocket.cpp:113
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:113 ../src/engine/sftp/list.cpp:131
 msgid "Received too long response line from server, closing connection."
 msgstr "Tiririt n uqeddac tɛeḍḍel aṭas iwakken i d-tewweḍ, admdal n tuqqna."
 
@@ -6440,9 +6440,9 @@ msgstr ""
 "Abrid anmeggag ulamek ara yettwasleḍ. Ttḥeqeq belli d abrid amagdaz ameɣtu "
 "yerna itteddu deg wanaw n uqeddac (%s) yettwafernen deg usmel amarraw."
 
+#: ../src/interface/sitemanager_dialog.cpp:935
 #: ../src/interface/bookmarks_dialog.cpp:546
 #: ../src/interface/bookmarks_dialog.cpp:551
-#: ../src/interface/sitemanager_dialog.cpp:935
 msgid "Remote path cannot be parsed. Make sure it is a valid absolute path."
 msgstr ""
 "Abrid anmeggag ulamek ara yettwasleḍ. Ttḥeqeq belli d abrid amagdaz ameɣtu."
@@ -6467,13 +6467,13 @@ msgstr "Igmaḍ inmeggagen:"
 msgid "Remote site:"
 msgstr "Asmel anmeggag:"
 
-#: ../src/interface/queueview_failed.cpp:35
 #: ../src/interface/queueview_successful.cpp:25
+#: ../src/interface/queueview_failed.cpp:35
 msgid "Remove &all"
 msgstr "Kkes akk"
 
-#: ../src/interface/queueview_failed.cpp:39
 #: ../src/interface/queueview_successful.cpp:29
+#: ../src/interface/queueview_failed.cpp:39
 msgid "Remove &selected"
 msgstr "Kkes tafrayt"
 
@@ -6493,7 +6493,7 @@ msgstr "Beddel isem n ukaram yettwafernen"
 msgid "Rename selected files and directories"
 msgstr "Beddel ismawen n yifuyla akked yikaramen yettwafernen"
 
-#: ../src/engine/sftp/rename.cpp:21 ../src/engine/ftp/rename.cpp:22
+#: ../src/engine/ftp/rename.cpp:22 ../src/engine/sftp/rename.cpp:21
 #, c-format
 msgid "Renaming '%s' to '%s'"
 msgstr "Abeddel n yisem n '%s' ɣer '%s'"
@@ -6571,13 +6571,13 @@ msgstr ""
 "Akemmel n usiweḍ n yifuyla ASCII izmer ad-d-yeglu s wuguren ma yella aqeddac "
 "iseqdac taggara n yizirigen s umasal yemgarraden ɣef win n umsaɣ."
 
-#: ../src/engine/sftp/list.cpp:32 ../src/engine/storj/list.cpp:26
-#: ../src/engine/ftp/list.cpp:68
+#: ../src/engine/ftp/list.cpp:68 ../src/engine/sftp/list.cpp:32
+#: ../src/engine/storj/list.cpp:26
 #, c-format
 msgid "Retrieving directory listing of \"%s\"..."
 msgstr "Awway n ugbur n ukaram \"%s\"..."
 
-#: ../src/engine/sftp/list.cpp:29 ../src/engine/ftp/list.cpp:65
+#: ../src/engine/ftp/list.cpp:65 ../src/engine/sftp/list.cpp:29
 msgid "Retrieving directory listing..."
 msgstr "Awway n ugbur n ukaram..."
 
@@ -6645,7 +6645,7 @@ msgstr ""
 msgid "SFTP"
 msgstr "SFTP"
 
-#: ../src/interface/FileZilla.cpp:468
+#: ../src/interface/FileZilla.cpp:475
 msgid "SFTP support"
 msgstr "Tadhelt n SFTP"
 
@@ -6665,8 +6665,8 @@ msgstr ""
 msgid "SQLite:"
 msgstr "SQLite:"
 
-#: ../src/interface/asksavepassworddialog.cpp:45
 #: ../src/interface/settings/optionspage_passwords.cpp:47
+#: ../src/interface/asksavepassworddialog.cpp:45
 msgid "Sa&ve passwords protected by a master password"
 msgstr "Sekles awalen n uɛeddi imsetnen s wawal n uɛeddi agejdan"
 
@@ -6678,8 +6678,8 @@ msgstr ""
 msgid "Satellite:"
 msgstr ""
 
-#: ../src/interface/asksavepassworddialog.cpp:43
 #: ../src/interface/settings/optionspage_passwords.cpp:43
+#: ../src/interface/asksavepassworddialog.cpp:43
 msgid "Sav&e passwords"
 msgstr "Sekles awal n uɛeddi"
 
@@ -6768,8 +6768,8 @@ msgid ""
 msgstr ""
 "Fren tigawt n lexṣas ara yettwagen ma yella afaylu n usiweḍ yella yakan."
 
-#: ../src/interface/edithandler.cpp:1882
 #: ../src/interface/settings/optionspage_edit.cpp:173
+#: ../src/interface/edithandler.cpp:1882
 msgid "Select default editor"
 msgstr "Fren amaẓrag n lexṣas"
 
@@ -6895,8 +6895,8 @@ msgstr "Tafrayt n %s akked %s. Tiddi tuɣridt: %s"
 msgid "Selected %s and %s. Total size: At least %s"
 msgstr "Tafrayt n %s akked %s. Tiddi tuɣridt: Ma drus %s"
 
-#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 msgid "Selected editor does not exist."
 msgstr "Amaẓrag yettwafernen ulac-it."
 
@@ -7066,8 +7066,8 @@ msgstr "Aqeddac ɣer umsaɣ awgelhan:"
 msgid "Server/Local file"
 msgstr "Aqeddac / Afaylu adigan"
 
-#: ../src/interface/edithandler.cpp:810
 #: ../src/interface/manual_transfer.cpp:133
+#: ../src/interface/edithandler.cpp:810
 msgid "Server:"
 msgstr "Aqeddac:"
 
@@ -7079,7 +7079,7 @@ msgstr "Talqayt ɣef tɣimit"
 msgid "Set &Priority"
 msgstr "Sbadu tazwart"
 
-#: ../src/engine/sftp/chmod.cpp:18 ../src/engine/ftp/chmod.cpp:18
+#: ../src/engine/ftp/chmod.cpp:18 ../src/engine/sftp/chmod.cpp:18
 #, c-format
 msgid "Setting permissions of '%s' to '%s'"
 msgstr "Asbadu n tssirag n '%s' i '%s'"
@@ -7153,6 +7153,9 @@ msgstr "Amsefrak n yisemlen"
 msgid "Site Manager - Cannot remember password"
 msgstr "Amsefrak n yisemlen - D awezɣi amekti n wawal n uɛeddi"
 
+#: ../src/interface/sitemanager_dialog.cpp:937
+#: ../src/interface/sitemanager_dialog.cpp:946
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/sitemanager_controls.cpp:706
 #: ../src/interface/sitemanager_controls.cpp:717
 #: ../src/interface/sitemanager_controls.cpp:775
@@ -7169,9 +7172,6 @@ msgstr "Amsefrak n yisemlen - D awezɣi amekti n wawal n uɛeddi"
 #: ../src/interface/sitemanager_controls.cpp:1723
 #: ../src/interface/sitemanager_controls.cpp:1737
 #: ../src/interface/sitemanager_controls.cpp:1761
-#: ../src/interface/sitemanager_dialog.cpp:937
-#: ../src/interface/sitemanager_dialog.cpp:946
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid "Site Manager - Invalid data"
 msgstr "Amsefrak n yisemlen - isefka d irmeɣta"
 
@@ -7241,8 +7241,8 @@ msgstr "Zeggel asiweḍ n %s"
 msgid "Some files are still being edited or need to be uploaded."
 msgstr "Kra n yifuyla mazal yetili-d usiẓreg-nnsen neɣ sran ad ttwaznen."
 
-#: ../src/interface/netconfwizard.cpp:130
 #: ../src/interface/settings/optionspage_connection_passive.cpp:34
+#: ../src/interface/netconfwizard.cpp:130
 msgid ""
 "Some misconfigured remote servers which are behind a router, may reply with "
 "their local IP address."
@@ -7289,8 +7289,8 @@ msgstr "Afaylu aɣbalu:"
 msgid "Speed Limits"
 msgstr "Tilisa n rured"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:71
 #: ../src/interface/speedlimits_dialog.cpp:41
+#: ../src/interface/settings/optionspage_transfer.cpp:71
 msgid "Speed limits"
 msgstr "Tilisa n rured"
 
@@ -7331,16 +7331,14 @@ msgstr "Sekker mi ar yeldi umsefrak n yisemlen"
 msgid "Started update check on %s\n"
 msgstr "Bdu aselken n uleqqem di %s\n"
 
-#: ../src/engine/sftp/filetransfer.cpp:36
+#: ../src/engine/ftp/filetransfer.cpp:46 ../src/engine/sftp/filetransfer.cpp:36
 #: ../src/engine/storj/file_transfer.cpp:40
-#: ../src/engine/ftp/filetransfer.cpp:46
 #, c-format
 msgid "Starting download of %s"
 msgstr "Beddu n usider n %s"
 
-#: ../src/engine/sftp/filetransfer.cpp:39
+#: ../src/engine/ftp/filetransfer.cpp:49 ../src/engine/sftp/filetransfer.cpp:39
 #: ../src/engine/storj/file_transfer.cpp:43
-#: ../src/engine/ftp/filetransfer.cpp:49
 #, c-format
 msgid "Starting upload of %s"
 msgstr "Beddu n usiweḍ n %s"
@@ -7353,7 +7351,7 @@ msgstr "Ad yebdu asmel adigan deg webrid i d-yettunefken"
 msgid "State or province:"
 msgstr "Awanek neɣ tamennaḍt:"
 
-#: ../src/interface/edithandler.cpp:1394 ../src/interface/queue.cpp:1330
+#: ../src/interface/queue.cpp:1330 ../src/interface/edithandler.cpp:1394
 msgid "Status"
 msgstr "Addad"
 
@@ -7383,7 +7381,7 @@ msgstr ""
 msgid "Storj - Decentralized Cloud Storage"
 msgstr "Storj - Asmidel n Cloud yettusrumes"
 
-#: ../src/interface/FileZilla.cpp:475
+#: ../src/interface/FileZilla.cpp:482
 msgid "Storj support"
 msgstr "Tadhelt n Storj"
 
@@ -7415,14 +7413,14 @@ msgstr ""
 "Isɣewnen izamalen ɣer yifuyla ur ten-yettḥaz ara wefran-agi, isɣewnen "
 "izamalen am wigi zgan ttwakkasen."
 
-#: ../src/interface/state.cpp:286 ../src/interface/state.cpp:319
-#: ../src/interface/state.cpp:326 ../src/interface/state.cpp:337
-#: ../src/interface/state.cpp:436 ../src/interface/state.cpp:444
-#: ../src/interface/state.cpp:452 ../src/interface/state.cpp:1107
-#: ../src/interface/state.cpp:1172 ../src/interface/state.cpp:1180
-#: ../src/interface/state.cpp:1187 ../src/interface/state.cpp:1196
-#: ../src/interface/state.cpp:1203 ../src/interface/state.cpp:1239
-#: ../src/interface/toolbar.cpp:113
+#: ../src/interface/toolbar.cpp:113 ../src/interface/state.cpp:286
+#: ../src/interface/state.cpp:319 ../src/interface/state.cpp:326
+#: ../src/interface/state.cpp:337 ../src/interface/state.cpp:436
+#: ../src/interface/state.cpp:444 ../src/interface/state.cpp:452
+#: ../src/interface/state.cpp:1107 ../src/interface/state.cpp:1172
+#: ../src/interface/state.cpp:1180 ../src/interface/state.cpp:1187
+#: ../src/interface/state.cpp:1196 ../src/interface/state.cpp:1203
+#: ../src/interface/state.cpp:1239
 msgid "Synchronized browsing"
 msgstr "Asnirem yemtawan"
 
@@ -7435,10 +7433,11 @@ msgstr "Asnirem yemtawan yensa."
 msgid "Syntax error"
 msgstr "Tuccḍa n tseddast"
 
-#: ../src/interface/Mainfrm.cpp:2735 ../src/interface/Mainfrm.cpp:2777
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
-#: ../src/interface/cmdline.cpp:104
+#: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
+#: ../src/interface/Mainfrm.cpp:2908
 msgid "Syntax error in command line"
 msgstr "Tuccḍa n tseddast deg wezirig n tnezḍayt"
 
@@ -7482,7 +7481,7 @@ msgstr ""
 msgid "TTL expired"
 msgstr "TTL ifut"
 
-#: ../src/interface/FileZilla.cpp:344
+#: ../src/interface/FileZilla.cpp:351
 msgid "TabFTP Error"
 msgstr ""
 
@@ -7512,7 +7511,7 @@ msgstr "Afaylu anican yella yakan"
 msgid "Target file:"
 msgstr "Afaylu anican:"
 
-#: ../src/interface/file_utils.cpp:407 ../src/interface/RemoteListView.cpp:2908
+#: ../src/interface/RemoteListView.cpp:2908 ../src/interface/file_utils.cpp:407
 msgid "Target filename already exists!"
 msgstr "Isem n ufaylu anican yella yakan !"
 
@@ -7611,8 +7610,8 @@ msgstr ""
 msgid "The entered filter name already exists, please choose a different name."
 msgstr "Isem n testayt i teskecmeḍ yella yakan. Ttxil-k sekcem isem-nniḍen."
 
-#: ../src/interface/asksavepassworddialog.cpp:99
 #: ../src/interface/settings/optionspage_passwords.cpp:200
+#: ../src/interface/asksavepassworddialog.cpp:99
 msgid "The entered passwords are not the same."
 msgstr "Awalen n uɛeddi mgarraden."
 
@@ -7680,7 +7679,7 @@ msgstr ""
 "Afaylu '%s' ur yezmir ara ad yeldi:\n"
 "Tuccḍa n tnezḍayt tamadrawt"
 
-#: ../src/interface/sitemanager_dialog.cpp:723 ../src/interface/import.cpp:91
+#: ../src/interface/import.cpp:91 ../src/interface/sitemanager_dialog.cpp:723
 #, c-format
 msgid ""
 "The file '%s' has been created by a more recent version of TabFTP.\n"
@@ -7765,8 +7764,8 @@ msgstr ""
 "Tawwurt taddayt maḍi yestufan isefk ad tili d tamecṭuḥt neɣ tugda tawwurt "
 "tafellayt maḍi yestufan."
 
-#: ../src/interface/asksavepassworddialog.cpp:104
 #: ../src/interface/settings/optionspage_passwords.cpp:209
+#: ../src/interface/asksavepassworddialog.cpp:104
 msgid "The master password needs to be at least 8 characters long."
 msgstr "Awal n uɛeddi agejdan ilaq ad isɛu ma drus 8 n yisekkilen di teɣzi."
 
@@ -8128,8 +8127,8 @@ msgstr "Amen aqeddac-agi u sdukkel-it akked tuqqna ?"
 msgid "Try again"
 msgstr "Ɛreḍ tikkelt-nniḍen"
 
-#: ../src/interface/edithandler.cpp:1392
 #: ../src/interface/bookmarks_dialog.cpp:65
+#: ../src/interface/edithandler.cpp:1392
 msgid "Type"
 msgstr "Anaw"
 
@@ -8166,9 +8165,9 @@ msgstr "Ad nesḥissef imi ulamek ara d-nawi talɣut ɣef lqem amaynut."
 msgid "Unit:"
 msgstr "Aferdis:"
 
-#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/interface/verifyhostkeydialog.cpp:63
 #: ../src/interface/sftp_crypt_info_dlg.cpp:31
+#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/engine/sizeformatting.cpp:147
 msgid "Unknown"
 msgstr "Arussin"
@@ -8347,8 +8346,8 @@ msgstr "Seqdec amaẓrag yugnen:"
 msgid "Use &default editor for text files"
 msgstr "Seqdec amaẓrag n lexṣas i yifuyla iḍersanen"
 
-#: ../src/interface/bookmarks_dialog.cpp:102
 #: ../src/interface/sitemanager_dialog.cpp:282
+#: ../src/interface/bookmarks_dialog.cpp:102
 msgid "Use &synchronized browsing"
 msgstr "Seqdec inig yemtawan"
 
@@ -8400,8 +8399,8 @@ msgstr "Seqdec tagrumma n tewwura d-itteddun:"
 msgid "Use the server's external IP address instead"
 msgstr "Sedqec tansa IP tuffiɣt n iqeddacen deg webeddil"
 
-#: ../src/interface/netconfwizard.cpp:153
 #: ../src/interface/settings/optionspage_connection_active.cpp:82
+#: ../src/interface/netconfwizard.cpp:153
 msgid ""
 "Use this if you're behind a router and have a static external IP address."
 msgstr ""
@@ -8706,8 +8705,8 @@ msgstr "Ilaq ad tsekcmeḍ akaram anmeggag."
 msgid "You have to enter a resolver."
 msgstr ""
 
-#: ../src/interface/netconfwizard.cpp:337
 #: ../src/interface/settings/optionspage_connection_active.cpp:175
+#: ../src/interface/netconfwizard.cpp:337
 msgid "You have to enter a valid IPv4 address."
 msgstr "Ilaq ad tsekcmeḍ tansa IPv4 tameɣtut."
 
@@ -8775,16 +8774,16 @@ msgstr "Isefk ad tsekcmeḍ azal."
 msgid "You need to enter an access grant."
 msgstr ""
 
+#: ../src/interface/sitemanager_dialog.cpp:946
 #: ../src/interface/bookmarks_dialog.cpp:142
 #: ../src/interface/bookmarks_dialog.cpp:561
-#: ../src/interface/sitemanager_dialog.cpp:946
 msgid "You need to enter at least one path, empty bookmarks are not supported."
 msgstr ""
 "Isefk ad tsekcmeḍ ma drus yiwen n ubrid, inurifen ilmawen ur tteddun ara."
 
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/bookmarks_dialog.cpp:148
 #: ../src/interface/bookmarks_dialog.cpp:567
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid ""
 "You need to enter both a local and a remote path to enable synchronized "
 "browsing for this bookmark."

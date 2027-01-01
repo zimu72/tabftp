@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FileZilla\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2026-01-16 20:13+0800\n"
+"POT-Creation-Date: 2027-01-01 20:28+0800\n"
 "PO-Revision-Date: 2025-07-18 10:05+0300\n"
 "Last-Translator: Kaya Zeren <translator@zeron.net>\n"
 "Language-Team: Turkish (Turkey) (http://www.transifex.com/zeron/filezilla/"
@@ -54,18 +54,18 @@ msgid_plural "%d directories"
 msgstr[0] "%d klasör"
 msgstr[1] "%d klasör"
 
-#: ../src/interface/search.cpp:1331 ../src/interface/search.cpp:1740
-#: ../src/interface/RemoteListView.cpp:1538
+#: ../src/interface/RemoteListView.cpp:1538 ../src/interface/search.cpp:1331
+#: ../src/interface/search.cpp:1740
 #, c-format
 msgid "%d directory with its contents"
 msgid_plural "%d directories with their contents"
 msgstr[0] "İçindekilerle %d klasör"
 msgstr[1] "İçindekilerle %d klasör"
 
-#: ../src/interface/search.cpp:1330 ../src/interface/search.cpp:1739
-#: ../src/interface/filelist_statusbar.cpp:59
-#: ../src/interface/filelist_statusbar.cpp:84
 #: ../src/interface/RemoteListView.cpp:1537
+#: ../src/interface/filelist_statusbar.cpp:59
+#: ../src/interface/filelist_statusbar.cpp:84 ../src/interface/search.cpp:1330
+#: ../src/interface/search.cpp:1739
 #, c-format
 msgid "%d file"
 msgid_plural "%d files"
@@ -154,7 +154,7 @@ msgid_plural "%s bytes"
 msgstr[0] "%s bayt"
 msgstr[1] "%s bayt"
 
-#: ../src/interface/FileZilla.cpp:488
+#: ../src/interface/FileZilla.cpp:495
 #, c-format
 msgid ""
 "%s could not be found. Without this component of TabFTP, %s will not work.\n"
@@ -210,9 +210,9 @@ msgstr "&Hesap kimliği:"
 msgid "&Account:"
 msgstr "Hes&ap:"
 
+#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 #: ../src/interface/netconfwizard.cpp:111
 #: ../src/interface/sitemanager_controls.cpp:1309
-#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 msgid "&Active"
 msgstr "&Aktif"
 
@@ -283,8 +283,9 @@ msgstr "Uygulama &anahtarı kimliği:"
 msgid "&Ask your operating system for the external IP address"
 msgstr "Dış IP &adresi işletim sistemine sorulsun"
 
-#: ../src/interface/statusbar.cpp:578 ../src/interface/menu_bar.cpp:100
+#: ../src/interface/menu_bar.cpp:100
 #: ../src/interface/settings/optionspage_filetype.cpp:48
+#: ../src/interface/statusbar.cpp:578
 msgid "&Auto"
 msgstr "Otom&atik"
 
@@ -296,8 +297,9 @@ msgstr "Otomatik &algılansın"
 msgid "&Background color:"
 msgstr "A&rka plan rengi:"
 
-#: ../src/interface/statusbar.cpp:580 ../src/interface/menu_bar.cpp:102
+#: ../src/interface/menu_bar.cpp:102
 #: ../src/interface/settings/optionspage_filetype.cpp:52
+#: ../src/interface/statusbar.cpp:580
 msgid "&Binary"
 msgstr "&Binary"
 
@@ -315,11 +317,11 @@ msgstr "Ye&r imleri"
 msgid "&Browse"
 msgstr "&Göz at"
 
-#: ../src/interface/search.cpp:1343 ../src/interface/edithandler.cpp:1792
-#: ../src/interface/bookmarks_dialog.cpp:94
-#: ../src/interface/sitemanager_controls.cpp:1144
 #: ../src/interface/sitemanager_dialog.cpp:277
 #: ../src/interface/settings/optionspage_edit.cpp:71
+#: ../src/interface/search.cpp:1343 ../src/interface/bookmarks_dialog.cpp:94
+#: ../src/interface/edithandler.cpp:1792
+#: ../src/interface/sitemanager_controls.cpp:1144
 msgid "&Browse..."
 msgstr "&Göz at..."
 
@@ -367,14 +369,14 @@ msgstr "Geçerli bağlantıyı site yöneti&cisine kopyala..."
 msgid "&Copy to clipboard"
 msgstr "Panoya &kopyala"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "&Create directory"
 msgstr "&Klasör oluştur"
 
-#: ../src/interface/context_control.cpp:653
+#: ../src/interface/context_control.cpp:666
 msgid "&Create new tab"
 msgstr "&Sekme ekle"
 
@@ -398,11 +400,10 @@ msgstr "Varsayılan &dosya var işlemi..."
 msgid "&Delay between failed login attempts:"
 msgstr "Başarısız bağlantılar arası &bekleme süresi:"
 
+#: ../src/interface/sitemanager_dialog.cpp:334
 #: ../src/interface/LocalTreeView.cpp:1167
 #: ../src/interface/bookmarks_dialog.cpp:333
-#: ../src/interface/filteredit.cpp:100
-#: ../src/interface/sitemanager_dialog.cpp:334
-#: ../src/interface/LocalListView.cpp:891
+#: ../src/interface/filteredit.cpp:100 ../src/interface/LocalListView.cpp:891
 msgid "&Delete"
 msgstr "&Sil"
 
@@ -498,8 +499,8 @@ msgstr "Düz&enle"
 msgid "&Edit filter rules..."
 msgstr "Süzg&eç kurallarını düzenle..."
 
-#: ../src/interface/statusbar.cpp:568 ../src/interface/menu_bar.cpp:71
-#: ../src/interface/menu_bar.cpp:110 ../src/interface/Mainfrm.cpp:2630
+#: ../src/interface/menu_bar.cpp:71 ../src/interface/menu_bar.cpp:110
+#: ../src/interface/statusbar.cpp:568 ../src/interface/Mainfrm.cpp:2630
 msgid "&Enable"
 msgstr "&Etkinleştir"
 
@@ -507,8 +508,8 @@ msgstr "&Etkinleştir"
 msgid "&Enable compression"
 msgstr "Sıkıştırma &kullanılsın"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:73
 #: ../src/interface/speedlimits_dialog.cpp:56
+#: ../src/interface/settings/optionspage_transfer.cpp:73
 msgid "&Enable speed limits"
 msgstr "Hız sınırlaması &yapılsın"
 
@@ -532,8 +533,8 @@ msgstr "Çalış&tırma"
 msgid "&Export Site Manager entries"
 msgstr "&Site bilgileri dışa aktarılsın"
 
-#: ../src/interface/menu_bar.cpp:39
 #: ../src/interface/sitemanager_dialog.cpp:1919
+#: ../src/interface/menu_bar.cpp:39
 msgid "&Export..."
 msgstr "Bilgileri &dışa aktar..."
 
@@ -627,8 +628,8 @@ msgstr "CONNECT yöntemi kullanılarak &HTTP/1.1"
 msgid "&Help"
 msgstr "&Yardım"
 
-#: ../src/interface/menu_bar.cpp:76 ../src/interface/Mainfrm.cpp:2637
-#: ../src/interface/search.cpp:698
+#: ../src/interface/menu_bar.cpp:76 ../src/interface/search.cpp:698
+#: ../src/interface/Mainfrm.cpp:2637
 msgid "&Hide identical files"
 msgstr "Eş dosyalar &gizlensin"
 
@@ -694,8 +695,8 @@ msgstr "Eş zaman&lı bağlantı sayısı sınırlansın"
 msgid "&Local directory tree"
 msgstr "Yere&l klasör ağacı"
 
-#: ../src/interface/bookmarks_dialog.cpp:87
 #: ../src/interface/sitemanager_dialog.cpp:271
+#: ../src/interface/bookmarks_dialog.cpp:87
 msgid "&Local directory:"
 msgstr "Yere&l klasör:"
 
@@ -771,14 +772,14 @@ msgstr "Ye&ni bir sürüm yayınlanmış!"
 msgid "&Next >"
 msgstr "İ&leri >"
 
-#: ../src/interface/edithandler.cpp:834 ../src/interface/edithandler.cpp:1215
-#: ../src/interface/dialogex.cpp:325
+#: ../src/interface/dialogex.cpp:325 ../src/interface/edithandler.cpp:834
+#: ../src/interface/edithandler.cpp:1215
 msgid "&No"
 msgstr "&Hayır"
 
-#: ../src/interface/QueueView.cpp:1822
 #: ../src/interface/settings/optionspage_proxy.cpp:48
 #: ../src/interface/settings/optionspage_ftpproxy.cpp:49
+#: ../src/interface/QueueView.cpp:1822
 msgid "&None"
 msgstr "&Yok"
 
@@ -790,22 +791,21 @@ msgstr "&Normal"
 msgid "&Numeric value:"
 msgstr "&Sayısal değer:"
 
+#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/inputdialog.cpp:27
+#: ../src/interface/verifyhostkeydialog.cpp:73
+#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/manual_transfer.cpp:179
+#: ../src/interface/osx_sandbox_userdirs.cpp:311
+#: ../src/interface/asksavepassworddialog.cpp:65
 #: ../src/interface/verifycertdialog.cpp:636
 #: ../src/interface/verifycertdialog.cpp:706
-#: ../src/interface/asksavepassworddialog.cpp:65
-#: ../src/interface/inputdialog.cpp:27
-#: ../src/interface/bookmarks_dialog.cpp:338
-#: ../src/interface/clearprivatedata.cpp:52
-#: ../src/interface/verifyhostkeydialog.cpp:73
-#: ../src/interface/manual_transfer.cpp:179
-#: ../src/interface/chmoddialog.cpp:155
-#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/bookmarks_dialog.cpp:338 ../src/interface/dialogex.cpp:313
 #: ../src/interface/loginmanager.cpp:71 ../src/interface/loginmanager.cpp:237
-#: ../src/interface/loginmanager.cpp:348 ../src/interface/dialogex.cpp:313
-#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/loginmanager.cpp:348 ../src/interface/chmoddialog.cpp:155
 #: ../src/interface/fileexistsdlg.cpp:100
-#: ../src/interface/osx_sandbox_userdirs.cpp:311
-#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/clearprivatedata.cpp:52
 msgid "&OK"
 msgstr "&Tamam"
 
@@ -884,8 +884,8 @@ msgstr ""
 msgid "&Remember password until TabFTP is closed"
 msgstr ""
 
-#: ../src/interface/bookmarks_dialog.cpp:98
 #: ../src/interface/sitemanager_dialog.cpp:279
+#: ../src/interface/bookmarks_dialog.cpp:98
 msgid "&Remote directory:"
 msgstr "Uzak klasö&r:"
 
@@ -905,17 +905,17 @@ msgstr "&Sil"
 msgid "&Remove key"
 msgstr "Anahta&rı sil"
 
-#: ../src/interface/QueueView.cpp:1809
 #: ../src/interface/osx_sandbox_userdirs.cpp:306
+#: ../src/interface/QueueView.cpp:1809
 msgid "&Remove selected"
 msgstr "S&eçilmişleri sil"
 
-#: ../src/interface/LocalTreeView.cpp:1168
-#: ../src/interface/bookmarks_dialog.cpp:332
-#: ../src/interface/filteredit.cpp:101 ../src/interface/RemoteListView.cpp:1183
-#: ../src/interface/RemoteTreeView.cpp:910
 #: ../src/interface/sitemanager_dialog.cpp:333
-#: ../src/interface/LocalListView.cpp:892
+#: ../src/interface/RemoteListView.cpp:1183
+#: ../src/interface/LocalTreeView.cpp:1168
+#: ../src/interface/RemoteTreeView.cpp:910
+#: ../src/interface/bookmarks_dialog.cpp:332
+#: ../src/interface/filteredit.cpp:101 ../src/interface/LocalListView.cpp:892
 msgid "&Rename"
 msgstr "Yeniden adlandı&r"
 
@@ -1165,7 +1165,7 @@ msgstr "&3. sürüm"
 msgid "&View"
 msgstr "&Görünüm"
 
-#: ../src/interface/search.cpp:1274 ../src/interface/RemoteListView.cpp:1173
+#: ../src/interface/RemoteListView.cpp:1173 ../src/interface/search.cpp:1274
 msgid "&View/Edit"
 msgstr "&Görüntüle/düzenle"
 
@@ -1183,8 +1183,8 @@ msgstr "&Denetlenecek güncelleme sürümleri:"
 msgid "&Write"
 msgstr "&Yazma"
 
-#: ../src/interface/edithandler.cpp:831 ../src/interface/edithandler.cpp:1212
-#: ../src/interface/dialogex.cpp:321
+#: ../src/interface/dialogex.cpp:321 ../src/interface/edithandler.cpp:831
+#: ../src/interface/edithandler.cpp:1212
 msgid "&Yes"
 msgstr "&Evet"
 
@@ -1264,10 +1264,10 @@ msgstr "(örnek: %H-%M-%S)"
 msgid "(example: %Y-%m-%d)"
 msgstr "(örnek: %Y-%m-%d)"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:84
-#: ../src/interface/settings/optionspage_transfer.cpp:92
 #: ../src/interface/speedlimits_dialog.cpp:68
 #: ../src/interface/speedlimits_dialog.cpp:72
+#: ../src/interface/settings/optionspage_transfer.cpp:84
+#: ../src/interface/settings/optionspage_transfer.cpp:92
 #, c-format
 msgid "(in %s/s)"
 msgstr "(%s/s)"
@@ -1383,8 +1383,8 @@ msgstr "Aynı adlı bir yer imi var. Lütfen farklı bir ad yazın."
 msgid "A default editor needs to be set."
 msgstr "Varsayılan bir düzenleyici ayarlamalısınız."
 
-#: ../src/interface/state.cpp:919 ../src/interface/RemoteListView.cpp:272
-#: ../src/interface/RemoteTreeView.cpp:115
+#: ../src/interface/RemoteListView.cpp:272
+#: ../src/interface/RemoteTreeView.cpp:115 ../src/interface/state.cpp:919
 msgid "A directory cannot be dragged into one of its subdirectories."
 msgstr "Bir klasör kendi alt klasörlerinden birine sürüklenemez."
 
@@ -1409,7 +1409,7 @@ msgid ""
 msgstr ""
 "Aynı adlı bir dosya zaten düzenleniyor. Açık dosyayı kapatıp yeniden deneyin."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid ""
 "A local filename could not be decoded.\n"
 "Please make sure the LC_CTYPE (or LC_ALL) environment variable is set "
@@ -1422,8 +1422,8 @@ msgstr ""
 "Bu sorunu çözmezseniz bazı dosyalar listelerde görüntülenmeyebilir.\n"
 "Bu oturum boyunca başka uyarı almayacaksınız."
 
-#: ../src/interface/asksavepassworddialog.cpp:61
 #: ../src/interface/settings/optionspage_passwords.cpp:60
+#: ../src/interface/asksavepassworddialog.cpp:61
 msgid ""
 "A lost master password cannot be recovered! Please thoroughly memorize your "
 "password."
@@ -1459,8 +1459,9 @@ msgstr ""
 "Eşzamanlı taramayı devre dışı bırakıp yerel klasörlerde gezinmeyi sürdürmek "
 "ister misiniz?"
 
-#: ../src/interface/statusbar.cpp:579 ../src/interface/menu_bar.cpp:101
+#: ../src/interface/menu_bar.cpp:101
 #: ../src/interface/settings/optionspage_filetype.cpp:50
+#: ../src/interface/statusbar.cpp:579
 msgid "A&SCII"
 msgstr "A&SCII"
 
@@ -1844,8 +1845,8 @@ msgstr "Karatahta"
 msgid "Blue"
 msgstr "Mavi"
 
-#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 #: ../src/interface/sitemanager_dialog.cpp:388
+#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 msgid "Bookmark"
 msgstr "Yer imi"
 
@@ -1892,12 +1893,12 @@ msgstr "Hepsini temiz&le"
 msgid "C&omparative search"
 msgstr "&Karşılaştırmalı arama"
 
-#: ../src/interface/search.cpp:1282 ../src/interface/RemoteListView.cpp:1184
+#: ../src/interface/RemoteListView.cpp:1184 ../src/interface/search.cpp:1282
 #: ../src/interface/RemoteTreeView.cpp:911
 msgid "C&opy URL(s) to clipboard"
 msgstr "Adresi pan&oya kopyala"
 
-#: ../src/interface/search.cpp:1278 ../src/interface/RemoteListView.cpp:1185
+#: ../src/interface/RemoteListView.cpp:1185 ../src/interface/search.cpp:1278
 #: ../src/interface/RemoteTreeView.cpp:912
 msgid "C&opy URL(s) with password to clipboard"
 msgstr "Adreslerini parola ile pan&oya kopyala"
@@ -1922,26 +1923,26 @@ msgstr "İşlemci özellikleri:"
 msgid "Calculating timezone offset of server..."
 msgstr "Sunucunun saat dilimi farkı hesaplanıyor..."
 
+#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/sitemanager_dialog.cpp:349
+#: ../src/interface/inputdialog.cpp:31
+#: ../src/interface/verifyhostkeydialog.cpp:77
+#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/manual_transfer.cpp:184
+#: ../src/interface/osx_sandbox_userdirs.cpp:315
+#: ../src/interface/settings/settingsdialog.cpp:75
+#: ../src/interface/asksavepassworddialog.cpp:69
 #: ../src/interface/verifycertdialog.cpp:393
 #: ../src/interface/verifycertdialog.cpp:643
 #: ../src/interface/verifycertdialog.cpp:713
-#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
-#: ../src/interface/asksavepassworddialog.cpp:69
-#: ../src/interface/inputdialog.cpp:31
-#: ../src/interface/bookmarks_dialog.cpp:342
-#: ../src/interface/clearprivatedata.cpp:56 ../src/interface/listctrlex.cpp:745
-#: ../src/interface/verifyhostkeydialog.cpp:77
-#: ../src/interface/manual_transfer.cpp:184
-#: ../src/interface/chmoddialog.cpp:160 ../src/interface/filteredit.cpp:143
-#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/bookmarks_dialog.cpp:342 ../src/interface/dialogex.cpp:317
 #: ../src/interface/loginmanager.cpp:75 ../src/interface/loginmanager.cpp:241
-#: ../src/interface/loginmanager.cpp:353 ../src/interface/dialogex.cpp:317
-#: ../src/interface/sitemanager_dialog.cpp:349
-#: ../src/interface/settings/settingsdialog.cpp:75
-#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/loginmanager.cpp:353 ../src/interface/chmoddialog.cpp:160
+#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
+#: ../src/interface/listctrlex.cpp:745 ../src/interface/filteredit.cpp:143
 #: ../src/interface/fileexistsdlg.cpp:104
-#: ../src/interface/osx_sandbox_userdirs.cpp:315
-#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/clearprivatedata.cpp:56
 msgid "Cancel"
 msgstr "İptal"
 
@@ -1970,7 +1971,7 @@ msgid ""
 msgstr ""
 "Klasör değiştirilemedi, şu anda zaten eşzamanlı göz atma işlemi yapılıyor."
 
-#: ../src/interface/context_control.cpp:468
+#: ../src/interface/context_control.cpp:481
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1978,7 +1979,7 @@ msgstr ""
 "İşlem yapılırken sekmeyi kapatamazsınız.\n"
 "Yürürlükteki işlem durdurulup sekme kapatılsın mı?"
 
-#: ../src/interface/context_control.cpp:600
+#: ../src/interface/context_control.cpp:613
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2020,8 +2021,8 @@ msgstr ""
 msgid "Cannot load key file"
 msgstr "Anahtar dosyası yüklenemedi"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Cannot rename entry"
 msgstr "Kayıt yeniden adlandırılamadı"
 
@@ -2101,7 +2102,7 @@ msgstr "Dosya özniteliklerini değiştir"
 msgid "Change the file permissions."
 msgstr "Dosya izinlerini değiştir."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid "Character encoding issue"
 msgstr "Karakter kodlaması sorunu"
 
@@ -2171,9 +2172,9 @@ msgstr "Bir anahtar dosyası seçin"
 msgid "Choose the default local directory"
 msgstr "Varsayılan yerel klasörü seçin"
 
+#: ../src/interface/sitemanager_dialog.cpp:1987
 #: ../src/interface/bookmarks_dialog.cpp:195
 #: ../src/interface/bookmarks_dialog.cpp:487
-#: ../src/interface/sitemanager_dialog.cpp:1987
 msgid "Choose the local directory"
 msgstr "Yerel klasörü seçin"
 
@@ -2181,7 +2182,7 @@ msgstr "Yerel klasörü seçin"
 msgid "Cipher:"
 msgstr "Şifre:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:655
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
 msgid "Cl&ose tab"
 msgstr "Sekmeyi &kapat"
 
@@ -2263,10 +2264,10 @@ msgstr "Sütun ayarları"
 msgid "Command and its arguments need to be properly quoted."
 msgstr "Komut ve parametreleri doğru şekilde tırnak içinde yazılmalıdır."
 
-#: ../src/interface/fzputtygen_interface.cpp:218
-#: ../src/interface/fzputtygen_interface.cpp:242
 #: ../src/interface/storj_key_interface.cpp:89
 #: ../src/interface/storj_key_interface.cpp:113
+#: ../src/interface/fzputtygen_interface.cpp:218
+#: ../src/interface/fzputtygen_interface.cpp:242
 msgid "Command failed"
 msgstr "Komut yürütülemedi"
 
@@ -2372,10 +2373,10 @@ msgstr ""
 msgid "Confirm deletion"
 msgstr "Silme işlemini onaylayın"
 
-#: ../src/interface/file_utils.cpp:375 ../src/interface/search.cpp:1695
-#: ../src/interface/search.cpp:2110 ../src/interface/edithandler.cpp:1102
-#: ../src/interface/RemoteListView.cpp:1542
+#: ../src/interface/RemoteListView.cpp:1542 ../src/interface/search.cpp:1695
+#: ../src/interface/search.cpp:2110 ../src/interface/file_utils.cpp:375
 #: ../src/interface/RemoteTreeView.cpp:1092
+#: ../src/interface/edithandler.cpp:1102
 #: ../src/interface/LocalListView.cpp:2040
 msgid "Confirmation needed"
 msgstr "Onay gerekiyor"
@@ -2415,13 +2416,13 @@ msgstr "Bağlantı kuruluyor"
 msgid "Connecting to %s"
 msgstr "%s sunucusu ile bağlantı kuruluyor"
 
-#: ../src/engine/ftp/logon.cpp:104 ../src/engine/controlsocket.cpp:878
+#: ../src/engine/controlsocket.cpp:878 ../src/engine/ftp/logon.cpp:104
 #, c-format
 msgid "Connecting to %s through %s proxy"
 msgstr "%s bağlantısı %s vekil sunucusu üzerinden kuruluyor"
 
-#: ../src/engine/sftp/connect.cpp:40 ../src/engine/storj/connect.cpp:33
-#: ../src/engine/controlsocket.cpp:818
+#: ../src/engine/controlsocket.cpp:818 ../src/engine/sftp/connect.cpp:40
+#: ../src/engine/storj/connect.cpp:33
 #, c-format
 msgid "Connecting to %s..."
 msgstr "%s bağlantısı kuruluyor..."
@@ -2444,7 +2445,7 @@ msgstr "\"%s\" ile bağlantı kurulamadı, sonraki adres deneniyor."
 msgid "Connection attempt failed with \"%s\"."
 msgstr "\"%s\" ile bağlantı kurulamadı."
 
-#: ../src/engine/engineprivate.cpp:723 ../src/engine/controlsocket.cpp:177
+#: ../src/engine/controlsocket.cpp:177 ../src/engine/engineprivate.cpp:723
 msgid "Connection attempt interrupted by user"
 msgstr "Bağlantı denemesi kullanıcı tarafından kesildi"
 
@@ -2575,7 +2576,7 @@ msgstr "Komut, sunucu kodlamasına dönüştürülemedi"
 msgid "Could not convert private key"
 msgstr "Kişisel anahtar dönüştürülemedi"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
 msgid "Could not copy URLs"
 msgstr "Adresler kopyalanamadı"
@@ -2633,7 +2634,7 @@ msgstr ""
 msgid "Could not establish connection to server"
 msgstr "Sunucu ile bağlantı kurulamadı"
 
-#: ../src/interface/FileZilla.cpp:343
+#: ../src/interface/FileZilla.cpp:350
 msgid ""
 "Could not find the resource files for TabFTP, closing TabFTP.\n"
 "You can specify the data directory of TabFTP by setting the FZ_DATADIR "
@@ -2644,8 +2645,8 @@ msgstr ""
 msgid "Could not generate custom login sequence."
 msgstr "Özel oturum açma sıralaması üretilemedi."
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Could not generate key"
 msgstr "Anahtar üretilemedi"
 
@@ -2753,9 +2754,9 @@ msgstr "'%s' boyutu alınamadı"
 msgid "Could not open '%s'"
 msgstr "'%s' açılamadı"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
-#: ../src/interface/aboutdialog.cpp:222
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
+#: ../src/interface/aboutdialog.cpp:222
 msgid "Could not open clipboard"
 msgstr "Pano açılamadı"
 
@@ -2809,8 +2810,8 @@ msgstr "Komut fzstorj üzerine gönderilemedi."
 msgid "Could not start transfer"
 msgstr "Aktarım işlemi başlatılamadı"
 
-#: ../src/interface/sitemanager.cpp:329
 #: ../src/interface/sitemanager_dialog.cpp:799
+#: ../src/interface/sitemanager.cpp:329
 #, c-format
 msgid ""
 "Could not write \"%s\", any changes to the Site Manager could not be saved: "
@@ -2829,15 +2830,15 @@ msgstr "\"%s\" dosyasına yazılamadığından yer imi kaydedilemedi: %s"
 msgid "Could not write \"%s\", the global bookmarks could no be saved: %s"
 msgstr "\"%s\" dosyasına yazılamadığından genel yer imleri kaydedilemedi: %s"
 
-#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #: ../src/interface/sitemanager_dialog.cpp:1970
+#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #, c-format
 msgid "Could not write \"%s\", the selected sites could not be exported: %s"
 msgstr ""
 "\"%s\" dosyasına yazılamadığından seçilmiş siteler dışa aktarılamadı: %s"
 
-#: ../src/interface/verifycertdialog.cpp:29
 #: ../src/interface/xmlfunctions.cpp:16 ../src/interface/Options.cpp:185
+#: ../src/interface/verifycertdialog.cpp:29
 #, c-format
 msgid "Could not write \"%s\":"
 msgstr "\"%s\" yazılamadı:"
@@ -2872,15 +2873,15 @@ msgstr "&Eksik yerel klasörü oluştur ve aç"
 msgid "Create &missing remote directory and enter it"
 msgstr "&Eksik uzak klasörü oluştur ve aç"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "Create a new subdirectory in the current directory"
 msgstr "Geçerli klasörde yeni bir alt klasör oluşturur"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create a new subdirectory in the current directory and change into it"
@@ -2890,15 +2891,15 @@ msgstr "Geçerli klasörde yeni bir alt klasör oluşturup içine geçer"
 msgid "Create a new, empty file in the current directory"
 msgstr "Geçerli klasörde yeni bir boş dosya oluşturur"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create director&y and enter it"
 msgstr "Kla&sör oluştur ve aç"
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Create directory"
@@ -2912,8 +2913,8 @@ msgstr "Boş dosya oluştur"
 msgid "Creating directory"
 msgstr "Klasör oluşturuluyor"
 
-#: ../src/engine/sftp/mkd.cpp:35 ../src/engine/storj/mkd.cpp:25
-#: ../src/engine/ftp/mkd.cpp:37
+#: ../src/engine/ftp/mkd.cpp:37 ../src/engine/sftp/mkd.cpp:35
+#: ../src/engine/storj/mkd.cpp:25
 #, c-format
 msgid "Creating directory '%s'..."
 msgstr "'%s' klasörü oluşturuluyor..."
@@ -3016,9 +3017,8 @@ msgstr "Ondalık ön &ekleri kullanan SI sembolleri (örnek: 1 KB = 1000 bayt)"
 msgid "D&efault"
 msgstr "V&arsayılan"
 
-#: ../src/interface/search.cpp:1264 ../src/interface/search.cpp:1275
-#: ../src/interface/RemoteListView.cpp:1182
-#: ../src/interface/RemoteTreeView.cpp:909
+#: ../src/interface/RemoteListView.cpp:1182 ../src/interface/search.cpp:1264
+#: ../src/interface/search.cpp:1275 ../src/interface/RemoteTreeView.cpp:909
 msgid "D&elete"
 msgstr "S&il"
 
@@ -3030,8 +3030,8 @@ msgstr "&Klasör karşılaştırma kullanılsın"
 msgid "D&isable all"
 msgstr "Tü&münü devre dışı bırak"
 
-#: ../src/interface/asksavepassworddialog.cpp:44
 #: ../src/interface/settings/optionspage_passwords.cpp:45
+#: ../src/interface/asksavepassworddialog.cpp:44
 msgid "D&o not save passwords"
 msgstr "Par&olalar kaydedilmesin"
 
@@ -3122,8 +3122,8 @@ msgstr "Varsayılan aktarım kipi:"
 msgid "Default transfer type:"
 msgstr "Varsayılan aktarım türü:"
 
-#: ../src/interface/netconfwizard.cpp:159
 #: ../src/interface/settings/optionspage_connection_active.cpp:87
+#: ../src/interface/netconfwizard.cpp:159
 msgid "Default: http://ip.tabftp.org/ip.php"
 msgstr "Varsayılan: http://ip.tabftp.org/ip.php"
 
@@ -3181,12 +3181,12 @@ msgstr "Sembolik bağlantı siliniyor"
 msgid "Desktop"
 msgstr "Masaüstü"
 
-#: ../src/interface/verifycertdialog.cpp:327
 #: ../src/interface/verifyhostkeydialog.cpp:58
+#: ../src/interface/verifycertdialog.cpp:327
 msgid "Details"
 msgstr "Ayrıntılar"
 
-#: ../src/interface/sitemanager_dialog.cpp:724 ../src/interface/import.cpp:92
+#: ../src/interface/import.cpp:92 ../src/interface/sitemanager_dialog.cpp:724
 msgid "Detected newer version of TabFTP"
 msgstr ""
 
@@ -3206,12 +3206,12 @@ msgstr "Klasör"
 msgid "Directory access permissions"
 msgstr "Klasör erişim izinleri"
 
-#: ../src/interface/Mainfrm.cpp:2580 ../src/interface/Mainfrm.cpp:2601
-#: ../src/interface/filelistctrl.cpp:495 ../src/interface/view.cpp:116
-#: ../src/interface/toolbar.cpp:112
-#: ../src/interface/sitemanager_controls.cpp:1161
 #: ../src/interface/sitemanager_dialog.cpp:283
 #: ../src/interface/settings/optionspage_filelists.cpp:64
+#: ../src/interface/view.cpp:116 ../src/interface/Mainfrm.cpp:2580
+#: ../src/interface/Mainfrm.cpp:2601 ../src/interface/filelistctrl.cpp:495
+#: ../src/interface/toolbar.cpp:112
+#: ../src/interface/sitemanager_controls.cpp:1161
 msgid "Directory comparison"
 msgstr "K&lasör karşılaştırma kullanılsın"
 
@@ -3264,9 +3264,9 @@ msgstr ""
 msgid "Disconnect from server"
 msgstr "Sunucu ile bağlantıyı kes"
 
-#: ../src/interface/queue.cpp:398 ../src/engine/ftp/ftpcontrolsocket.cpp:67
-#: ../src/engine/controlsocket.cpp:54 ../src/engine/controlsocket.cpp:739
-#: ../src/engine/controlsocket.cpp:838
+#: ../src/interface/queue.cpp:398 ../src/engine/controlsocket.cpp:54
+#: ../src/engine/controlsocket.cpp:739 ../src/engine/controlsocket.cpp:838
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:67
 msgid "Disconnected from server"
 msgstr "Sunucu ile bağlantı kesildi"
 
@@ -3351,8 +3351,8 @@ msgstr "Çift tıklama eylemleri"
 msgid "Download"
 msgstr "İndirme"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:78
 #: ../src/interface/speedlimits_dialog.cpp:65
+#: ../src/interface/settings/optionspage_transfer.cpp:78
 msgid "Download &limit:"
 msgstr "İndirme &sınırı:"
 
@@ -3396,16 +3396,16 @@ msgstr "%s indiriliyor"
 msgid "Downloading update..."
 msgstr "Güncelleme indiriliyor..."
 
-#: ../src/interface/LocalTreeView.cpp:118 ../src/interface/QueueView.cpp:104
 #: ../src/interface/RemoteListView.cpp:120
-#: ../src/interface/RemoteTreeView.cpp:91
+#: ../src/interface/LocalTreeView.cpp:118
+#: ../src/interface/RemoteTreeView.cpp:91 ../src/interface/QueueView.cpp:104
 #: ../src/interface/LocalListView.cpp:122
 msgid ""
 "Drag&drop between different instances of TabFTP has not been implemented yet."
 msgstr ""
 
-#: ../src/interface/LocalTreeView.cpp:143 ../src/interface/QueueView.cpp:118
-#: ../src/interface/RemoteTreeView.cpp:96
+#: ../src/interface/LocalTreeView.cpp:143
+#: ../src/interface/RemoteTreeView.cpp:96 ../src/interface/QueueView.cpp:118
 #: ../src/interface/LocalListView.cpp:146
 msgid "Drag&drop between different servers has not been implemented yet."
 msgstr ""
@@ -3436,8 +3436,8 @@ msgstr "Ça&lıştırma"
 msgid "E&xit"
 msgstr "Çı&kış"
 
-#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 #: ../src/interface/queueview_successful.cpp:34
+#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 msgid "E&xport..."
 msgstr "Bilgileri &dışa aktar..."
 
@@ -3658,8 +3658,8 @@ msgstr "Belirtilen dosya ASCII olarak aktarılır"
 msgid "Entered file would transfer as binary"
 msgstr "Belirtilen dosya Binary olarak aktarılır"
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Error"
 msgstr "Hata"
 
@@ -3680,21 +3680,22 @@ msgstr "Veriler içe aktarılırken sorun çıktı"
 msgid "Error loading queue"
 msgstr "Kuyruk yüklenirken sorun çıktı"
 
-#: ../src/interface/wrapengine.cpp:970 ../src/interface/sitemanager.cpp:44
-#: ../src/interface/sitemanager.cpp:281 ../src/interface/sitemanager.cpp:358
-#: ../src/interface/sitemanager.cpp:446 ../src/interface/sitemanager.cpp:544
-#: ../src/interface/sitemanager.cpp:600 ../src/interface/search.cpp:1839
-#: ../src/interface/search.cpp:1873 ../src/interface/bookmarks_dialog.cpp:235
+#: ../src/interface/sitemanager_dialog.cpp:717
+#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/sitemanager.cpp:44 ../src/interface/sitemanager.cpp:281
+#: ../src/interface/sitemanager.cpp:358 ../src/interface/sitemanager.cpp:446
+#: ../src/interface/sitemanager.cpp:544 ../src/interface/sitemanager.cpp:600
+#: ../src/interface/osx_sandbox_userdirs.cpp:67
+#: ../src/interface/osx_sandbox_userdirs.cpp:138
+#: ../src/interface/search.cpp:1839 ../src/interface/search.cpp:1873
+#: ../src/interface/wrapengine.cpp:970 ../src/interface/Options.cpp:156
+#: ../src/interface/bookmarks_dialog.cpp:235
 #: ../src/interface/bookmarks_dialog.cpp:397
 #: ../src/interface/bookmarks_dialog.cpp:853
 #: ../src/interface/bookmarks_dialog.cpp:893
-#: ../src/interface/bookmarks_dialog.cpp:946 ../src/interface/Options.cpp:156
-#: ../src/interface/sitemanager_dialog.cpp:717
-#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/bookmarks_dialog.cpp:946
 #: ../src/interface/filter_manager.cpp:527
 #: ../src/interface/filter_manager.cpp:570
-#: ../src/interface/osx_sandbox_userdirs.cpp:67
-#: ../src/interface/osx_sandbox_userdirs.cpp:138
 msgid "Error loading xml file"
 msgstr "XML dosyası yüklenirken sorun çıktı"
 
@@ -3702,21 +3703,20 @@ msgstr "XML dosyası yüklenirken sorun çıktı"
 msgid "Error saving queue"
 msgstr "Kuyruk kaydedilirken sorun çıktı"
 
-#: ../src/interface/fzputtygen_interface.cpp:182
-#: ../src/interface/fzputtygen_interface.cpp:197
 #: ../src/interface/storj_key_interface.cpp:53
 #: ../src/interface/storj_key_interface.cpp:68
+#: ../src/interface/fzputtygen_interface.cpp:182
+#: ../src/interface/fzputtygen_interface.cpp:197
 msgid "Error starting program"
 msgstr "Uygulama başlatılırken sorun çıktı"
 
-#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
-#: ../src/interface/sitemanager.cpp:480
-#: ../src/interface/verifycertdialog.cpp:30
-#: ../src/interface/bookmarks_dialog.cpp:433
-#: ../src/interface/bookmarks_dialog.cpp:988
-#: ../src/interface/xmlfunctions.cpp:20 ../src/interface/Options.cpp:190
 #: ../src/interface/sitemanager_dialog.cpp:800
 #: ../src/interface/sitemanager_dialog.cpp:1971
+#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
+#: ../src/interface/sitemanager.cpp:480 ../src/interface/xmlfunctions.cpp:20
+#: ../src/interface/Options.cpp:190 ../src/interface/verifycertdialog.cpp:30
+#: ../src/interface/bookmarks_dialog.cpp:433
+#: ../src/interface/bookmarks_dialog.cpp:988
 msgid "Error writing xml file"
 msgstr "XML dosyası yazılırken sorun çıktı"
 
@@ -3799,8 +3799,8 @@ msgstr "FTP - Güvenli olmayan dosya aktarımı iletişim kuralı"
 msgid "FTP Keep-alive"
 msgstr "FTP canlı tutma"
 
-#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 #: ../src/interface/settings/settingsdialog.cpp:126
+#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 msgid "FTP Proxy"
 msgstr "FTP vekil sunucusu"
 
@@ -4030,8 +4030,8 @@ msgstr "Dosya değiştirildi"
 msgid "File lists"
 msgstr "Dosya listeleri"
 
-#: ../src/interface/edithandler.cpp:1903 ../src/interface/FileZilla.cpp:489
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/FileZilla.cpp:496 ../src/interface/edithandler.cpp:1903
 msgid "File not found"
 msgstr "Dosya bulunamadı"
 
@@ -4079,15 +4079,15 @@ msgstr "Dosya aktarımı henüz bitmedi."
 msgid "Filelist status &bars"
 msgstr "Dosya listesi durum ç&ubukları"
 
-#: ../src/interface/search.cpp:164 ../src/interface/edithandler.cpp:1391
 #: ../src/interface/RemoteListView.cpp:442
-#: ../src/interface/filter_conditions_dialog.cpp:100
 #: ../src/interface/settings/optionspage_connection_sftp.cpp:85
-#: ../src/interface/LocalListView.cpp:314
+#: ../src/interface/search.cpp:164
+#: ../src/interface/filter_conditions_dialog.cpp:100
+#: ../src/interface/edithandler.cpp:1391 ../src/interface/LocalListView.cpp:314
 msgid "Filename"
 msgstr "Dosya adı"
 
-#: ../src/engine/sftp/delete.cpp:16 ../src/engine/ftp/delete.cpp:31
+#: ../src/engine/ftp/delete.cpp:31 ../src/engine/sftp/delete.cpp:16
 #, c-format
 msgid "Filename cannot be constructed for directory %s and filename %s"
 msgstr "Dosya adı %s klasörü ve %s dosya adı için oluşturulamıyor"
@@ -4100,8 +4100,8 @@ msgstr "Dosya adı geçersiz"
 msgid "Filename unchanged"
 msgstr "Dosya adı değiştirilmedi"
 
-#: ../src/interface/edithandler.cpp:795
 #: ../src/interface/settings/optionspage_logging.cpp:50
+#: ../src/interface/edithandler.cpp:795
 msgid "Filename:"
 msgstr "Dosya adı:"
 
@@ -4123,7 +4123,7 @@ msgstr "Şu an düzenlenen dosyalar"
 msgid "Files matching a filter rule are removed from directory listings."
 msgstr "Bir süzgeç kuralına uyan dosyalar klasör listelerinden kaldırılır."
 
-#: ../src/interface/search.cpp:166 ../src/interface/RemoteListView.cpp:443
+#: ../src/interface/RemoteListView.cpp:443 ../src/interface/search.cpp:166
 #: ../src/interface/filter_conditions_dialog.cpp:104
 #: ../src/interface/LocalListView.cpp:315
 msgid "Filesize"
@@ -4133,7 +4133,7 @@ msgstr "Boyut"
 msgid "Filesize format"
 msgstr "Dosya boyutu biçimi"
 
-#: ../src/interface/search.cpp:167 ../src/interface/RemoteListView.cpp:444
+#: ../src/interface/RemoteListView.cpp:444 ../src/interface/search.cpp:167
 #: ../src/interface/LocalListView.cpp:316
 msgid "Filetype"
 msgstr "Dosya türü"
@@ -4390,10 +4390,10 @@ msgstr "Sunucu adı '[' ile başlıyor ama kapatma parantezi bulunamadı."
 msgid "Host unreachable"
 msgstr "Sunucuya ulaşılamıyor"
 
+#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/verifycertdialog.cpp:350
 #: ../src/interface/verifycertdialog.cpp:626
 #: ../src/interface/verifycertdialog.cpp:696
-#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/loginmanager.cpp:37 ../src/interface/loginmanager.cpp:165
 msgid "Host:"
 msgstr "Sunucu:"
@@ -4646,8 +4646,8 @@ msgid ""
 "TabFTP has no influence on the ports your system chooses."
 msgstr ""
 
-#: ../src/interface/netconfwizard.cpp:143
 #: ../src/interface/settings/optionspage_connection_active.cpp:74
+#: ../src/interface/netconfwizard.cpp:143
 msgid ""
 "In order to use active mode, TabFTP needs to know your external IP address."
 msgstr ""
@@ -4769,7 +4769,7 @@ msgstr ""
 "Yazılan bağlantı noktası geçersiz. Bağlantı noktası değeri 1 ile 65535 "
 "arasında olmalıdır."
 
-#: ../src/interface/quickconnectbar.cpp:173 ../src/commonui/site.cpp:207
+#: ../src/commonui/site.cpp:207 ../src/interface/quickconnectbar.cpp:173
 msgid ""
 "Invalid protocol specified. Valid protocols are:\n"
 "ftp:// for normal FTP with optional encryption,\n"
@@ -4879,7 +4879,7 @@ msgstr "Dil"
 msgid "Language changed"
 msgstr "Dil değişti"
 
-#: ../src/interface/search.cpp:168 ../src/interface/RemoteListView.cpp:445
+#: ../src/interface/RemoteListView.cpp:445 ../src/interface/search.cpp:168
 #: ../src/interface/LocalListView.cpp:317
 msgid "Last modified"
 msgstr "Son değişiklik"
@@ -4893,8 +4893,8 @@ msgid "Leave empty to keep existing data."
 msgstr "Var olan verileri korumak için boş bırakın."
 
 #. @translator: Keep this string as short as possible
-#: ../src/interface/sitemanager_controls.cpp:377
 #: ../src/interface/settings/optionspage_passwords.cpp:95
+#: ../src/interface/sitemanager_controls.cpp:377
 msgid "Leave empty to keep existing password."
 msgstr "Var olan parolanın korunması için boş bırakın."
 
@@ -4936,7 +4936,7 @@ msgid "Lo&west available port:"
 msgstr "Kullanılabilecek e&n küçük bağlantı noktası:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:264
+#: ../src/interface/context_control.cpp:284
 msgid "Local"
 msgstr "Yerel"
 
@@ -5002,8 +5002,8 @@ msgstr "Günlük dosyası"
 msgid "Logged in"
 msgstr "Oturum açıldı"
 
-#: ../src/interface/settings/optionspage_logging.cpp:40
 #: ../src/interface/settings/settingsdialog.cpp:151
+#: ../src/interface/settings/optionspage_logging.cpp:40
 msgid "Logging"
 msgstr "Günlük"
 
@@ -5159,9 +5159,9 @@ msgstr "Bilgisayarım"
 msgid "My Documents"
 msgstr "Belgelerim"
 
-#: ../src/interface/sitemanager.cpp:203
 #: ../src/interface/sitemanager_dialog.cpp:703
 #: ../src/interface/sitemanager_dialog.cpp:706
+#: ../src/interface/sitemanager.cpp:203
 msgid "My Sites"
 msgstr "Sitelerim"
 
@@ -5178,8 +5178,8 @@ msgstr "Yok"
 msgid "Name"
 msgstr "Ad"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Name already exists"
 msgstr "Bu ad daha önce verilmiş"
 
@@ -5237,11 +5237,12 @@ msgstr "Yeni &klasör"
 msgid "New &tab"
 msgstr "&Sekme ekle"
 
-#: ../src/interface/bookmarks_dialog.cpp:331
 #: ../src/interface/sitemanager_dialog.cpp:332
+#: ../src/interface/bookmarks_dialog.cpp:331
 msgid "New Book&mark"
 msgstr "Yer i&mi ekle"
 
+#: ../src/interface/sitemanager_dialog.cpp:1888
 #: ../src/interface/sitemanager.cpp:389
 #: ../src/interface/bookmarks_dialog.cpp:57
 #: ../src/interface/bookmarks_dialog.cpp:122
@@ -5257,12 +5258,11 @@ msgstr "Yer i&mi ekle"
 #: ../src/interface/bookmarks_dialog.cpp:680
 #: ../src/interface/bookmarks_dialog.cpp:701
 #: ../src/interface/bookmarks_dialog.cpp:958
-#: ../src/interface/sitemanager_dialog.cpp:1888
 msgid "New bookmark"
 msgstr "Yeni yer imi"
 
-#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteListView.cpp:1452
+#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteTreeView.cpp:1305
 msgid "New directory"
 msgstr "Yeni klasör"
@@ -5280,8 +5280,8 @@ msgstr "Yeni süzgeç"
 msgid "New folder"
 msgstr "Klasör oluştur"
 
-#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 #: ../src/interface/sitemanager_dialog.cpp:1861
+#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 msgid "New site"
 msgstr "Yeni site"
 
@@ -5389,9 +5389,10 @@ msgstr "Desteklenen bir SOCKS5 kimlik denetimi kipi yok"
 msgid "No username given."
 msgstr "Kullanıcı adı belirtilmemiş."
 
-#: ../src/interface/sitemanager.cpp:25 ../src/interface/verifycertdialog.cpp:98
+#: ../src/interface/sitemanager.cpp:25
 #: ../src/interface/settings/optionspage_filelists.cpp:84
 #: ../src/interface/settings/optionspage_filelists.cpp:90
+#: ../src/interface/verifycertdialog.cpp:98
 msgid "None"
 msgstr "Yok"
 
@@ -5463,14 +5464,13 @@ msgstr "Ondalık basamak sayısı:"
 msgid "Number of retries has to be between 0 and 99."
 msgstr "Yeniden deneme sayısı 0 ile 99 arasında olmak zorundadır."
 
-#: ../src/interface/verifycertdialog.cpp:389
-#: ../src/interface/edithandler.cpp:1205 ../src/interface/edithandler.cpp:1488
-#: ../src/interface/edithandler.cpp:1797
-#: ../src/interface/welcome_dialog.cpp:119 ../src/interface/listctrlex.cpp:742
-#: ../src/interface/filteredit.cpp:140
 #: ../src/interface/sftp_crypt_info_dlg.cpp:48
-#: ../src/interface/aboutdialog.cpp:133
+#: ../src/interface/welcome_dialog.cpp:119
 #: ../src/interface/settings/settingsdialog.cpp:71
+#: ../src/interface/verifycertdialog.cpp:389
+#: ../src/interface/aboutdialog.cpp:133 ../src/interface/edithandler.cpp:1205
+#: ../src/interface/edithandler.cpp:1488 ../src/interface/edithandler.cpp:1797
+#: ../src/interface/listctrlex.cpp:742 ../src/interface/filteredit.cpp:140
 #: ../src/interface/filter_manager.cpp:123
 msgid "OK"
 msgstr "Tamam"
@@ -5598,8 +5598,8 @@ msgstr "Diğer SFTP ayarları"
 msgid "Other:"
 msgstr "Diğer:"
 
-#: ../src/interface/verifycertdialog.cpp:283
 #: ../src/interface/settings/optionspage_connection_ftp.cpp:37
+#: ../src/interface/verifycertdialog.cpp:283
 msgid "Overview"
 msgstr "Genel açıklama"
 
@@ -5644,7 +5644,7 @@ msgstr "Kendi türünüzü oluşturun: %s\n"
 msgid "Owner permissions"
 msgstr "Sahip izinleri"
 
-#: ../src/interface/search.cpp:170 ../src/interface/RemoteListView.cpp:447
+#: ../src/interface/RemoteListView.cpp:447 ../src/interface/search.cpp:170
 msgid "Owner/Group"
 msgstr "Sahip/Grup"
 
@@ -5675,7 +5675,7 @@ msgstr "PPK dosyaları"
 msgid "Pa&ssive (recommended)"
 msgstr "Pa&sif (önerilen)"
 
-#: ../src/interface/Mainfrm.cpp:2775
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
 msgid "Parameter not a valid URL"
 msgstr "Parametre geçerli bir adres değil"
 
@@ -5709,8 +5709,8 @@ msgstr "Varsayılan aktarım kipi Pasif olarak seçildi."
 msgid "Password required"
 msgstr "Parola zorunlu"
 
-#: ../src/interface/settings/optionspage_passwords.cpp:41
 #: ../src/interface/settings/settingsdialog.cpp:138
+#: ../src/interface/settings/optionspage_passwords.cpp:41
 msgid "Passwords"
 msgstr "Parolalar"
 
@@ -5719,13 +5719,13 @@ msgstr "Parolalar"
 msgid "Path"
 msgstr "Yol"
 
-#: ../src/engine/sftp/rmd.cpp:14 ../src/engine/ftp/rmd.cpp:28
-#: ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/ftp/rmd.cpp:28 ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/sftp/rmd.cpp:14
 #, c-format
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "%s klasörü ve %s alt klasörü için yol oluşturulamadı"
 
-#: ../src/interface/Mainfrm.cpp:2733
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
 msgid "Path not found:"
 msgstr "Yol bulunamadı:"
 
@@ -5746,7 +5746,7 @@ msgstr "Silinmesi bekleniyor"
 msgid "Permission"
 msgstr "İzin"
 
-#: ../src/interface/search.cpp:169 ../src/interface/RemoteListView.cpp:446
+#: ../src/interface/RemoteListView.cpp:446 ../src/interface/search.cpp:169
 msgid "Permissions"
 msgstr "İzinler"
 
@@ -5817,8 +5817,8 @@ msgid ""
 "Please enter a date of the form YYYY-MM-DD such as for example 2010-07-18."
 msgstr "Lütfen 2010-07-18 gibi YYYY-AA-GG şeklinde bir tarih yazın."
 
-#: ../src/interface/settings/optionspage_transfer.cpp:201
 #: ../src/interface/speedlimits_dialog.cpp:110
+#: ../src/interface/settings/optionspage_transfer.cpp:201
 #, c-format
 msgid "Please enter a download speed limit greater or equal to 0 %s/s."
 msgstr ""
@@ -5885,8 +5885,8 @@ msgstr "Geçerli bir bağlantı noktası aralığı yazın."
 msgid "Please enter an URL where to get your external address from"
 msgstr "Dış adresinizin alınabileceği bir adres yazın"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:206
 #: ../src/interface/speedlimits_dialog.cpp:116
+#: ../src/interface/settings/optionspage_transfer.cpp:206
 #, c-format
 msgid "Please enter an upload speed limit greater or equal to 0 %s/s."
 msgstr "0 %s/s değerinden büyük ya da eşit bir yükleme hızı sınırı yazın."
@@ -5917,8 +5917,8 @@ msgstr ""
 "Komut ve seçeneklerde boşluk karakteri varsa uygun şekilde tırnak içine "
 "almalısınız."
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Please enter the name of the directory which should be created:"
@@ -6088,8 +6088,8 @@ msgstr "İndirmeden önce yer &ayrılsın"
 msgid "Preallocation"
 msgstr "Yer ayırma"
 
-#: ../src/interface/sitemanager.cpp:202
 #: ../src/interface/sitemanager_dialog.cpp:1538
+#: ../src/interface/sitemanager.cpp:202
 msgid "Predefined Sites"
 msgstr "Varsayılan siteler"
 
@@ -6263,10 +6263,10 @@ msgstr "Hızlı arama:"
 msgid "Quick search cannot be opened if comparing directories."
 msgstr "Klasörler karşılaştırılırken hızlı arama açılamaz."
 
-#: ../src/interface/edithandler.cpp:1785
 #: ../src/interface/settings/optionspage_edit_associations.cpp:33
 #: ../src/interface/settings/optionspage_edit.cpp:41
 #: ../src/interface/settings/optionspage_edit.cpp:78
+#: ../src/interface/edithandler.cpp:1785
 msgid "Quoting rules"
 msgstr "Tırnak arasına alma kuralları"
 
@@ -6278,8 +6278,8 @@ msgstr "Sistem y&eniden başlatılsın"
 msgid "R&emote directory tree"
 msgstr "U&zak klasör ağacı"
 
-#: ../src/interface/queueview_failed.cpp:40
 #: ../src/interface/queueview_successful.cpp:30
+#: ../src/interface/queueview_failed.cpp:40
 msgid "R&eset and requeue selected files"
 msgstr "Burayı boşalt ve s&eçili dosyaları yeniden kuyruğa ekle"
 
@@ -6325,7 +6325,7 @@ msgstr "'%s' okunamadı."
 msgid "Really cancel current operation?"
 msgstr "Yürürlükteki işlem iptal edilsin mi?"
 
-#: ../src/interface/search.cpp:1736 ../src/interface/RemoteListView.cpp:1534
+#: ../src/interface/RemoteListView.cpp:1534 ../src/interface/search.cpp:1736
 #, c-format
 msgid "Really delete %d directory with its contents from the server?"
 msgid_plural ""
@@ -6335,14 +6335,14 @@ msgstr[0] ""
 msgstr[1] ""
 "Sunucudaki %d klasörü içindekilerle beraber silmek istediğinize emin misiniz?"
 
-#: ../src/interface/search.cpp:1733 ../src/interface/RemoteListView.cpp:1531
+#: ../src/interface/RemoteListView.cpp:1531 ../src/interface/search.cpp:1733
 #, c-format
 msgid "Really delete %d file from the server?"
 msgid_plural "Really delete %d files from the server?"
 msgstr[0] "Sunucudaki %d dosyayı silmek istediğinize emin misiniz?"
 msgstr[1] "Sunucudaki %d dosyayı silmek istediğinize emin misiniz?"
 
-#: ../src/interface/search.cpp:1741 ../src/interface/RemoteListView.cpp:1539
+#: ../src/interface/RemoteListView.cpp:1539 ../src/interface/search.cpp:1741
 #, c-format
 msgid "Really delete %s and %s from the server?"
 msgstr "Sunucudaki %s ve %s ögelerini silmek istediğinize emin misiniz?"
@@ -6392,7 +6392,7 @@ msgstr "Sürüm bilgisinde geçersiz karakterler alındı"
 msgid "Received multi-line response with more than %u lines."
 msgstr "%u satırdan fazla olan çok satırlı bir yanıt alındı."
 
-#: ../src/engine/sftp/list.cpp:131 ../src/engine/ftp/ftpcontrolsocket.cpp:113
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:113 ../src/engine/sftp/list.cpp:131
 msgid "Received too long response line from server, closing connection."
 msgstr "Sunucudan uzun süre yanıt alınamadı, bağlantı kapatılıyor."
 
@@ -6492,9 +6492,9 @@ msgstr ""
 "Uzaktaki yola gidilemedi. Bunun geçerli bir yol olduğuna ve kaynak tarafında "
 "seçilmiş olan sunucu türü (%s) tarafından desteklendiğine emin olun."
 
+#: ../src/interface/sitemanager_dialog.cpp:935
 #: ../src/interface/bookmarks_dialog.cpp:546
 #: ../src/interface/bookmarks_dialog.cpp:551
-#: ../src/interface/sitemanager_dialog.cpp:935
 msgid "Remote path cannot be parsed. Make sure it is a valid absolute path."
 msgstr "Uzaktaki yola gidilemedi. Bunun geçerli bir yol olduğundan emin olun."
 
@@ -6518,13 +6518,13 @@ msgstr "Uzak sonuçlar:"
 msgid "Remote site:"
 msgstr "Uzak site:"
 
-#: ../src/interface/queueview_failed.cpp:35
 #: ../src/interface/queueview_successful.cpp:25
+#: ../src/interface/queueview_failed.cpp:35
 msgid "Remove &all"
 msgstr "Tümünü &sil"
 
-#: ../src/interface/queueview_failed.cpp:39
 #: ../src/interface/queueview_successful.cpp:29
+#: ../src/interface/queueview_failed.cpp:39
 msgid "Remove &selected"
 msgstr "&Seçilmişleri sil"
 
@@ -6544,7 +6544,7 @@ msgstr "Seçilmiş klasörü yeniden adlandır"
 msgid "Rename selected files and directories"
 msgstr "Seçilmiş dosya ve klasörleri yeniden adlandır"
 
-#: ../src/engine/sftp/rename.cpp:21 ../src/engine/ftp/rename.cpp:22
+#: ../src/engine/ftp/rename.cpp:22 ../src/engine/sftp/rename.cpp:21
 #, c-format
 msgid "Renaming '%s' to '%s'"
 msgstr "'%s' adı şu şekilde değiştiriliyor: '%s'"
@@ -6620,13 +6620,13 @@ msgid ""
 msgstr ""
 "Sunucu ile istemcinin satır sonu karakteri farklı ise sorunlara yol açabilir."
 
-#: ../src/engine/sftp/list.cpp:32 ../src/engine/storj/list.cpp:26
-#: ../src/engine/ftp/list.cpp:68
+#: ../src/engine/ftp/list.cpp:68 ../src/engine/sftp/list.cpp:32
+#: ../src/engine/storj/list.cpp:26
 #, c-format
 msgid "Retrieving directory listing of \"%s\"..."
 msgstr "\"%s\" klasör listesi alınıyor..."
 
-#: ../src/engine/sftp/list.cpp:29 ../src/engine/ftp/list.cpp:65
+#: ../src/engine/ftp/list.cpp:65 ../src/engine/sftp/list.cpp:29
 msgid "Retrieving directory listing..."
 msgstr "Klasör listesi alınıyor..."
 
@@ -6694,7 +6694,7 @@ msgstr "IAM Identity Center (eski adıyla tek oturum açma) ile S3:"
 msgid "SFTP"
 msgstr "SFTP"
 
-#: ../src/interface/FileZilla.cpp:468
+#: ../src/interface/FileZilla.cpp:475
 msgid "SFTP support"
 msgstr "SFTP desteği"
 
@@ -6713,8 +6713,8 @@ msgstr ""
 msgid "SQLite:"
 msgstr "SQLite:"
 
-#: ../src/interface/asksavepassworddialog.cpp:45
 #: ../src/interface/settings/optionspage_passwords.cpp:47
+#: ../src/interface/asksavepassworddialog.cpp:45
 msgid "Sa&ve passwords protected by a master password"
 msgstr "Parolalar &bir ana parola ile korunarak kaydedilsin"
 
@@ -6726,8 +6726,8 @@ msgstr "Varlık ile aynı, sertifika kendinden imzalı"
 msgid "Satellite:"
 msgstr "Uydu:"
 
-#: ../src/interface/asksavepassworddialog.cpp:43
 #: ../src/interface/settings/optionspage_passwords.cpp:43
+#: ../src/interface/asksavepassworddialog.cpp:43
 msgid "Sav&e passwords"
 msgstr "Parolalar ka&ydedilsin"
 
@@ -6816,8 +6816,8 @@ msgid ""
 msgstr ""
 "Aktarılan hedef dosya zaten var ise yapılmasını istediğiniz işlemi seçin."
 
-#: ../src/interface/edithandler.cpp:1882
 #: ../src/interface/settings/optionspage_edit.cpp:173
+#: ../src/interface/edithandler.cpp:1882
 msgid "Select default editor"
 msgstr "Varsayılan düzenleyiciyi seçin"
 
@@ -6943,8 +6943,8 @@ msgstr "Seçilmiş %s ve %s. Toplam boyut: %s"
 msgid "Selected %s and %s. Total size: At least %s"
 msgstr "Seçilmiş %s ve %s. Toplam boyut: En az %s"
 
-#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 msgid "Selected editor does not exist."
 msgstr "Seçilmiş düzenleyici bulunamadı."
 
@@ -7120,8 +7120,8 @@ msgstr "Sunucudan istemciye şifre:"
 msgid "Server/Local file"
 msgstr "Sunucu/yerel dosya"
 
-#: ../src/interface/edithandler.cpp:810
 #: ../src/interface/manual_transfer.cpp:133
+#: ../src/interface/edithandler.cpp:810
 msgid "Server:"
 msgstr "Sunucu:"
 
@@ -7133,7 +7133,7 @@ msgstr "Oturum ayrıntıları"
 msgid "Set &Priority"
 msgstr "Önceliği &belirle"
 
-#: ../src/engine/sftp/chmod.cpp:18 ../src/engine/ftp/chmod.cpp:18
+#: ../src/engine/ftp/chmod.cpp:18 ../src/engine/sftp/chmod.cpp:18
 #, c-format
 msgid "Setting permissions of '%s' to '%s'"
 msgstr "'%s' izinleri şu şekilde değiştiriliyor: '%s'"
@@ -7207,6 +7207,9 @@ msgstr "Site yöneticisi"
 msgid "Site Manager - Cannot remember password"
 msgstr "Site yöneticisi - Parolalar hatırlanmıyor"
 
+#: ../src/interface/sitemanager_dialog.cpp:937
+#: ../src/interface/sitemanager_dialog.cpp:946
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/sitemanager_controls.cpp:706
 #: ../src/interface/sitemanager_controls.cpp:717
 #: ../src/interface/sitemanager_controls.cpp:775
@@ -7223,9 +7226,6 @@ msgstr "Site yöneticisi - Parolalar hatırlanmıyor"
 #: ../src/interface/sitemanager_controls.cpp:1723
 #: ../src/interface/sitemanager_controls.cpp:1737
 #: ../src/interface/sitemanager_controls.cpp:1761
-#: ../src/interface/sitemanager_dialog.cpp:937
-#: ../src/interface/sitemanager_dialog.cpp:946
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid "Site Manager - Invalid data"
 msgstr "Site yöneticisi - Veriler geçersiz"
 
@@ -7295,8 +7295,8 @@ msgstr "%s yüklemesi atlanıyor"
 msgid "Some files are still being edited or need to be uploaded."
 msgstr "Bazı dosyalar düzenlenmiş ve yüklenmeleri gerekli."
 
-#: ../src/interface/netconfwizard.cpp:130
 #: ../src/interface/settings/optionspage_connection_passive.cpp:34
+#: ../src/interface/netconfwizard.cpp:130
 msgid ""
 "Some misconfigured remote servers which are behind a router, may reply with "
 "their local IP address."
@@ -7341,8 +7341,8 @@ msgstr "Kaynak dosya:"
 msgid "Speed Limits"
 msgstr "Hız sınırlaması"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:71
 #: ../src/interface/speedlimits_dialog.cpp:41
+#: ../src/interface/settings/optionspage_transfer.cpp:71
 msgid "Speed limits"
 msgstr "Hız sınırlaması"
 
@@ -7383,16 +7383,14 @@ msgstr "Başlangıçta site yöneticisi açılsın"
 msgid "Started update check on %s\n"
 msgstr "Güncelleme denetimi %s zamanında başlatıldı\n"
 
-#: ../src/engine/sftp/filetransfer.cpp:36
+#: ../src/engine/ftp/filetransfer.cpp:46 ../src/engine/sftp/filetransfer.cpp:36
 #: ../src/engine/storj/file_transfer.cpp:40
-#: ../src/engine/ftp/filetransfer.cpp:46
 #, c-format
 msgid "Starting download of %s"
 msgstr "%s indirilmesine başlanıyor"
 
-#: ../src/engine/sftp/filetransfer.cpp:39
+#: ../src/engine/ftp/filetransfer.cpp:49 ../src/engine/sftp/filetransfer.cpp:39
 #: ../src/engine/storj/file_transfer.cpp:43
-#: ../src/engine/ftp/filetransfer.cpp:49
 #, c-format
 msgid "Starting upload of %s"
 msgstr "%s yüklemesine başlanıyor"
@@ -7405,7 +7403,7 @@ msgstr "Yerel site belirtilen yol ile başlatılır"
 msgid "State or province:"
 msgstr "İl ya da bölge:"
 
-#: ../src/interface/edithandler.cpp:1394 ../src/interface/queue.cpp:1330
+#: ../src/interface/queue.cpp:1330 ../src/interface/edithandler.cpp:1394
 msgid "Status"
 msgstr "Durum"
 
@@ -7435,7 +7433,7 @@ msgstr "Storj (eski API anahtarı ile)"
 msgid "Storj - Decentralized Cloud Storage"
 msgstr "Storj - Merkezi olmayan bulut depolama"
 
-#: ../src/interface/FileZilla.cpp:475
+#: ../src/interface/FileZilla.cpp:482
 msgid "Storj support"
 msgstr "Storj desteği"
 
@@ -7467,14 +7465,14 @@ msgstr ""
 "Dosya sembolik bağlantıları bu seçimden etkilenmez. Bu şekilde tüm sembolik "
 "bağlantılar herzaman silinir."
 
-#: ../src/interface/state.cpp:286 ../src/interface/state.cpp:319
-#: ../src/interface/state.cpp:326 ../src/interface/state.cpp:337
-#: ../src/interface/state.cpp:436 ../src/interface/state.cpp:444
-#: ../src/interface/state.cpp:452 ../src/interface/state.cpp:1107
-#: ../src/interface/state.cpp:1172 ../src/interface/state.cpp:1180
-#: ../src/interface/state.cpp:1187 ../src/interface/state.cpp:1196
-#: ../src/interface/state.cpp:1203 ../src/interface/state.cpp:1239
-#: ../src/interface/toolbar.cpp:113
+#: ../src/interface/toolbar.cpp:113 ../src/interface/state.cpp:286
+#: ../src/interface/state.cpp:319 ../src/interface/state.cpp:326
+#: ../src/interface/state.cpp:337 ../src/interface/state.cpp:436
+#: ../src/interface/state.cpp:444 ../src/interface/state.cpp:452
+#: ../src/interface/state.cpp:1107 ../src/interface/state.cpp:1172
+#: ../src/interface/state.cpp:1180 ../src/interface/state.cpp:1187
+#: ../src/interface/state.cpp:1196 ../src/interface/state.cpp:1203
+#: ../src/interface/state.cpp:1239
 msgid "Synchronized browsing"
 msgstr "Eşzamanlı tarama"
 
@@ -7487,10 +7485,11 @@ msgstr "Eşzamanlı tarama devre dışı."
 msgid "Syntax error"
 msgstr "Sözdizimi sorunu"
 
-#: ../src/interface/Mainfrm.cpp:2735 ../src/interface/Mainfrm.cpp:2777
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
-#: ../src/interface/cmdline.cpp:104
+#: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
+#: ../src/interface/Mainfrm.cpp:2908
 msgid "Syntax error in command line"
 msgstr "Komut satırında sözdizimi sorunu"
 
@@ -7538,7 +7537,7 @@ msgstr ""
 msgid "TTL expired"
 msgstr "TTL süresi doldu"
 
-#: ../src/interface/FileZilla.cpp:344
+#: ../src/interface/FileZilla.cpp:351
 msgid "TabFTP Error"
 msgstr ""
 
@@ -7568,7 +7567,7 @@ msgstr "Hedef dosya zaten var"
 msgid "Target file:"
 msgstr "Hedef dosya:"
 
-#: ../src/interface/file_utils.cpp:407 ../src/interface/RemoteListView.cpp:2908
+#: ../src/interface/RemoteListView.cpp:2908 ../src/interface/file_utils.cpp:407
 msgid "Target filename already exists!"
 msgstr "Hedef dosya zaten var!"
 
@@ -7669,8 +7668,8 @@ msgstr "Bu türdeki dosyalar için varsayılan düzenleyici:"
 msgid "The entered filter name already exists, please choose a different name."
 msgstr "Yazdığınız süzgeç adı zaten var, lütfen başka bir ad seçin."
 
-#: ../src/interface/asksavepassworddialog.cpp:99
 #: ../src/interface/settings/optionspage_passwords.cpp:200
+#: ../src/interface/asksavepassworddialog.cpp:99
 msgid "The entered passwords are not the same."
 msgstr "Parola ile onayı aynı değil."
 
@@ -7738,7 +7737,7 @@ msgstr ""
 "'%s' dosyası açılamadı:\n"
 "İlişkilendirilmiş komut yürütülemedi"
 
-#: ../src/interface/sitemanager_dialog.cpp:723 ../src/interface/import.cpp:91
+#: ../src/interface/import.cpp:91 ../src/interface/sitemanager_dialog.cpp:723
 #, c-format
 msgid ""
 "The file '%s' has been created by a more recent version of TabFTP.\n"
@@ -7823,8 +7822,8 @@ msgstr ""
 "En küçük bağlantı noktası değeri, en büyük bağlantı noktası değerinden küçük "
 "ya da eşit olmalı."
 
-#: ../src/interface/asksavepassworddialog.cpp:104
 #: ../src/interface/settings/optionspage_passwords.cpp:209
+#: ../src/interface/asksavepassworddialog.cpp:104
 msgid "The master password needs to be at least 8 characters long."
 msgstr "Ana parola en az 8 karakter uzunluğunda olmalıdır."
 
@@ -8190,8 +8189,8 @@ msgstr "Bu sunucuya güvenilerek bağlantı kurulsun mu?"
 msgid "Try again"
 msgstr "Yeniden dene"
 
-#: ../src/interface/edithandler.cpp:1392
 #: ../src/interface/bookmarks_dialog.cpp:65
+#: ../src/interface/edithandler.cpp:1392
 msgid "Type"
 msgstr "Tür"
 
@@ -8228,9 +8227,9 @@ msgstr "Maalesef yeni güncelleme hakkındaki bilgiler alınamadı."
 msgid "Unit:"
 msgstr "Birim:"
 
-#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/interface/verifyhostkeydialog.cpp:63
 #: ../src/interface/sftp_crypt_info_dlg.cpp:31
+#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/engine/sizeformatting.cpp:147
 msgid "Unknown"
 msgstr "Bilinmiyor"
@@ -8410,8 +8409,8 @@ msgstr "Şu özel &düzenleyici kullanılsın:"
 msgid "Use &default editor for text files"
 msgstr "Metin dosyaları için varsayılan &düzenleyici kullanılsın"
 
-#: ../src/interface/bookmarks_dialog.cpp:102
 #: ../src/interface/sitemanager_dialog.cpp:282
+#: ../src/interface/bookmarks_dialog.cpp:102
 msgid "Use &synchronized browsing"
 msgstr "Eş&zamanlı tarama kullanılsın"
 
@@ -8463,8 +8462,8 @@ msgstr "Şu bağlantı noktası aralığı kullanılsın:"
 msgid "Use the server's external IP address instead"
 msgstr "Yerine sunucunun dış IP adresi kullanılsın"
 
-#: ../src/interface/netconfwizard.cpp:153
 #: ../src/interface/settings/optionspage_connection_active.cpp:82
+#: ../src/interface/netconfwizard.cpp:153
 msgid ""
 "Use this if you're behind a router and have a static external IP address."
 msgstr ""
@@ -8775,8 +8774,8 @@ msgstr "Uzak bir klasör yazmalısınız."
 msgid "You have to enter a resolver."
 msgstr "Bir çözümleyici yazmalısınız."
 
-#: ../src/interface/netconfwizard.cpp:337
 #: ../src/interface/settings/optionspage_connection_active.cpp:175
+#: ../src/interface/netconfwizard.cpp:337
 msgid "You have to enter a valid IPv4 address."
 msgstr "Geçerli bir IPv4 adresi yazmalısınız."
 
@@ -8846,15 +8845,15 @@ msgstr "Bir değer yazmalısınız."
 msgid "You need to enter an access grant."
 msgstr "Bir erişme izni belirtmelisiniz."
 
+#: ../src/interface/sitemanager_dialog.cpp:946
 #: ../src/interface/bookmarks_dialog.cpp:142
 #: ../src/interface/bookmarks_dialog.cpp:561
-#: ../src/interface/sitemanager_dialog.cpp:946
 msgid "You need to enter at least one path, empty bookmarks are not supported."
 msgstr "En az bir yol yazmalısınız, boş yer imleri desteklenmiyor."
 
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/bookmarks_dialog.cpp:148
 #: ../src/interface/bookmarks_dialog.cpp:567
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid ""
 "You need to enter both a local and a remote path to enable synchronized "
 "browsing for this bookmark."

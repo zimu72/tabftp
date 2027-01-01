@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: filezilla 3.59.0\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2026-01-16 20:13+0800\n"
+"POT-Creation-Date: 2027-01-01 20:28+0800\n"
 "PO-Revision-Date: 2022-04-30 15:38+0700\n"
 "Last-Translator: Trần Ngọc Quân <vnwildman@gmail.com>\n"
 "Language-Team: Vietnamese <translation-team-vi@lists.sourceforge.net>\n"
@@ -50,17 +50,17 @@ msgid "%d directory"
 msgid_plural "%d directories"
 msgstr[0] "%d thư mục"
 
-#: ../src/interface/search.cpp:1331 ../src/interface/search.cpp:1740
-#: ../src/interface/RemoteListView.cpp:1538
+#: ../src/interface/RemoteListView.cpp:1538 ../src/interface/search.cpp:1331
+#: ../src/interface/search.cpp:1740
 #, c-format
 msgid "%d directory with its contents"
 msgid_plural "%d directories with their contents"
 msgstr[0] "%d thư mục cùng với nội dung của chúng"
 
-#: ../src/interface/search.cpp:1330 ../src/interface/search.cpp:1739
-#: ../src/interface/filelist_statusbar.cpp:59
-#: ../src/interface/filelist_statusbar.cpp:84
 #: ../src/interface/RemoteListView.cpp:1537
+#: ../src/interface/filelist_statusbar.cpp:59
+#: ../src/interface/filelist_statusbar.cpp:84 ../src/interface/search.cpp:1330
+#: ../src/interface/search.cpp:1739
 #, c-format
 msgid "%d file"
 msgid_plural "%d files"
@@ -142,7 +142,7 @@ msgid "%s byte"
 msgid_plural "%s bytes"
 msgstr[0] "%s byte"
 
-#: ../src/interface/FileZilla.cpp:488
+#: ../src/interface/FileZilla.cpp:495
 #, c-format
 msgid ""
 "%s could not be found. Without this component of TabFTP, %s will not work.\n"
@@ -198,9 +198,9 @@ msgstr "ID tà&i khoản:"
 msgid "&Account:"
 msgstr "Tà&i khoản:"
 
+#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 #: ../src/interface/netconfwizard.cpp:111
 #: ../src/interface/sitemanager_controls.cpp:1309
-#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 msgid "&Active"
 msgstr "&Tích cực"
 
@@ -272,8 +272,9 @@ msgstr ""
 msgid "&Ask your operating system for the external IP address"
 msgstr "&Lấy địa chỉ IP từ hệ điều hành của bạn"
 
-#: ../src/interface/statusbar.cpp:578 ../src/interface/menu_bar.cpp:100
+#: ../src/interface/menu_bar.cpp:100
 #: ../src/interface/settings/optionspage_filetype.cpp:48
+#: ../src/interface/statusbar.cpp:578
 msgid "&Auto"
 msgstr "&Tự động"
 
@@ -285,8 +286,9 @@ msgstr "&Tự dò tìm"
 msgid "&Background color:"
 msgstr "Mà&u nền:"
 
-#: ../src/interface/statusbar.cpp:580 ../src/interface/menu_bar.cpp:102
+#: ../src/interface/menu_bar.cpp:102
 #: ../src/interface/settings/optionspage_filetype.cpp:52
+#: ../src/interface/statusbar.cpp:580
 msgid "&Binary"
 msgstr "Nhị &phân"
 
@@ -303,11 +305,11 @@ msgstr "&Dấu trang"
 msgid "&Browse"
 msgstr "&Duyệt"
 
-#: ../src/interface/search.cpp:1343 ../src/interface/edithandler.cpp:1792
-#: ../src/interface/bookmarks_dialog.cpp:94
-#: ../src/interface/sitemanager_controls.cpp:1144
 #: ../src/interface/sitemanager_dialog.cpp:277
 #: ../src/interface/settings/optionspage_edit.cpp:71
+#: ../src/interface/search.cpp:1343 ../src/interface/bookmarks_dialog.cpp:94
+#: ../src/interface/edithandler.cpp:1792
+#: ../src/interface/sitemanager_controls.cpp:1144
 msgid "&Browse..."
 msgstr "&Duyệt…"
 
@@ -355,14 +357,14 @@ msgstr "&Chép kết nối hiện tại vào Quản lý địa chỉ…"
 msgid "&Copy to clipboard"
 msgstr "&Chép vào clipboard"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "&Create directory"
 msgstr "Tạo thư mụ&c"
 
-#: ../src/interface/context_control.cpp:653
+#: ../src/interface/context_control.cpp:666
 msgid "&Create new tab"
 msgstr "&Tạo thẻ mới"
 
@@ -386,11 +388,10 @@ msgstr "Hành động &mặc định khi tập tin đã có sẵn…"
 msgid "&Delay between failed login attempts:"
 msgstr "Thời gian &nghỉ giữa các lần đăng nhập sai:"
 
+#: ../src/interface/sitemanager_dialog.cpp:334
 #: ../src/interface/LocalTreeView.cpp:1167
 #: ../src/interface/bookmarks_dialog.cpp:333
-#: ../src/interface/filteredit.cpp:100
-#: ../src/interface/sitemanager_dialog.cpp:334
-#: ../src/interface/LocalListView.cpp:891
+#: ../src/interface/filteredit.cpp:100 ../src/interface/LocalListView.cpp:891
 msgid "&Delete"
 msgstr "&Xóa bỏ"
 
@@ -488,8 +489,8 @@ msgstr "&Sửa"
 msgid "&Edit filter rules..."
 msgstr "Chỉnh &sửa qui tắc lọc…"
 
-#: ../src/interface/statusbar.cpp:568 ../src/interface/menu_bar.cpp:71
-#: ../src/interface/menu_bar.cpp:110 ../src/interface/Mainfrm.cpp:2630
+#: ../src/interface/menu_bar.cpp:71 ../src/interface/menu_bar.cpp:110
+#: ../src/interface/statusbar.cpp:568 ../src/interface/Mainfrm.cpp:2630
 msgid "&Enable"
 msgstr "&Bật"
 
@@ -497,8 +498,8 @@ msgstr "&Bật"
 msgid "&Enable compression"
 msgstr "&Cho phép nén"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:73
 #: ../src/interface/speedlimits_dialog.cpp:56
+#: ../src/interface/settings/optionspage_transfer.cpp:73
 msgid "&Enable speed limits"
 msgstr "&Bật giới hạn tốc độ"
 
@@ -522,8 +523,8 @@ msgstr "&Thực hiện"
 msgid "&Export Site Manager entries"
 msgstr "&Xuất ra các đề mục từ Quản lý địa chỉ"
 
-#: ../src/interface/menu_bar.cpp:39
 #: ../src/interface/sitemanager_dialog.cpp:1919
+#: ../src/interface/menu_bar.cpp:39
 msgid "&Export..."
 msgstr "&Xuất ra…"
 
@@ -615,8 +616,8 @@ msgstr "&HTTP/1.1 dùng phương thức CONNECT"
 msgid "&Help"
 msgstr "&Trợ giúp"
 
-#: ../src/interface/menu_bar.cpp:76 ../src/interface/Mainfrm.cpp:2637
-#: ../src/interface/search.cpp:698
+#: ../src/interface/menu_bar.cpp:76 ../src/interface/search.cpp:698
+#: ../src/interface/Mainfrm.cpp:2637
 msgid "&Hide identical files"
 msgstr "Ẩ&n các tập tin đồng nhất"
 
@@ -682,8 +683,8 @@ msgstr "&Giới hạn kết nối đồng thời"
 msgid "&Local directory tree"
 msgstr "&Cây thư mục trên máy nội bộ"
 
-#: ../src/interface/bookmarks_dialog.cpp:87
 #: ../src/interface/sitemanager_dialog.cpp:271
+#: ../src/interface/bookmarks_dialog.cpp:87
 msgid "&Local directory:"
 msgstr "&Thư mục máy nội bộ:"
 
@@ -759,14 +760,14 @@ msgstr "Đã có bả&n mới!"
 msgid "&Next >"
 msgstr "&Tiếp theo >"
 
-#: ../src/interface/edithandler.cpp:834 ../src/interface/edithandler.cpp:1215
-#: ../src/interface/dialogex.cpp:325
+#: ../src/interface/dialogex.cpp:325 ../src/interface/edithandler.cpp:834
+#: ../src/interface/edithandler.cpp:1215
 msgid "&No"
 msgstr "Khô&ng"
 
-#: ../src/interface/QueueView.cpp:1822
 #: ../src/interface/settings/optionspage_proxy.cpp:48
 #: ../src/interface/settings/optionspage_ftpproxy.cpp:49
+#: ../src/interface/QueueView.cpp:1822
 msgid "&None"
 msgstr "Khô&ng"
 
@@ -778,22 +779,21 @@ msgstr "Bì&nh thường"
 msgid "&Numeric value:"
 msgstr "Giá trị bằ&ng số:"
 
+#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/inputdialog.cpp:27
+#: ../src/interface/verifyhostkeydialog.cpp:73
+#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/manual_transfer.cpp:179
+#: ../src/interface/osx_sandbox_userdirs.cpp:311
+#: ../src/interface/asksavepassworddialog.cpp:65
 #: ../src/interface/verifycertdialog.cpp:636
 #: ../src/interface/verifycertdialog.cpp:706
-#: ../src/interface/asksavepassworddialog.cpp:65
-#: ../src/interface/inputdialog.cpp:27
-#: ../src/interface/bookmarks_dialog.cpp:338
-#: ../src/interface/clearprivatedata.cpp:52
-#: ../src/interface/verifyhostkeydialog.cpp:73
-#: ../src/interface/manual_transfer.cpp:179
-#: ../src/interface/chmoddialog.cpp:155
-#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/bookmarks_dialog.cpp:338 ../src/interface/dialogex.cpp:313
 #: ../src/interface/loginmanager.cpp:71 ../src/interface/loginmanager.cpp:237
-#: ../src/interface/loginmanager.cpp:348 ../src/interface/dialogex.cpp:313
-#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/loginmanager.cpp:348 ../src/interface/chmoddialog.cpp:155
 #: ../src/interface/fileexistsdlg.cpp:100
-#: ../src/interface/osx_sandbox_userdirs.cpp:311
-#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/clearprivatedata.cpp:52
 msgid "&OK"
 msgstr "Đồn&g ý"
 
@@ -872,8 +872,8 @@ msgstr ""
 msgid "&Remember password until TabFTP is closed"
 msgstr ""
 
-#: ../src/interface/bookmarks_dialog.cpp:98
 #: ../src/interface/sitemanager_dialog.cpp:279
+#: ../src/interface/bookmarks_dialog.cpp:98
 msgid "&Remote directory:"
 msgstr "&Thư mục máy mạng:"
 
@@ -893,17 +893,17 @@ msgstr "&Xóa bỏ"
 msgid "&Remove key"
 msgstr "&Xóa bỏ khóa"
 
-#: ../src/interface/QueueView.cpp:1809
 #: ../src/interface/osx_sandbox_userdirs.cpp:306
+#: ../src/interface/QueueView.cpp:1809
 msgid "&Remove selected"
 msgstr "&Xóa mục đã chọn"
 
-#: ../src/interface/LocalTreeView.cpp:1168
-#: ../src/interface/bookmarks_dialog.cpp:332
-#: ../src/interface/filteredit.cpp:101 ../src/interface/RemoteListView.cpp:1183
-#: ../src/interface/RemoteTreeView.cpp:910
 #: ../src/interface/sitemanager_dialog.cpp:333
-#: ../src/interface/LocalListView.cpp:892
+#: ../src/interface/RemoteListView.cpp:1183
+#: ../src/interface/LocalTreeView.cpp:1168
+#: ../src/interface/RemoteTreeView.cpp:910
+#: ../src/interface/bookmarks_dialog.cpp:332
+#: ../src/interface/filteredit.cpp:101 ../src/interface/LocalListView.cpp:892
 msgid "&Rename"
 msgstr "Đổi tê&n"
 
@@ -1154,7 +1154,7 @@ msgstr "&Phiên bản 3"
 msgid "&View"
 msgstr "&Xem"
 
-#: ../src/interface/search.cpp:1274 ../src/interface/RemoteListView.cpp:1173
+#: ../src/interface/RemoteListView.cpp:1173 ../src/interface/search.cpp:1274
 msgid "&View/Edit"
 msgstr "&Xem/Sửa"
 
@@ -1170,8 +1170,8 @@ msgstr "&Khi kiểm tra cập nhật phiên bản mới, kiểm tra mỗi:"
 msgid "&Write"
 msgstr "&Ghi"
 
-#: ../src/interface/edithandler.cpp:831 ../src/interface/edithandler.cpp:1212
-#: ../src/interface/dialogex.cpp:321
+#: ../src/interface/dialogex.cpp:321 ../src/interface/edithandler.cpp:831
+#: ../src/interface/edithandler.cpp:1212
 msgid "&Yes"
 msgstr "Đồn&g ý"
 
@@ -1250,10 +1250,10 @@ msgstr "(ví dụ: %H-%M-%S)"
 msgid "(example: %Y-%m-%d)"
 msgstr "(ví dụ: %Y-%m-%d)"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:84
-#: ../src/interface/settings/optionspage_transfer.cpp:92
 #: ../src/interface/speedlimits_dialog.cpp:68
 #: ../src/interface/speedlimits_dialog.cpp:72
+#: ../src/interface/settings/optionspage_transfer.cpp:84
+#: ../src/interface/settings/optionspage_transfer.cpp:92
 #, c-format
 msgid "(in %s/s)"
 msgstr "(trong %s/s)"
@@ -1369,8 +1369,8 @@ msgstr ""
 msgid "A default editor needs to be set."
 msgstr "Một trình soạn thảo mặc định phải được đặt."
 
-#: ../src/interface/state.cpp:919 ../src/interface/RemoteListView.cpp:272
-#: ../src/interface/RemoteTreeView.cpp:115
+#: ../src/interface/RemoteListView.cpp:272
+#: ../src/interface/RemoteTreeView.cpp:115 ../src/interface/state.cpp:919
 msgid "A directory cannot be dragged into one of its subdirectories."
 msgstr "Một thư mục không thể kéo thả vào trong thư mục con của chính nó."
 
@@ -1394,7 +1394,7 @@ msgid ""
 "A file with that name is still being edited. Please close it and try again."
 msgstr "Tập tin đó vẫn đang bị biên tập. Làm ơn đóng nó lại và thử lại."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid ""
 "A local filename could not be decoded.\n"
 "Please make sure the LC_CTYPE (or LC_ALL) environment variable is set "
@@ -1409,8 +1409,8 @@ msgstr ""
 "sách.\n"
 "Không có thêm thông tin cảnh báo sẽ hiển thị trong lần làm việc này."
 
-#: ../src/interface/asksavepassworddialog.cpp:61
 #: ../src/interface/settings/optionspage_passwords.cpp:60
+#: ../src/interface/asksavepassworddialog.cpp:61
 msgid ""
 "A lost master password cannot be recovered! Please thoroughly memorize your "
 "password."
@@ -1447,8 +1447,9 @@ msgstr ""
 "Một thao tác đang thực hiện và chức năng duyệt đồng bộ đang được bật.\n"
 "Bạn có muốn tắt chức năng duyệt đồng bộ và tiếp tục đổi thư mục?"
 
-#: ../src/interface/statusbar.cpp:579 ../src/interface/menu_bar.cpp:101
+#: ../src/interface/menu_bar.cpp:101
 #: ../src/interface/settings/optionspage_filetype.cpp:50
+#: ../src/interface/statusbar.cpp:579
 msgid "A&SCII"
 msgstr "A&SCII"
 
@@ -1831,8 +1832,8 @@ msgstr "Bảng đen"
 msgid "Blue"
 msgstr "Xanh dương"
 
-#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 #: ../src/interface/sitemanager_dialog.cpp:388
+#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 msgid "Bookmark"
 msgstr "Dấu trang"
 
@@ -1879,12 +1880,12 @@ msgstr "&Xóa tất cả"
 msgid "C&omparative search"
 msgstr "Tìm kiếm s&o sánh"
 
-#: ../src/interface/search.cpp:1282 ../src/interface/RemoteListView.cpp:1184
+#: ../src/interface/RemoteListView.cpp:1184 ../src/interface/search.cpp:1282
 #: ../src/interface/RemoteTreeView.cpp:911
 msgid "C&opy URL(s) to clipboard"
 msgstr "Sa&o chép URL vào clipboard"
 
-#: ../src/interface/search.cpp:1278 ../src/interface/RemoteListView.cpp:1185
+#: ../src/interface/RemoteListView.cpp:1185 ../src/interface/search.cpp:1278
 #: ../src/interface/RemoteTreeView.cpp:912
 msgid "C&opy URL(s) with password to clipboard"
 msgstr "Sa&o chép URL cùng với mật khẩu vào clipboard"
@@ -1909,26 +1910,26 @@ msgstr "Tính năng CPU:"
 msgid "Calculating timezone offset of server..."
 msgstr "Đang tính toán múi giờ của máy chủ dịch vụ…"
 
+#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/sitemanager_dialog.cpp:349
+#: ../src/interface/inputdialog.cpp:31
+#: ../src/interface/verifyhostkeydialog.cpp:77
+#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/manual_transfer.cpp:184
+#: ../src/interface/osx_sandbox_userdirs.cpp:315
+#: ../src/interface/settings/settingsdialog.cpp:75
+#: ../src/interface/asksavepassworddialog.cpp:69
 #: ../src/interface/verifycertdialog.cpp:393
 #: ../src/interface/verifycertdialog.cpp:643
 #: ../src/interface/verifycertdialog.cpp:713
-#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
-#: ../src/interface/asksavepassworddialog.cpp:69
-#: ../src/interface/inputdialog.cpp:31
-#: ../src/interface/bookmarks_dialog.cpp:342
-#: ../src/interface/clearprivatedata.cpp:56 ../src/interface/listctrlex.cpp:745
-#: ../src/interface/verifyhostkeydialog.cpp:77
-#: ../src/interface/manual_transfer.cpp:184
-#: ../src/interface/chmoddialog.cpp:160 ../src/interface/filteredit.cpp:143
-#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/bookmarks_dialog.cpp:342 ../src/interface/dialogex.cpp:317
 #: ../src/interface/loginmanager.cpp:75 ../src/interface/loginmanager.cpp:241
-#: ../src/interface/loginmanager.cpp:353 ../src/interface/dialogex.cpp:317
-#: ../src/interface/sitemanager_dialog.cpp:349
-#: ../src/interface/settings/settingsdialog.cpp:75
-#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/loginmanager.cpp:353 ../src/interface/chmoddialog.cpp:160
+#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
+#: ../src/interface/listctrlex.cpp:745 ../src/interface/filteredit.cpp:143
 #: ../src/interface/fileexistsdlg.cpp:104
-#: ../src/interface/osx_sandbox_userdirs.cpp:315
-#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/clearprivatedata.cpp:56
 msgid "Cancel"
 msgstr "Thôi"
 
@@ -1957,7 +1958,7 @@ msgstr ""
 "Không thể đổi thư mục, ở đây đã sẵn có thao tác duyệt đồng bộ đang được thực "
 "hiện."
 
-#: ../src/interface/context_control.cpp:468
+#: ../src/interface/context_control.cpp:481
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1965,7 +1966,7 @@ msgstr ""
 "Không thể đóng thẻ khi nó đang làm việc.\n"
 "Hủy thao tác hiện hành và đóng thẻ lại?"
 
-#: ../src/interface/context_control.cpp:600
+#: ../src/interface/context_control.cpp:613
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2007,8 +2008,8 @@ msgstr ""
 msgid "Cannot load key file"
 msgstr "Không thể tải tập tin khóa"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Cannot rename entry"
 msgstr "Không thể đổi tên đề mục"
 
@@ -2088,7 +2089,7 @@ msgstr "Thay đổi thuộc tính tập tin"
 msgid "Change the file permissions."
 msgstr "Thay đổi quyền truy cập tập tin."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid "Character encoding issue"
 msgstr "Dạng ký tự mã hóa"
 
@@ -2158,9 +2159,9 @@ msgstr "Chọn tập tin khóa"
 msgid "Choose the default local directory"
 msgstr "Chọn thư mục nội bộ mặc định"
 
+#: ../src/interface/sitemanager_dialog.cpp:1987
 #: ../src/interface/bookmarks_dialog.cpp:195
 #: ../src/interface/bookmarks_dialog.cpp:487
-#: ../src/interface/sitemanager_dialog.cpp:1987
 msgid "Choose the local directory"
 msgstr "Chọn thư mục nội bộ"
 
@@ -2168,7 +2169,7 @@ msgstr "Chọn thư mục nội bộ"
 msgid "Cipher:"
 msgstr "Kiểu mã hóa:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:655
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
 msgid "Cl&ose tab"
 msgstr "Đón&g thẻ lại"
 
@@ -2250,10 +2251,10 @@ msgstr "Cài đặt cột"
 msgid "Command and its arguments need to be properly quoted."
 msgstr "Lệnh và tham số phải được trích dẫn đúng."
 
-#: ../src/interface/fzputtygen_interface.cpp:218
-#: ../src/interface/fzputtygen_interface.cpp:242
 #: ../src/interface/storj_key_interface.cpp:89
 #: ../src/interface/storj_key_interface.cpp:113
+#: ../src/interface/fzputtygen_interface.cpp:218
+#: ../src/interface/fzputtygen_interface.cpp:242
 msgid "Command failed"
 msgstr "Lệnh gặp lỗi"
 
@@ -2359,10 +2360,10 @@ msgstr ""
 msgid "Confirm deletion"
 msgstr "Xác nhận khi xóa"
 
-#: ../src/interface/file_utils.cpp:375 ../src/interface/search.cpp:1695
-#: ../src/interface/search.cpp:2110 ../src/interface/edithandler.cpp:1102
-#: ../src/interface/RemoteListView.cpp:1542
+#: ../src/interface/RemoteListView.cpp:1542 ../src/interface/search.cpp:1695
+#: ../src/interface/search.cpp:2110 ../src/interface/file_utils.cpp:375
 #: ../src/interface/RemoteTreeView.cpp:1092
+#: ../src/interface/edithandler.cpp:1102
 #: ../src/interface/LocalListView.cpp:2040
 msgid "Confirmation needed"
 msgstr "Xác nhận cần thiết"
@@ -2402,13 +2403,13 @@ msgstr "Đang kết nối"
 msgid "Connecting to %s"
 msgstr "Đang kết nối tới %s"
 
-#: ../src/engine/ftp/logon.cpp:104 ../src/engine/controlsocket.cpp:878
+#: ../src/engine/controlsocket.cpp:878 ../src/engine/ftp/logon.cpp:104
 #, c-format
 msgid "Connecting to %s through %s proxy"
 msgstr "Đang kết nối tới %s thông qua máy chủ ủy nhiệm %s"
 
-#: ../src/engine/sftp/connect.cpp:40 ../src/engine/storj/connect.cpp:33
-#: ../src/engine/controlsocket.cpp:818
+#: ../src/engine/controlsocket.cpp:818 ../src/engine/sftp/connect.cpp:40
+#: ../src/engine/storj/connect.cpp:33
 #, c-format
 msgid "Connecting to %s..."
 msgstr "Đang kết nối tới %s…"
@@ -2431,7 +2432,7 @@ msgstr "Cố gắng kết nối với \"%s\" gặp lỗi, đang thử địa ch�
 msgid "Connection attempt failed with \"%s\"."
 msgstr "Cố gắng kết nối với \"%s\" gặp lỗi."
 
-#: ../src/engine/engineprivate.cpp:723 ../src/engine/controlsocket.cpp:177
+#: ../src/engine/controlsocket.cpp:177 ../src/engine/engineprivate.cpp:723
 msgid "Connection attempt interrupted by user"
 msgstr "Cố gắng kết nối bị ngắt bởi người dùng"
 
@@ -2564,7 +2565,7 @@ msgstr "Không thể chuyển đổi lệnh tới máy chủ mã hóa"
 msgid "Could not convert private key"
 msgstr "Không thể chuyển đổi khóa riêng"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
 msgid "Could not copy URLs"
 msgstr "Không thể sao chép URL"
@@ -2622,7 +2623,7 @@ msgstr ""
 msgid "Could not establish connection to server"
 msgstr "Không thể thiết lập kết nối tới máy chủ"
 
-#: ../src/interface/FileZilla.cpp:343
+#: ../src/interface/FileZilla.cpp:350
 msgid ""
 "Could not find the resource files for TabFTP, closing TabFTP.\n"
 "You can specify the data directory of TabFTP by setting the FZ_DATADIR "
@@ -2633,8 +2634,8 @@ msgstr ""
 msgid "Could not generate custom login sequence."
 msgstr "Không thể tạo ra đăng nhập liên tiếp."
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Could not generate key"
 msgstr "Không thể tạo khóa"
 
@@ -2741,9 +2742,9 @@ msgstr "Không thể lấy kích thước của “%s”"
 msgid "Could not open '%s'"
 msgstr "Không thể mở “%s”"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
-#: ../src/interface/aboutdialog.cpp:222
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
+#: ../src/interface/aboutdialog.cpp:222
 msgid "Could not open clipboard"
 msgstr "Không mở được clipboard"
 
@@ -2797,8 +2798,8 @@ msgstr "Không thể gửi lệnh tới fzstorj."
 msgid "Could not start transfer"
 msgstr "Không thể bắt đầu truyền"
 
-#: ../src/interface/sitemanager.cpp:329
 #: ../src/interface/sitemanager_dialog.cpp:799
+#: ../src/interface/sitemanager.cpp:329
 #, c-format
 msgid ""
 "Could not write \"%s\", any changes to the Site Manager could not be saved: "
@@ -2816,14 +2817,14 @@ msgstr "Không thể ghi \"%s\", dấu trang không thể ghi thêm: %s"
 msgid "Could not write \"%s\", the global bookmarks could no be saved: %s"
 msgstr "Không thể ghi \"%s\", dấu sách toàn cục sẽ không được ghi lại: %s"
 
-#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #: ../src/interface/sitemanager_dialog.cpp:1970
+#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #, c-format
 msgid "Could not write \"%s\", the selected sites could not be exported: %s"
 msgstr "Không thể ghi \"%s\", các địa chỉ đã chọn không thể xuất ra: %s"
 
-#: ../src/interface/verifycertdialog.cpp:29
 #: ../src/interface/xmlfunctions.cpp:16 ../src/interface/Options.cpp:185
+#: ../src/interface/verifycertdialog.cpp:29
 #, c-format
 msgid "Could not write \"%s\":"
 msgstr "Không thể ghi \"%s\":"
@@ -2858,15 +2859,15 @@ msgstr "Tạo thư &mục nội bộ còn thiếu và vào nó"
 msgid "Create &missing remote directory and enter it"
 msgstr "Tạo thư &mục trên máy phục vụ còn thiếu và vào nó"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "Create a new subdirectory in the current directory"
 msgstr "Tạo thư mục mới cho thư mục hiện hành"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create a new subdirectory in the current directory and change into it"
@@ -2876,15 +2877,15 @@ msgstr "Tạo thư mục mới cho thư mục hiện hành rồi chuyển vào �
 msgid "Create a new, empty file in the current directory"
 msgstr "Tạo tập tin mới, trống rỗng trong thư mục hiện hành"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create director&y and enter it"
 msgstr "Tạo thư &mục mới và vào nó"
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Create directory"
@@ -2898,8 +2899,8 @@ msgstr "Tạo tập tin trống rỗng"
 msgid "Creating directory"
 msgstr "Đang tạo thư mục mới"
 
-#: ../src/engine/sftp/mkd.cpp:35 ../src/engine/storj/mkd.cpp:25
-#: ../src/engine/ftp/mkd.cpp:37
+#: ../src/engine/ftp/mkd.cpp:37 ../src/engine/sftp/mkd.cpp:35
+#: ../src/engine/storj/mkd.cpp:25
 #, c-format
 msgid "Creating directory '%s'..."
 msgstr "Đang tạo thư mục “%s”…"
@@ -3000,9 +3001,8 @@ msgstr "Tiền tố thập phân dùng ký hiệu SI (ví dụ 1 KB = 1000 byt&e
 msgid "D&efault"
 msgstr "Mặ&c định"
 
-#: ../src/interface/search.cpp:1264 ../src/interface/search.cpp:1275
-#: ../src/interface/RemoteListView.cpp:1182
-#: ../src/interface/RemoteTreeView.cpp:909
+#: ../src/interface/RemoteListView.cpp:1182 ../src/interface/search.cpp:1264
+#: ../src/interface/search.cpp:1275 ../src/interface/RemoteTreeView.cpp:909
 msgid "D&elete"
 msgstr "&Xóa"
 
@@ -3014,8 +3014,8 @@ msgstr "So sánh t&hư mục"
 msgid "D&isable all"
 msgstr "Tắt tất &cả"
 
-#: ../src/interface/asksavepassworddialog.cpp:44
 #: ../src/interface/settings/optionspage_passwords.cpp:45
+#: ../src/interface/asksavepassworddialog.cpp:44
 msgid "D&o not save passwords"
 msgstr "&Không lưu mật khẩu"
 
@@ -3106,8 +3106,8 @@ msgstr "Chế độ truyền mặc định:"
 msgid "Default transfer type:"
 msgstr "Kiểu truyền mặc định:"
 
-#: ../src/interface/netconfwizard.cpp:159
 #: ../src/interface/settings/optionspage_connection_active.cpp:87
+#: ../src/interface/netconfwizard.cpp:159
 msgid "Default: http://ip.tabftp.org/ip.php"
 msgstr "Mặc định: http://ip.tabftp.org/ip.php"
 
@@ -3158,12 +3158,12 @@ msgstr "Xóa liên kết mềm"
 msgid "Desktop"
 msgstr "Thư mục Desktop"
 
-#: ../src/interface/verifycertdialog.cpp:327
 #: ../src/interface/verifyhostkeydialog.cpp:58
+#: ../src/interface/verifycertdialog.cpp:327
 msgid "Details"
 msgstr "Chi tiết"
 
-#: ../src/interface/sitemanager_dialog.cpp:724 ../src/interface/import.cpp:92
+#: ../src/interface/import.cpp:92 ../src/interface/sitemanager_dialog.cpp:724
 msgid "Detected newer version of TabFTP"
 msgstr ""
 
@@ -3183,12 +3183,12 @@ msgstr "Thư mục"
 msgid "Directory access permissions"
 msgstr "Các quyền truy cập thư mục"
 
-#: ../src/interface/Mainfrm.cpp:2580 ../src/interface/Mainfrm.cpp:2601
-#: ../src/interface/filelistctrl.cpp:495 ../src/interface/view.cpp:116
-#: ../src/interface/toolbar.cpp:112
-#: ../src/interface/sitemanager_controls.cpp:1161
 #: ../src/interface/sitemanager_dialog.cpp:283
 #: ../src/interface/settings/optionspage_filelists.cpp:64
+#: ../src/interface/view.cpp:116 ../src/interface/Mainfrm.cpp:2580
+#: ../src/interface/Mainfrm.cpp:2601 ../src/interface/filelistctrl.cpp:495
+#: ../src/interface/toolbar.cpp:112
+#: ../src/interface/sitemanager_controls.cpp:1161
 msgid "Directory comparison"
 msgstr "So sánh thư mục"
 
@@ -3241,9 +3241,9 @@ msgstr ""
 msgid "Disconnect from server"
 msgstr "Ngắt kết nối khỏi máy chủ"
 
-#: ../src/interface/queue.cpp:398 ../src/engine/ftp/ftpcontrolsocket.cpp:67
-#: ../src/engine/controlsocket.cpp:54 ../src/engine/controlsocket.cpp:739
-#: ../src/engine/controlsocket.cpp:838
+#: ../src/interface/queue.cpp:398 ../src/engine/controlsocket.cpp:54
+#: ../src/engine/controlsocket.cpp:739 ../src/engine/controlsocket.cpp:838
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:67
 msgid "Disconnected from server"
 msgstr "Đã ngắt kết nối khỏi máy chủ"
 
@@ -3328,8 +3328,8 @@ msgstr "Hành động khi kích đúp chuột"
 msgid "Download"
 msgstr "Tải về"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:78
 #: ../src/interface/speedlimits_dialog.cpp:65
+#: ../src/interface/settings/optionspage_transfer.cpp:78
 msgid "Download &limit:"
 msgstr "&Giới hạn tải xuống:"
 
@@ -3373,16 +3373,16 @@ msgstr "Đang tải về %s"
 msgid "Downloading update..."
 msgstr "Đang tải bản cập nhật về…"
 
-#: ../src/interface/LocalTreeView.cpp:118 ../src/interface/QueueView.cpp:104
 #: ../src/interface/RemoteListView.cpp:120
-#: ../src/interface/RemoteTreeView.cpp:91
+#: ../src/interface/LocalTreeView.cpp:118
+#: ../src/interface/RemoteTreeView.cpp:91 ../src/interface/QueueView.cpp:104
 #: ../src/interface/LocalListView.cpp:122
 msgid ""
 "Drag&drop between different instances of TabFTP has not been implemented yet."
 msgstr ""
 
-#: ../src/interface/LocalTreeView.cpp:143 ../src/interface/QueueView.cpp:118
-#: ../src/interface/RemoteTreeView.cpp:96
+#: ../src/interface/LocalTreeView.cpp:143
+#: ../src/interface/RemoteTreeView.cpp:96 ../src/interface/QueueView.cpp:118
 #: ../src/interface/LocalListView.cpp:146
 msgid "Drag&drop between different servers has not been implemented yet."
 msgstr ""
@@ -3413,8 +3413,8 @@ msgstr "Th&i hành"
 msgid "E&xit"
 msgstr "Thoát r&a"
 
-#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 #: ../src/interface/queueview_successful.cpp:34
+#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 msgid "E&xport..."
 msgstr "&Xuất ra…"
 
@@ -3631,8 +3631,8 @@ msgstr "Tập tin nên được truyền với dạng dữ liệu kiểu ASCII"
 msgid "Entered file would transfer as binary"
 msgstr "Tập tin nên được truyền với dạng dữ liệu kiểu nhị phân"
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Error"
 msgstr "Lỗi"
 
@@ -3653,21 +3653,22 @@ msgstr "Lỗi nhập vào"
 msgid "Error loading queue"
 msgstr "Lỗi khi tải hàng đợi"
 
-#: ../src/interface/wrapengine.cpp:970 ../src/interface/sitemanager.cpp:44
-#: ../src/interface/sitemanager.cpp:281 ../src/interface/sitemanager.cpp:358
-#: ../src/interface/sitemanager.cpp:446 ../src/interface/sitemanager.cpp:544
-#: ../src/interface/sitemanager.cpp:600 ../src/interface/search.cpp:1839
-#: ../src/interface/search.cpp:1873 ../src/interface/bookmarks_dialog.cpp:235
+#: ../src/interface/sitemanager_dialog.cpp:717
+#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/sitemanager.cpp:44 ../src/interface/sitemanager.cpp:281
+#: ../src/interface/sitemanager.cpp:358 ../src/interface/sitemanager.cpp:446
+#: ../src/interface/sitemanager.cpp:544 ../src/interface/sitemanager.cpp:600
+#: ../src/interface/osx_sandbox_userdirs.cpp:67
+#: ../src/interface/osx_sandbox_userdirs.cpp:138
+#: ../src/interface/search.cpp:1839 ../src/interface/search.cpp:1873
+#: ../src/interface/wrapengine.cpp:970 ../src/interface/Options.cpp:156
+#: ../src/interface/bookmarks_dialog.cpp:235
 #: ../src/interface/bookmarks_dialog.cpp:397
 #: ../src/interface/bookmarks_dialog.cpp:853
 #: ../src/interface/bookmarks_dialog.cpp:893
-#: ../src/interface/bookmarks_dialog.cpp:946 ../src/interface/Options.cpp:156
-#: ../src/interface/sitemanager_dialog.cpp:717
-#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/bookmarks_dialog.cpp:946
 #: ../src/interface/filter_manager.cpp:527
 #: ../src/interface/filter_manager.cpp:570
-#: ../src/interface/osx_sandbox_userdirs.cpp:67
-#: ../src/interface/osx_sandbox_userdirs.cpp:138
 msgid "Error loading xml file"
 msgstr "Lỗi tải tập tin xml"
 
@@ -3675,21 +3676,20 @@ msgstr "Lỗi tải tập tin xml"
 msgid "Error saving queue"
 msgstr "Lỗi ghi lại hàng đợi"
 
-#: ../src/interface/fzputtygen_interface.cpp:182
-#: ../src/interface/fzputtygen_interface.cpp:197
 #: ../src/interface/storj_key_interface.cpp:53
 #: ../src/interface/storj_key_interface.cpp:68
+#: ../src/interface/fzputtygen_interface.cpp:182
+#: ../src/interface/fzputtygen_interface.cpp:197
 msgid "Error starting program"
 msgstr "Lỗi khởi động chương trình"
 
-#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
-#: ../src/interface/sitemanager.cpp:480
-#: ../src/interface/verifycertdialog.cpp:30
-#: ../src/interface/bookmarks_dialog.cpp:433
-#: ../src/interface/bookmarks_dialog.cpp:988
-#: ../src/interface/xmlfunctions.cpp:20 ../src/interface/Options.cpp:190
 #: ../src/interface/sitemanager_dialog.cpp:800
 #: ../src/interface/sitemanager_dialog.cpp:1971
+#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
+#: ../src/interface/sitemanager.cpp:480 ../src/interface/xmlfunctions.cpp:20
+#: ../src/interface/Options.cpp:190 ../src/interface/verifycertdialog.cpp:30
+#: ../src/interface/bookmarks_dialog.cpp:433
+#: ../src/interface/bookmarks_dialog.cpp:988
 msgid "Error writing xml file"
 msgstr "Lỗi ghi tập tin xml"
 
@@ -3772,8 +3772,8 @@ msgstr "FTP - Giao Thức Truyền Tập tin Không An Toàn"
 msgid "FTP Keep-alive"
 msgstr "Duy trì FTP"
 
-#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 #: ../src/interface/settings/settingsdialog.cpp:126
+#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 msgid "FTP Proxy"
 msgstr "Máy chủ FTP ủy nhiệm"
 
@@ -4003,8 +4003,8 @@ msgstr "Tập tin đã thay đổi"
 msgid "File lists"
 msgstr "Danh sách các tập tin"
 
-#: ../src/interface/edithandler.cpp:1903 ../src/interface/FileZilla.cpp:489
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/FileZilla.cpp:496 ../src/interface/edithandler.cpp:1903
 msgid "File not found"
 msgstr "Tập tin không tìm thấy"
 
@@ -4052,15 +4052,15 @@ msgstr "Tập tin truyền đi vẫn đang trong tiến trình."
 msgid "Filelist status &bars"
 msgstr "T&hanh trạng thái danh sách tập tin"
 
-#: ../src/interface/search.cpp:164 ../src/interface/edithandler.cpp:1391
 #: ../src/interface/RemoteListView.cpp:442
-#: ../src/interface/filter_conditions_dialog.cpp:100
 #: ../src/interface/settings/optionspage_connection_sftp.cpp:85
-#: ../src/interface/LocalListView.cpp:314
+#: ../src/interface/search.cpp:164
+#: ../src/interface/filter_conditions_dialog.cpp:100
+#: ../src/interface/edithandler.cpp:1391 ../src/interface/LocalListView.cpp:314
 msgid "Filename"
 msgstr "Tên tập tin"
 
-#: ../src/engine/sftp/delete.cpp:16 ../src/engine/ftp/delete.cpp:31
+#: ../src/engine/ftp/delete.cpp:31 ../src/engine/sftp/delete.cpp:16
 #, c-format
 msgid "Filename cannot be constructed for directory %s and filename %s"
 msgstr "Tên tập tin không thể xây dựng từ thư mục %s và tên tập tin %s"
@@ -4073,8 +4073,8 @@ msgstr "Tên tập tin không hợp lệ"
 msgid "Filename unchanged"
 msgstr "Tên tập tin không thể thay đổi"
 
-#: ../src/interface/edithandler.cpp:795
 #: ../src/interface/settings/optionspage_logging.cpp:50
+#: ../src/interface/edithandler.cpp:795
 msgid "Filename:"
 msgstr "Tên tập tin:"
 
@@ -4096,7 +4096,7 @@ msgstr "Tập tin hiện tại đang được chỉnh sửa"
 msgid "Files matching a filter rule are removed from directory listings."
 msgstr "Các tập tin khớp với quy tắc lọc sẽ không được liệt kê thư mục."
 
-#: ../src/interface/search.cpp:166 ../src/interface/RemoteListView.cpp:443
+#: ../src/interface/RemoteListView.cpp:443 ../src/interface/search.cpp:166
 #: ../src/interface/filter_conditions_dialog.cpp:104
 #: ../src/interface/LocalListView.cpp:315
 msgid "Filesize"
@@ -4106,7 +4106,7 @@ msgstr "Kích thước tập tin"
 msgid "Filesize format"
 msgstr "Định dạng kích thước tập tin"
 
-#: ../src/interface/search.cpp:167 ../src/interface/RemoteListView.cpp:444
+#: ../src/interface/RemoteListView.cpp:444 ../src/interface/search.cpp:167
 #: ../src/interface/LocalListView.cpp:316
 msgid "Filetype"
 msgstr "Kiểu tập tin"
@@ -4362,10 +4362,10 @@ msgstr "Máy chủ bắt đầu với “[” nhưng không đóng bằng dấu 
 msgid "Host unreachable"
 msgstr "Máy không thể tiếp cận"
 
+#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/verifycertdialog.cpp:350
 #: ../src/interface/verifycertdialog.cpp:626
 #: ../src/interface/verifycertdialog.cpp:696
-#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/loginmanager.cpp:37 ../src/interface/loginmanager.cpp:165
 msgid "Host:"
 msgstr "Máy chủ:"
@@ -4622,8 +4622,8 @@ msgid ""
 "TabFTP has no influence on the ports your system chooses."
 msgstr ""
 
-#: ../src/interface/netconfwizard.cpp:143
 #: ../src/interface/settings/optionspage_connection_active.cpp:74
+#: ../src/interface/netconfwizard.cpp:143
 msgid ""
 "In order to use active mode, TabFTP needs to know your external IP address."
 msgstr ""
@@ -4742,7 +4742,7 @@ msgstr "Đường dẫn không hợp lệ"
 msgid "Invalid port given. The port has to be a value from 1 to 65535."
 msgstr "Giá trị cổng sai. Cổng phải có giá trị từ 1 đến 65535."
 
-#: ../src/interface/quickconnectbar.cpp:173 ../src/commonui/site.cpp:207
+#: ../src/commonui/site.cpp:207 ../src/interface/quickconnectbar.cpp:173
 msgid ""
 "Invalid protocol specified. Valid protocols are:\n"
 "ftp:// for normal FTP with optional encryption,\n"
@@ -4852,7 +4852,7 @@ msgstr "Ngôn ngữ"
 msgid "Language changed"
 msgstr "Ngôn ngữ đã thay đổi"
 
-#: ../src/interface/search.cpp:168 ../src/interface/RemoteListView.cpp:445
+#: ../src/interface/RemoteListView.cpp:445 ../src/interface/search.cpp:168
 #: ../src/interface/LocalListView.cpp:317
 msgid "Last modified"
 msgstr "Lần sửa cuối"
@@ -4866,8 +4866,8 @@ msgid "Leave empty to keep existing data."
 msgstr "Để trống nếu muốn giữ lại dữ liệu có sẵn."
 
 #. @translator: Keep this string as short as possible
-#: ../src/interface/sitemanager_controls.cpp:377
 #: ../src/interface/settings/optionspage_passwords.cpp:95
+#: ../src/interface/sitemanager_controls.cpp:377
 msgid "Leave empty to keep existing password."
 msgstr "Để trống nếu muốn giữ lại mật khẩu có sẵn."
 
@@ -4909,7 +4909,7 @@ msgid "Lo&west available port:"
 msgstr "Cổn&g thấp nhất có thể:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:264
+#: ../src/interface/context_control.cpp:284
 msgid "Local"
 msgstr "Máy nội bộ"
 
@@ -4975,8 +4975,8 @@ msgstr "Tập tin nhật ký"
 msgid "Logged in"
 msgstr "Đã đăng nhập"
 
-#: ../src/interface/settings/optionspage_logging.cpp:40
 #: ../src/interface/settings/settingsdialog.cpp:151
+#: ../src/interface/settings/optionspage_logging.cpp:40
 msgid "Logging"
 msgstr "Đăng nhập"
 
@@ -5132,9 +5132,9 @@ msgstr "Thư mục My Computer"
 msgid "My Documents"
 msgstr "Thư mục My Documents"
 
-#: ../src/interface/sitemanager.cpp:203
 #: ../src/interface/sitemanager_dialog.cpp:703
 #: ../src/interface/sitemanager_dialog.cpp:706
+#: ../src/interface/sitemanager.cpp:203
 msgid "My Sites"
 msgstr "Thư mục My Sites"
 
@@ -5151,8 +5151,8 @@ msgstr "Không định nghĩa"
 msgid "Name"
 msgstr "Tên"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Name already exists"
 msgstr "Tên đã có rồi"
 
@@ -5210,11 +5210,12 @@ msgstr "&Thư mục mới"
 msgid "New &tab"
 msgstr "&Tab mới"
 
-#: ../src/interface/bookmarks_dialog.cpp:331
 #: ../src/interface/sitemanager_dialog.cpp:332
+#: ../src/interface/bookmarks_dialog.cpp:331
 msgid "New Book&mark"
 msgstr "Tạo &mới"
 
+#: ../src/interface/sitemanager_dialog.cpp:1888
 #: ../src/interface/sitemanager.cpp:389
 #: ../src/interface/bookmarks_dialog.cpp:57
 #: ../src/interface/bookmarks_dialog.cpp:122
@@ -5230,12 +5231,11 @@ msgstr "Tạo &mới"
 #: ../src/interface/bookmarks_dialog.cpp:680
 #: ../src/interface/bookmarks_dialog.cpp:701
 #: ../src/interface/bookmarks_dialog.cpp:958
-#: ../src/interface/sitemanager_dialog.cpp:1888
 msgid "New bookmark"
 msgstr "Tạo dấu trang mới"
 
-#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteListView.cpp:1452
+#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteTreeView.cpp:1305
 msgid "New directory"
 msgstr "Thư &mục mới"
@@ -5253,8 +5253,8 @@ msgstr "Bộ lọc mới"
 msgid "New folder"
 msgstr "Thư mục mới"
 
-#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 #: ../src/interface/sitemanager_dialog.cpp:1861
+#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 msgid "New site"
 msgstr "Tạo địa chỉ mới"
 
@@ -5364,9 +5364,10 @@ msgstr "Không hỗ trợ phương thức xác minh SOCKS5"
 msgid "No username given."
 msgstr "Không có tên người dùng này."
 
-#: ../src/interface/sitemanager.cpp:25 ../src/interface/verifycertdialog.cpp:98
+#: ../src/interface/sitemanager.cpp:25
 #: ../src/interface/settings/optionspage_filelists.cpp:84
 #: ../src/interface/settings/optionspage_filelists.cpp:90
+#: ../src/interface/verifycertdialog.cpp:98
 msgid "None"
 msgstr "Không"
 
@@ -5435,14 +5436,13 @@ msgstr "Số chữ số thập phân:"
 msgid "Number of retries has to be between 0 and 99."
 msgstr "Số lần thử lại phải nằm giữa 0 và 99."
 
-#: ../src/interface/verifycertdialog.cpp:389
-#: ../src/interface/edithandler.cpp:1205 ../src/interface/edithandler.cpp:1488
-#: ../src/interface/edithandler.cpp:1797
-#: ../src/interface/welcome_dialog.cpp:119 ../src/interface/listctrlex.cpp:742
-#: ../src/interface/filteredit.cpp:140
 #: ../src/interface/sftp_crypt_info_dlg.cpp:48
-#: ../src/interface/aboutdialog.cpp:133
+#: ../src/interface/welcome_dialog.cpp:119
 #: ../src/interface/settings/settingsdialog.cpp:71
+#: ../src/interface/verifycertdialog.cpp:389
+#: ../src/interface/aboutdialog.cpp:133 ../src/interface/edithandler.cpp:1205
+#: ../src/interface/edithandler.cpp:1488 ../src/interface/edithandler.cpp:1797
+#: ../src/interface/listctrlex.cpp:742 ../src/interface/filteredit.cpp:140
 #: ../src/interface/filter_manager.cpp:123
 msgid "OK"
 msgstr "Đồng ý"
@@ -5571,8 +5571,8 @@ msgstr "Các tùy chọn SFTP khác"
 msgid "Other:"
 msgstr "Cái khác:"
 
-#: ../src/interface/verifycertdialog.cpp:283
 #: ../src/interface/settings/optionspage_connection_ftp.cpp:37
+#: ../src/interface/verifycertdialog.cpp:283
 msgid "Overview"
 msgstr "Tổng quan"
 
@@ -5617,7 +5617,7 @@ msgstr "Kiểu biên dịch chủ thể: %s\n"
 msgid "Owner permissions"
 msgstr "Quyền sở hữu"
 
-#: ../src/interface/search.cpp:170 ../src/interface/RemoteListView.cpp:447
+#: ../src/interface/RemoteListView.cpp:447 ../src/interface/search.cpp:170
 msgid "Owner/Group"
 msgstr "Người sở hữu/Nhóm"
 
@@ -5650,7 +5650,7 @@ msgstr "Tập tin PPK"
 msgid "Pa&ssive (recommended)"
 msgstr "Thụ độn&g (nên dùng)"
 
-#: ../src/interface/Mainfrm.cpp:2775
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
 msgid "Parameter not a valid URL"
 msgstr "Tham số không hợp chuẩn URL"
 
@@ -5684,8 +5684,8 @@ msgstr "Chế độ thụ động được đặt là chế độ truyền mặc
 msgid "Password required"
 msgstr "Yêu cầu mật khẩu"
 
-#: ../src/interface/settings/optionspage_passwords.cpp:41
 #: ../src/interface/settings/settingsdialog.cpp:138
+#: ../src/interface/settings/optionspage_passwords.cpp:41
 msgid "Passwords"
 msgstr "Mật khẩu"
 
@@ -5694,13 +5694,13 @@ msgstr "Mật khẩu"
 msgid "Path"
 msgstr "Đường dẫn"
 
-#: ../src/engine/sftp/rmd.cpp:14 ../src/engine/ftp/rmd.cpp:28
-#: ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/ftp/rmd.cpp:28 ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/sftp/rmd.cpp:14
 #, c-format
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "Đường dẫn không thể xây dựng từ thư mục %s và thư mục con %s"
 
-#: ../src/interface/Mainfrm.cpp:2733
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
 msgid "Path not found:"
 msgstr "Không tìm thấy đường dẫn:"
 
@@ -5721,7 +5721,7 @@ msgstr "Loại bỏ lệnh còn chờ"
 msgid "Permission"
 msgstr "Quyền"
 
-#: ../src/interface/search.cpp:169 ../src/interface/RemoteListView.cpp:446
+#: ../src/interface/RemoteListView.cpp:446 ../src/interface/search.cpp:169
 msgid "Permissions"
 msgstr "Các quyền"
 
@@ -5793,8 +5793,8 @@ msgid ""
 "Please enter a date of the form YYYY-MM-DD such as for example 2010-07-18."
 msgstr "Xin nhập ngày tháng theo định dạng YYYY-MM-DD ví dụ như 2010-07-18."
 
-#: ../src/interface/settings/optionspage_transfer.cpp:201
 #: ../src/interface/speedlimits_dialog.cpp:110
+#: ../src/interface/settings/optionspage_transfer.cpp:201
 #, c-format
 msgid "Please enter a download speed limit greater or equal to 0 %s/s."
 msgstr "Hãy nhập giá trị giới hạn tải về lớn hơn hoặc bằng 0 %s/s."
@@ -5861,8 +5861,8 @@ msgid "Please enter an URL where to get your external address from"
 msgstr ""
 "Xin hãy nhập địa chỉ URL nơi mà nhận được địa chỉ Internet của bạn từ đó"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:206
 #: ../src/interface/speedlimits_dialog.cpp:116
+#: ../src/interface/settings/optionspage_transfer.cpp:206
 #, c-format
 msgid "Please enter an upload speed limit greater or equal to 0 %s/s."
 msgstr "Hãy nhập giới hạn tốc độ tải lên có giá trị lớn hơn hoặc bằng 0 %s/s."
@@ -5894,8 +5894,8 @@ msgstr ""
 "Bạn gần như chắc chắn là trích dẫn lệnh và tham số dành cho nó nếu chúng có "
 "chứa khoảng trắng."
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Please enter the name of the directory which should be created:"
@@ -6068,8 +6068,8 @@ msgstr "&Cấp phát chỗ trống trước khi tải về"
 msgid "Preallocation"
 msgstr "Cấp phát trước"
 
-#: ../src/interface/sitemanager.cpp:202
 #: ../src/interface/sitemanager_dialog.cpp:1538
+#: ../src/interface/sitemanager.cpp:202
 msgid "Predefined Sites"
 msgstr "Giới hạn trước các địa chỉ"
 
@@ -6242,10 +6242,10 @@ msgstr "Tìm nhanh:"
 msgid "Quick search cannot be opened if comparing directories."
 msgstr "Không thể mở tìm kiếm nhanh nếu đang so sánh các thư mục."
 
-#: ../src/interface/edithandler.cpp:1785
 #: ../src/interface/settings/optionspage_edit_associations.cpp:33
 #: ../src/interface/settings/optionspage_edit.cpp:41
 #: ../src/interface/settings/optionspage_edit.cpp:78
+#: ../src/interface/edithandler.cpp:1785
 msgid "Quoting rules"
 msgstr "Quy tắc trích dẫn"
 
@@ -6257,8 +6257,8 @@ msgstr "&Khởi động lại hệ thống"
 msgid "R&emote directory tree"
 msgstr "Cây thư mụ&c máy mạng"
 
-#: ../src/interface/queueview_failed.cpp:40
 #: ../src/interface/queueview_successful.cpp:30
+#: ../src/interface/queueview_failed.cpp:40
 msgid "R&eset and requeue selected files"
 msgstr "Đặt và xếp &lại hàng đợi với các tập tin đã chọn"
 
@@ -6304,7 +6304,7 @@ msgstr "Gặp lỗi khi đọc từ '%s'."
 msgid "Really cancel current operation?"
 msgstr "Bạn có thực sự muốn hủy hoạt động hiện hành không?"
 
-#: ../src/interface/search.cpp:1736 ../src/interface/RemoteListView.cpp:1534
+#: ../src/interface/RemoteListView.cpp:1534 ../src/interface/search.cpp:1736
 #, c-format
 msgid "Really delete %d directory with its contents from the server?"
 msgid_plural ""
@@ -6312,13 +6312,13 @@ msgid_plural ""
 msgstr[0] ""
 "Bạn có thực sự muốn xóa %d thư mục và nội dung của nó từ máy chủ không?"
 
-#: ../src/interface/search.cpp:1733 ../src/interface/RemoteListView.cpp:1531
+#: ../src/interface/RemoteListView.cpp:1531 ../src/interface/search.cpp:1733
 #, c-format
 msgid "Really delete %d file from the server?"
 msgid_plural "Really delete %d files from the server?"
 msgstr[0] "Bạn có thực sự muốn xóa %d tập tin từ máy chủ không?"
 
-#: ../src/interface/search.cpp:1741 ../src/interface/RemoteListView.cpp:1539
+#: ../src/interface/RemoteListView.cpp:1539 ../src/interface/search.cpp:1741
 #, c-format
 msgid "Really delete %s and %s from the server?"
 msgstr "Bạn có thực sự muốn xóa %s và %s từ máy chủ không?"
@@ -6371,7 +6371,7 @@ msgstr "Có ký tự không hợp lệ trong thông tin về phiên bản"
 msgid "Received multi-line response with more than %u lines."
 msgstr ""
 
-#: ../src/engine/sftp/list.cpp:131 ../src/engine/ftp/ftpcontrolsocket.cpp:113
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:113 ../src/engine/sftp/list.cpp:131
 msgid "Received too long response line from server, closing connection."
 msgstr "Đã nhận dòng đáp ứng quá dài từ máy chủ, đang đóng kết nối."
 
@@ -6471,9 +6471,9 @@ msgstr ""
 "Không thể phân tích đường dẫn máy mạng. Hãy chắc chắn là nó hợp lệ và được "
 "hỗ trợ bởi kiểu máy chủ (%s) được chọn bởi trang mẹ."
 
+#: ../src/interface/sitemanager_dialog.cpp:935
 #: ../src/interface/bookmarks_dialog.cpp:546
 #: ../src/interface/bookmarks_dialog.cpp:551
-#: ../src/interface/sitemanager_dialog.cpp:935
 msgid "Remote path cannot be parsed. Make sure it is a valid absolute path."
 msgstr "Không thể phân tích đường dẫn máy mạng. Hãy chắc chắn là nó hợp lệ."
 
@@ -6497,13 +6497,13 @@ msgstr "Kết quả trên máy chủ:"
 msgid "Remote site:"
 msgstr "Địa chỉ máy mạng:"
 
-#: ../src/interface/queueview_failed.cpp:35
 #: ../src/interface/queueview_successful.cpp:25
+#: ../src/interface/queueview_failed.cpp:35
 msgid "Remove &all"
 msgstr "L&oại bỏ tất cả"
 
-#: ../src/interface/queueview_failed.cpp:39
 #: ../src/interface/queueview_successful.cpp:29
+#: ../src/interface/queueview_failed.cpp:39
 msgid "Remove &selected"
 msgstr "Loại bỏ phần đã &chọn"
 
@@ -6523,7 +6523,7 @@ msgstr "Đổi tên thư mục đã chọn"
 msgid "Rename selected files and directories"
 msgstr "Đổi tên tập tin và thư mục đã chọn"
 
-#: ../src/engine/sftp/rename.cpp:21 ../src/engine/ftp/rename.cpp:22
+#: ../src/engine/ftp/rename.cpp:22 ../src/engine/sftp/rename.cpp:21
 #, c-format
 msgid "Renaming '%s' to '%s'"
 msgstr "Đổi tên từ “%s” thành “%s”"
@@ -6601,13 +6601,13 @@ msgstr ""
 "Phục hồi tập tin ASCII có thể là nguyên nhân của sự cố nếu máy chủ dùng kiểu "
 "xuống dòng khác với máy khách."
 
-#: ../src/engine/sftp/list.cpp:32 ../src/engine/storj/list.cpp:26
-#: ../src/engine/ftp/list.cpp:68
+#: ../src/engine/ftp/list.cpp:68 ../src/engine/sftp/list.cpp:32
+#: ../src/engine/storj/list.cpp:26
 #, c-format
 msgid "Retrieving directory listing of \"%s\"..."
 msgstr "Đang nhận danh sách của thư mục \"%s\"…"
 
-#: ../src/engine/sftp/list.cpp:29 ../src/engine/ftp/list.cpp:65
+#: ../src/engine/ftp/list.cpp:65 ../src/engine/sftp/list.cpp:29
 msgid "Retrieving directory listing..."
 msgstr "Đang nhận danh sách thư mục…"
 
@@ -6675,7 +6675,7 @@ msgstr ""
 msgid "SFTP"
 msgstr "Giao thức SFTP"
 
-#: ../src/interface/FileZilla.cpp:468
+#: ../src/interface/FileZilla.cpp:475
 msgid "SFTP support"
 msgstr "Hỗ trợ SFTP"
 
@@ -6693,8 +6693,8 @@ msgstr "SOCKS5 không hỗ trợ tài khoản và mật khẩu dài hơn 255 ký
 msgid "SQLite:"
 msgstr "SQLite:"
 
-#: ../src/interface/asksavepassworddialog.cpp:45
 #: ../src/interface/settings/optionspage_passwords.cpp:47
+#: ../src/interface/asksavepassworddialog.cpp:45
 msgid "Sa&ve passwords protected by a master password"
 msgstr "Lư&u các mật khẩu được bảo vệ bằng mật khẩu chính"
 
@@ -6706,8 +6706,8 @@ msgstr "Giống như chủ thể, giấy chứng nhận là tự ký"
 msgid "Satellite:"
 msgstr "Vệ tinh:"
 
-#: ../src/interface/asksavepassworddialog.cpp:43
 #: ../src/interface/settings/optionspage_passwords.cpp:43
+#: ../src/interface/asksavepassworddialog.cpp:43
 msgid "Sav&e passwords"
 msgstr "Lư&u các mật khẩu"
 
@@ -6797,8 +6797,8 @@ msgstr ""
 "Chọn hành động thực thi mặc định nếu tập tin đích của việc truyền tập tin đã "
 "sẵn có từ trước."
 
-#: ../src/interface/edithandler.cpp:1882
 #: ../src/interface/settings/optionspage_edit.cpp:173
+#: ../src/interface/edithandler.cpp:1882
 msgid "Select default editor"
 msgstr "Chọn trình soạn thảo mặc định"
 
@@ -6919,8 +6919,8 @@ msgstr "Chọn %s và %s. Kích thước tổng cộng: %s"
 msgid "Selected %s and %s. Total size: At least %s"
 msgstr "Đã chọn %s và %s. Kích thước tổng cộng ít nhất là: %s"
 
-#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 msgid "Selected editor does not exist."
 msgstr "Trình soạn thảo bạn chọn không sẵn có."
 
@@ -7092,8 +7092,8 @@ msgstr "Kiểu mã hóa từ máy chủ tới máy khách:"
 msgid "Server/Local file"
 msgstr "Tập tin Máy chủ/Máy nội bộ"
 
-#: ../src/interface/edithandler.cpp:810
 #: ../src/interface/manual_transfer.cpp:133
+#: ../src/interface/edithandler.cpp:810
 msgid "Server:"
 msgstr "Máy chủ:"
 
@@ -7105,7 +7105,7 @@ msgstr "Thông tin chi tiết phiên làm việc"
 msgid "Set &Priority"
 msgstr "T&hiết lập quyền ưu tiên"
 
-#: ../src/engine/sftp/chmod.cpp:18 ../src/engine/ftp/chmod.cpp:18
+#: ../src/engine/ftp/chmod.cpp:18 ../src/engine/sftp/chmod.cpp:18
 #, c-format
 msgid "Setting permissions of '%s' to '%s'"
 msgstr "Thiết lập quyền hạn từ “%s” thành “%s”"
@@ -7180,6 +7180,9 @@ msgstr "Danh bạ"
 msgid "Site Manager - Cannot remember password"
 msgstr "Quản lý địa chỉ - Không thể lưu mật khẩu"
 
+#: ../src/interface/sitemanager_dialog.cpp:937
+#: ../src/interface/sitemanager_dialog.cpp:946
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/sitemanager_controls.cpp:706
 #: ../src/interface/sitemanager_controls.cpp:717
 #: ../src/interface/sitemanager_controls.cpp:775
@@ -7196,9 +7199,6 @@ msgstr "Quản lý địa chỉ - Không thể lưu mật khẩu"
 #: ../src/interface/sitemanager_controls.cpp:1723
 #: ../src/interface/sitemanager_controls.cpp:1737
 #: ../src/interface/sitemanager_controls.cpp:1761
-#: ../src/interface/sitemanager_dialog.cpp:937
-#: ../src/interface/sitemanager_dialog.cpp:946
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid "Site Manager - Invalid data"
 msgstr "Quản lý địa chỉ - Dữ liệu không hợp lệ"
 
@@ -7267,8 +7267,8 @@ msgstr "Giữ nguyên tải lên của %s"
 msgid "Some files are still being edited or need to be uploaded."
 msgstr "Có một vài tập tin vẫn đang sửa hay cần phải tải lên."
 
-#: ../src/interface/netconfwizard.cpp:130
 #: ../src/interface/settings/optionspage_connection_passive.cpp:34
+#: ../src/interface/netconfwizard.cpp:130
 msgid ""
 "Some misconfigured remote servers which are behind a router, may reply with "
 "their local IP address."
@@ -7313,8 +7313,8 @@ msgstr "Tập tin nguồn:"
 msgid "Speed Limits"
 msgstr "Các giới hạn tốc độ"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:71
 #: ../src/interface/speedlimits_dialog.cpp:41
+#: ../src/interface/settings/optionspage_transfer.cpp:71
 msgid "Speed limits"
 msgstr "Giới hạn tốc độ"
 
@@ -7355,16 +7355,14 @@ msgstr "Bắt đầu bằng việc mở Danh bạ"
 msgid "Started update check on %s\n"
 msgstr "Tự động kiểm tra cập nhật phiên bản mới vào %s\n"
 
-#: ../src/engine/sftp/filetransfer.cpp:36
+#: ../src/engine/ftp/filetransfer.cpp:46 ../src/engine/sftp/filetransfer.cpp:36
 #: ../src/engine/storj/file_transfer.cpp:40
-#: ../src/engine/ftp/filetransfer.cpp:46
 #, c-format
 msgid "Starting download of %s"
 msgstr "Bắt đầu tải về %s"
 
-#: ../src/engine/sftp/filetransfer.cpp:39
+#: ../src/engine/ftp/filetransfer.cpp:49 ../src/engine/sftp/filetransfer.cpp:39
 #: ../src/engine/storj/file_transfer.cpp:43
-#: ../src/engine/ftp/filetransfer.cpp:49
 #, c-format
 msgid "Starting upload of %s"
 msgstr "Bắt đầu tải lên %s"
@@ -7377,7 +7375,7 @@ msgstr "Bắt đầu địa chỉ trong đường dẫn đã cho"
 msgid "State or province:"
 msgstr "Bang hoặc tỉnh:"
 
-#: ../src/interface/edithandler.cpp:1394 ../src/interface/queue.cpp:1330
+#: ../src/interface/queue.cpp:1330 ../src/interface/edithandler.cpp:1394
 msgid "Status"
 msgstr "Tình trạng"
 
@@ -7407,7 +7405,7 @@ msgstr "Storj (sử dụng khóa API cũ)"
 msgid "Storj - Decentralized Cloud Storage"
 msgstr "Storj - Kho lưu trữ trên mây phân tán"
 
-#: ../src/interface/FileZilla.cpp:475
+#: ../src/interface/FileZilla.cpp:482
 msgid "Storj support"
 msgstr "Hỗ trợ Storj"
 
@@ -7439,14 +7437,14 @@ msgstr ""
 "Liên kết mềm tới các tập tin không bị tác động bởi việc chọn này, như vậy "
 "liên kết mềm luôn bị xóa."
 
-#: ../src/interface/state.cpp:286 ../src/interface/state.cpp:319
-#: ../src/interface/state.cpp:326 ../src/interface/state.cpp:337
-#: ../src/interface/state.cpp:436 ../src/interface/state.cpp:444
-#: ../src/interface/state.cpp:452 ../src/interface/state.cpp:1107
-#: ../src/interface/state.cpp:1172 ../src/interface/state.cpp:1180
-#: ../src/interface/state.cpp:1187 ../src/interface/state.cpp:1196
-#: ../src/interface/state.cpp:1203 ../src/interface/state.cpp:1239
-#: ../src/interface/toolbar.cpp:113
+#: ../src/interface/toolbar.cpp:113 ../src/interface/state.cpp:286
+#: ../src/interface/state.cpp:319 ../src/interface/state.cpp:326
+#: ../src/interface/state.cpp:337 ../src/interface/state.cpp:436
+#: ../src/interface/state.cpp:444 ../src/interface/state.cpp:452
+#: ../src/interface/state.cpp:1107 ../src/interface/state.cpp:1172
+#: ../src/interface/state.cpp:1180 ../src/interface/state.cpp:1187
+#: ../src/interface/state.cpp:1196 ../src/interface/state.cpp:1203
+#: ../src/interface/state.cpp:1239
 msgid "Synchronized browsing"
 msgstr "Duyệt đồng bộ"
 
@@ -7459,10 +7457,11 @@ msgstr "Chức năng duyệt đồng bộ đã bị khóa."
 msgid "Syntax error"
 msgstr "Cấu trúc sai"
 
-#: ../src/interface/Mainfrm.cpp:2735 ../src/interface/Mainfrm.cpp:2777
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
-#: ../src/interface/cmdline.cpp:104
+#: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
+#: ../src/interface/Mainfrm.cpp:2908
 msgid "Syntax error in command line"
 msgstr "Cấu trúc dòng lệnh sai"
 
@@ -7510,7 +7509,7 @@ msgstr ""
 msgid "TTL expired"
 msgstr "TTL đã hết hiệu lực"
 
-#: ../src/interface/FileZilla.cpp:344
+#: ../src/interface/FileZilla.cpp:351
 msgid "TabFTP Error"
 msgstr ""
 
@@ -7540,7 +7539,7 @@ msgstr "Tập tin đích đã sẵn có từ trước"
 msgid "Target file:"
 msgstr "Tập tin đích:"
 
-#: ../src/interface/file_utils.cpp:407 ../src/interface/RemoteListView.cpp:2908
+#: ../src/interface/RemoteListView.cpp:2908 ../src/interface/file_utils.cpp:407
 msgid "Target filename already exists!"
 msgstr "Tập tin đích đã có sẵn từ trước!"
 
@@ -7644,8 +7643,8 @@ msgid "The entered filter name already exists, please choose a different name."
 msgstr ""
 "Tên bộ lọc nhập vào đã sẵn có từ trước rồi, xin hãy chọn một cái tên khác."
 
-#: ../src/interface/asksavepassworddialog.cpp:99
 #: ../src/interface/settings/optionspage_passwords.cpp:200
+#: ../src/interface/asksavepassworddialog.cpp:99
 msgid "The entered passwords are not the same."
 msgstr "Các mật khẩu đã nhập không giống nhau."
 
@@ -7713,7 +7712,7 @@ msgstr ""
 "Tập tin “%s” không thể mở được:\n"
 "Lệnh ràng buộc xử lý gặp lỗi"
 
-#: ../src/interface/sitemanager_dialog.cpp:723 ../src/interface/import.cpp:91
+#: ../src/interface/import.cpp:91 ../src/interface/sitemanager_dialog.cpp:723
 #, c-format
 msgid ""
 "The file '%s' has been created by a more recent version of TabFTP.\n"
@@ -7798,8 +7797,8 @@ msgid ""
 msgstr ""
 "Giá trị cổng thấp nhất có thể phải nhỏ hơn hoặc bằng giá trị cổng cao nhất."
 
-#: ../src/interface/asksavepassworddialog.cpp:104
 #: ../src/interface/settings/optionspage_passwords.cpp:209
+#: ../src/interface/asksavepassworddialog.cpp:104
 msgid "The master password needs to be at least 8 characters long."
 msgstr "Mật khẩu chính cần dài ít nhất là 8 ký tự."
 
@@ -8157,8 +8156,8 @@ msgstr "Tín nhiệm máy chủ này và dùng để kết nối?"
 msgid "Try again"
 msgstr "Thử lại"
 
-#: ../src/interface/edithandler.cpp:1392
 #: ../src/interface/bookmarks_dialog.cpp:65
+#: ../src/interface/edithandler.cpp:1392
 msgid "Type"
 msgstr "Kiểu"
 
@@ -8195,9 +8194,9 @@ msgstr "Thật không may thông tin về bản cập nhật mới có thể kh�
 msgid "Unit:"
 msgstr "Đơn vị:"
 
-#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/interface/verifyhostkeydialog.cpp:63
 #: ../src/interface/sftp_crypt_info_dlg.cpp:31
+#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/engine/sizeformatting.cpp:147
 msgid "Unknown"
 msgstr "Không rõ"
@@ -8380,8 +8379,8 @@ msgstr "Dùng trình soạn thảo &riêng:"
 msgid "Use &default editor for text files"
 msgstr "&Dùng trình soạn thảo mặc định cho tập tin văn bản"
 
-#: ../src/interface/bookmarks_dialog.cpp:102
 #: ../src/interface/sitemanager_dialog.cpp:282
+#: ../src/interface/bookmarks_dialog.cpp:102
 msgid "Use &synchronized browsing"
 msgstr "Dùng &duyệt đồng bộ"
 
@@ -8433,8 +8432,8 @@ msgstr "Dùng vùng cổng sau đây:"
 msgid "Use the server's external IP address instead"
 msgstr "Dùng địa chỉ IP máy chủ trên mạng để thay thế"
 
-#: ../src/interface/netconfwizard.cpp:153
 #: ../src/interface/settings/optionspage_connection_active.cpp:82
+#: ../src/interface/netconfwizard.cpp:153
 msgid ""
 "Use this if you're behind a router and have a static external IP address."
 msgstr ""
@@ -8747,8 +8746,8 @@ msgstr "Bạn phải nhập thư mục máy mạng."
 msgid "You have to enter a resolver."
 msgstr "Bạn phải nhập tên máy chủ phân giải."
 
-#: ../src/interface/netconfwizard.cpp:337
 #: ../src/interface/settings/optionspage_connection_active.cpp:175
+#: ../src/interface/netconfwizard.cpp:337
 msgid "You have to enter a valid IPv4 address."
 msgstr "Bạn phải nhập một địa chỉ IPv4 hợp lệ."
 
@@ -8818,15 +8817,15 @@ msgstr "Bạn cần nhập vào một giá trị."
 msgid "You need to enter an access grant."
 msgstr "Bạn cần nhập cấp truy cập."
 
+#: ../src/interface/sitemanager_dialog.cpp:946
 #: ../src/interface/bookmarks_dialog.cpp:142
 #: ../src/interface/bookmarks_dialog.cpp:561
-#: ../src/interface/sitemanager_dialog.cpp:946
 msgid "You need to enter at least one path, empty bookmarks are not supported."
 msgstr "Bạn cần nhập ít nhất một đường dẫn, dấu trang rỗng không được hỗ trợ."
 
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/bookmarks_dialog.cpp:148
 #: ../src/interface/bookmarks_dialog.cpp:567
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid ""
 "You need to enter both a local and a remote path to enable synchronized "
 "browsing for this bookmark."

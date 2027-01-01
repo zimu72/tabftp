@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FileZilla in Corsican\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2026-01-16 20:13+0800\n"
+"POT-Creation-Date: 2027-01-01 20:28+0800\n"
 "PO-Revision-Date: 2025-03-28 20:06+0100\n"
 "Last-Translator: Patriccollu di Santa Maria è Sichè <https://github.com/"
 "Patriccollu/Lingua_Corsa-Infurmatica/#readme>\n"
@@ -49,18 +49,18 @@ msgid_plural "%d directories"
 msgstr[0] "%d cartulare"
 msgstr[1] "%d cartulari"
 
-#: ../src/interface/search.cpp:1331 ../src/interface/search.cpp:1740
-#: ../src/interface/RemoteListView.cpp:1538
+#: ../src/interface/RemoteListView.cpp:1538 ../src/interface/search.cpp:1331
+#: ../src/interface/search.cpp:1740
 #, c-format
 msgid "%d directory with its contents"
 msgid_plural "%d directories with their contents"
 msgstr[0] "%d cartulare cù u so cuntenutu"
 msgstr[1] "%d cartulari cù i so cuntenuti"
 
-#: ../src/interface/search.cpp:1330 ../src/interface/search.cpp:1739
-#: ../src/interface/filelist_statusbar.cpp:59
-#: ../src/interface/filelist_statusbar.cpp:84
 #: ../src/interface/RemoteListView.cpp:1537
+#: ../src/interface/filelist_statusbar.cpp:59
+#: ../src/interface/filelist_statusbar.cpp:84 ../src/interface/search.cpp:1330
+#: ../src/interface/search.cpp:1739
 #, c-format
 msgid "%d file"
 msgid_plural "%d files"
@@ -149,7 +149,7 @@ msgid_plural "%s bytes"
 msgstr[0] "%s ottettu"
 msgstr[1] "%s ottetti"
 
-#: ../src/interface/FileZilla.cpp:488
+#: ../src/interface/FileZilla.cpp:495
 #, c-format
 msgid ""
 "%s could not be found. Without this component of TabFTP, %s will not work.\n"
@@ -206,9 +206,9 @@ msgstr "&ID di u contu :"
 msgid "&Account:"
 msgstr "&Contu :"
 
+#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 #: ../src/interface/netconfwizard.cpp:111
 #: ../src/interface/sitemanager_controls.cpp:1309
-#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 msgid "&Active"
 msgstr "&Attivu"
 
@@ -279,8 +279,9 @@ msgstr "ID di chjave d’&appiecazione :"
 msgid "&Ask your operating system for the external IP address"
 msgstr "&Dumandà l’indirizzu IP esternu à u vostru sistema"
 
-#: ../src/interface/statusbar.cpp:578 ../src/interface/menu_bar.cpp:100
+#: ../src/interface/menu_bar.cpp:100
 #: ../src/interface/settings/optionspage_filetype.cpp:48
+#: ../src/interface/statusbar.cpp:578
 msgid "&Auto"
 msgstr "&Autumaticu"
 
@@ -292,8 +293,9 @@ msgstr "&Abbentata autumatica"
 msgid "&Background color:"
 msgstr "Culore di u &fondu :"
 
-#: ../src/interface/statusbar.cpp:580 ../src/interface/menu_bar.cpp:102
+#: ../src/interface/menu_bar.cpp:102
 #: ../src/interface/settings/optionspage_filetype.cpp:52
+#: ../src/interface/statusbar.cpp:580
 msgid "&Binary"
 msgstr "&Binariu"
 
@@ -312,11 +314,11 @@ msgstr "&Indette"
 msgid "&Browse"
 msgstr "&Navigà"
 
-#: ../src/interface/search.cpp:1343 ../src/interface/edithandler.cpp:1792
-#: ../src/interface/bookmarks_dialog.cpp:94
-#: ../src/interface/sitemanager_controls.cpp:1144
 #: ../src/interface/sitemanager_dialog.cpp:277
 #: ../src/interface/settings/optionspage_edit.cpp:71
+#: ../src/interface/search.cpp:1343 ../src/interface/bookmarks_dialog.cpp:94
+#: ../src/interface/edithandler.cpp:1792
+#: ../src/interface/sitemanager_controls.cpp:1144
 msgid "&Browse..."
 msgstr "&Sfuglià…"
 
@@ -364,14 +366,14 @@ msgstr "&Cupià a cunnessione attuale ver di u Ghjestiunariu di siti…"
 msgid "&Copy to clipboard"
 msgstr "&Cupià in u preme’papei"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "&Create directory"
 msgstr "&Creà un cartulare"
 
-#: ../src/interface/context_control.cpp:653
+#: ../src/interface/context_control.cpp:666
 msgid "&Create new tab"
 msgstr "&Creà una nova unghjetta"
 
@@ -395,11 +397,10 @@ msgstr "&Azzione predefinita à fà nant’à i schedarii chì esistenu…"
 msgid "&Delay between failed login attempts:"
 msgstr "&Tempu frà e prove fiasche di login :"
 
+#: ../src/interface/sitemanager_dialog.cpp:334
 #: ../src/interface/LocalTreeView.cpp:1167
 #: ../src/interface/bookmarks_dialog.cpp:333
-#: ../src/interface/filteredit.cpp:100
-#: ../src/interface/sitemanager_dialog.cpp:334
-#: ../src/interface/LocalListView.cpp:891
+#: ../src/interface/filteredit.cpp:100 ../src/interface/LocalListView.cpp:891
 msgid "&Delete"
 msgstr "&Squassà"
 
@@ -499,8 +500,8 @@ msgstr "&Mudificazione"
 msgid "&Edit filter rules..."
 msgstr "&Mudificà e regule di filtru…"
 
-#: ../src/interface/statusbar.cpp:568 ../src/interface/menu_bar.cpp:71
-#: ../src/interface/menu_bar.cpp:110 ../src/interface/Mainfrm.cpp:2630
+#: ../src/interface/menu_bar.cpp:71 ../src/interface/menu_bar.cpp:110
+#: ../src/interface/statusbar.cpp:568 ../src/interface/Mainfrm.cpp:2630
 msgid "&Enable"
 msgstr "P&ermette"
 
@@ -508,8 +509,8 @@ msgstr "P&ermette"
 msgid "&Enable compression"
 msgstr "&Attivà a cumpressione"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:73
 #: ../src/interface/speedlimits_dialog.cpp:56
+#: ../src/interface/settings/optionspage_transfer.cpp:73
 msgid "&Enable speed limits"
 msgstr "P&ermette i limiti di vitezza per i trasferimenti"
 
@@ -533,8 +534,8 @@ msgstr "&Eseguisce"
 msgid "&Export Site Manager entries"
 msgstr "&Espurtà l’elementi di u Ghjestiunariu di siti"
 
-#: ../src/interface/menu_bar.cpp:39
 #: ../src/interface/sitemanager_dialog.cpp:1919
+#: ../src/interface/menu_bar.cpp:39
 msgid "&Export..."
 msgstr "&Espurtà…"
 
@@ -630,8 +631,8 @@ msgstr "&HTTP/1.1 aduprendu u metodu CONNECT"
 msgid "&Help"
 msgstr "Aiut&u"
 
-#: ../src/interface/menu_bar.cpp:76 ../src/interface/Mainfrm.cpp:2637
-#: ../src/interface/search.cpp:698
+#: ../src/interface/menu_bar.cpp:76 ../src/interface/search.cpp:698
+#: ../src/interface/Mainfrm.cpp:2637
 msgid "&Hide identical files"
 msgstr "&Piattà i schedarii uguali"
 
@@ -698,8 +699,8 @@ msgstr "&Limità u numeru di cunnessioni simultanei"
 msgid "&Local directory tree"
 msgstr "Arburiscenza di u cartulare &lucale"
 
-#: ../src/interface/bookmarks_dialog.cpp:87
 #: ../src/interface/sitemanager_dialog.cpp:271
+#: ../src/interface/bookmarks_dialog.cpp:87
 msgid "&Local directory:"
 msgstr "Cartulare &lucale :"
 
@@ -775,14 +776,14 @@ msgstr "&Nova versione dispunibule !"
 msgid "&Next >"
 msgstr "&Seguente >"
 
-#: ../src/interface/edithandler.cpp:834 ../src/interface/edithandler.cpp:1215
-#: ../src/interface/dialogex.cpp:325
+#: ../src/interface/dialogex.cpp:325 ../src/interface/edithandler.cpp:834
+#: ../src/interface/edithandler.cpp:1215
 msgid "&No"
 msgstr "&Nò"
 
-#: ../src/interface/QueueView.cpp:1822
 #: ../src/interface/settings/optionspage_proxy.cpp:48
 #: ../src/interface/settings/optionspage_ftpproxy.cpp:49
+#: ../src/interface/QueueView.cpp:1822
 msgid "&None"
 msgstr "&Nisunu"
 
@@ -794,22 +795,21 @@ msgstr "&Nurmale"
 msgid "&Numeric value:"
 msgstr "&Valore numericu :"
 
+#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/inputdialog.cpp:27
+#: ../src/interface/verifyhostkeydialog.cpp:73
+#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/manual_transfer.cpp:179
+#: ../src/interface/osx_sandbox_userdirs.cpp:311
+#: ../src/interface/asksavepassworddialog.cpp:65
 #: ../src/interface/verifycertdialog.cpp:636
 #: ../src/interface/verifycertdialog.cpp:706
-#: ../src/interface/asksavepassworddialog.cpp:65
-#: ../src/interface/inputdialog.cpp:27
-#: ../src/interface/bookmarks_dialog.cpp:338
-#: ../src/interface/clearprivatedata.cpp:52
-#: ../src/interface/verifyhostkeydialog.cpp:73
-#: ../src/interface/manual_transfer.cpp:179
-#: ../src/interface/chmoddialog.cpp:155
-#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/bookmarks_dialog.cpp:338 ../src/interface/dialogex.cpp:313
 #: ../src/interface/loginmanager.cpp:71 ../src/interface/loginmanager.cpp:237
-#: ../src/interface/loginmanager.cpp:348 ../src/interface/dialogex.cpp:313
-#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/loginmanager.cpp:348 ../src/interface/chmoddialog.cpp:155
 #: ../src/interface/fileexistsdlg.cpp:100
-#: ../src/interface/osx_sandbox_userdirs.cpp:311
-#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/clearprivatedata.cpp:52
 msgid "&OK"
 msgstr "&Vai"
 
@@ -888,8 +888,8 @@ msgstr ""
 msgid "&Remember password until TabFTP is closed"
 msgstr ""
 
-#: ../src/interface/bookmarks_dialog.cpp:98
 #: ../src/interface/sitemanager_dialog.cpp:279
+#: ../src/interface/bookmarks_dialog.cpp:98
 msgid "&Remote directory:"
 msgstr "&Cartulare alluntanatu :"
 
@@ -909,17 +909,17 @@ msgstr "&Caccià"
 msgid "&Remove key"
 msgstr "&Caccià a chjave"
 
-#: ../src/interface/QueueView.cpp:1809
 #: ../src/interface/osx_sandbox_userdirs.cpp:306
+#: ../src/interface/QueueView.cpp:1809
 msgid "&Remove selected"
 msgstr "&Caccià selezziunati"
 
-#: ../src/interface/LocalTreeView.cpp:1168
-#: ../src/interface/bookmarks_dialog.cpp:332
-#: ../src/interface/filteredit.cpp:101 ../src/interface/RemoteListView.cpp:1183
-#: ../src/interface/RemoteTreeView.cpp:910
 #: ../src/interface/sitemanager_dialog.cpp:333
-#: ../src/interface/LocalListView.cpp:892
+#: ../src/interface/RemoteListView.cpp:1183
+#: ../src/interface/LocalTreeView.cpp:1168
+#: ../src/interface/RemoteTreeView.cpp:910
+#: ../src/interface/bookmarks_dialog.cpp:332
+#: ../src/interface/filteredit.cpp:101 ../src/interface/LocalListView.cpp:892
 msgid "&Rename"
 msgstr "&Rinuminà"
 
@@ -1174,7 +1174,7 @@ msgstr "&Versione 3"
 msgid "&View"
 msgstr "&Affissera"
 
-#: ../src/interface/search.cpp:1274 ../src/interface/RemoteListView.cpp:1173
+#: ../src/interface/RemoteListView.cpp:1173 ../src/interface/search.cpp:1274
 msgid "&View/Edit"
 msgstr "&Fighjà / Mudificà"
 
@@ -1191,8 +1191,8 @@ msgstr "&Quandu circate una nova versione, vulete :"
 msgid "&Write"
 msgstr "&Scrive"
 
-#: ../src/interface/edithandler.cpp:831 ../src/interface/edithandler.cpp:1212
-#: ../src/interface/dialogex.cpp:321
+#: ../src/interface/dialogex.cpp:321 ../src/interface/edithandler.cpp:831
+#: ../src/interface/edithandler.cpp:1212
 msgid "&Yes"
 msgstr "&Sì"
 
@@ -1272,10 +1272,10 @@ msgstr "(esempiu : %H-%M-%S)"
 msgid "(example: %Y-%m-%d)"
 msgstr "(esempiu : %Y-%m-%d)"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:84
-#: ../src/interface/settings/optionspage_transfer.cpp:92
 #: ../src/interface/speedlimits_dialog.cpp:68
 #: ../src/interface/speedlimits_dialog.cpp:72
+#: ../src/interface/settings/optionspage_transfer.cpp:84
+#: ../src/interface/settings/optionspage_transfer.cpp:92
 #, c-format
 msgid "(in %s/s)"
 msgstr "(in %s/s)"
@@ -1393,8 +1393,8 @@ msgstr ""
 msgid "A default editor needs to be set."
 msgstr "Ci vole à sceglie un editore predefinitu."
 
-#: ../src/interface/state.cpp:919 ../src/interface/RemoteListView.cpp:272
-#: ../src/interface/RemoteTreeView.cpp:115
+#: ../src/interface/RemoteListView.cpp:272
+#: ../src/interface/RemoteTreeView.cpp:115 ../src/interface/state.cpp:919
 msgid "A directory cannot be dragged into one of its subdirectories."
 msgstr ""
 "Un cartulare ùn pò micca esse tracinatu ver di unu di i so sottucartulari."
@@ -1421,7 +1421,7 @@ msgstr ""
 "Un schedariu cù stu nome hè dighjà in corsu di mudificazione. Ci vole à "
 "chjodelu è pruvà torna."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid ""
 "A local filename could not be decoded.\n"
 "Please make sure the LC_CTYPE (or LC_ALL) environment variable is set "
@@ -1435,8 +1435,8 @@ msgstr ""
 "Osinnò qualchì schedariu puderia mancà nant’à a lista di i schedarii.\n"
 "Ghjè u solu messaghju d’avertimentu chì serà mandatu durante sta sessione."
 
-#: ../src/interface/asksavepassworddialog.cpp:61
 #: ../src/interface/settings/optionspage_passwords.cpp:60
+#: ../src/interface/asksavepassworddialog.cpp:61
 msgid ""
 "A lost master password cannot be recovered! Please thoroughly memorize your "
 "password."
@@ -1475,8 +1475,9 @@ msgstr ""
 "Vulete disattivà u sfugliendu sincrunizatu è cuntinuà u cambiamentu di u "
 "cartulare lucale ?"
 
-#: ../src/interface/statusbar.cpp:579 ../src/interface/menu_bar.cpp:101
+#: ../src/interface/menu_bar.cpp:101
 #: ../src/interface/settings/optionspage_filetype.cpp:50
+#: ../src/interface/statusbar.cpp:579
 msgid "A&SCII"
 msgstr "A&SCII"
 
@@ -1872,8 +1873,8 @@ msgstr "Tavulone neru"
 msgid "Blue"
 msgstr "Turchinu"
 
-#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 #: ../src/interface/sitemanager_dialog.cpp:388
+#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 msgid "Bookmark"
 msgstr "Indetta"
 
@@ -1920,12 +1921,12 @@ msgstr "S&quassà tuttu"
 msgid "C&omparative search"
 msgstr "Ricerca c&umparativa"
 
-#: ../src/interface/search.cpp:1282 ../src/interface/RemoteListView.cpp:1184
+#: ../src/interface/RemoteListView.cpp:1184 ../src/interface/search.cpp:1282
 #: ../src/interface/RemoteTreeView.cpp:911
 msgid "C&opy URL(s) to clipboard"
 msgstr "Cupià l’URL(s) in u &preme’papei"
 
-#: ../src/interface/search.cpp:1278 ../src/interface/RemoteListView.cpp:1185
+#: ../src/interface/RemoteListView.cpp:1185 ../src/interface/search.cpp:1278
 #: ../src/interface/RemoteTreeView.cpp:912
 msgid "C&opy URL(s) with password to clipboard"
 msgstr "Cupià l’URL(s) cù a parolla d’intesa in u &preme’papei"
@@ -1950,26 +1951,26 @@ msgstr "Funzioni CPU :"
 msgid "Calculating timezone offset of server..."
 msgstr "Calculu di a sfarenza di u fusu orariu di u servitore…"
 
+#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/sitemanager_dialog.cpp:349
+#: ../src/interface/inputdialog.cpp:31
+#: ../src/interface/verifyhostkeydialog.cpp:77
+#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/manual_transfer.cpp:184
+#: ../src/interface/osx_sandbox_userdirs.cpp:315
+#: ../src/interface/settings/settingsdialog.cpp:75
+#: ../src/interface/asksavepassworddialog.cpp:69
 #: ../src/interface/verifycertdialog.cpp:393
 #: ../src/interface/verifycertdialog.cpp:643
 #: ../src/interface/verifycertdialog.cpp:713
-#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
-#: ../src/interface/asksavepassworddialog.cpp:69
-#: ../src/interface/inputdialog.cpp:31
-#: ../src/interface/bookmarks_dialog.cpp:342
-#: ../src/interface/clearprivatedata.cpp:56 ../src/interface/listctrlex.cpp:745
-#: ../src/interface/verifyhostkeydialog.cpp:77
-#: ../src/interface/manual_transfer.cpp:184
-#: ../src/interface/chmoddialog.cpp:160 ../src/interface/filteredit.cpp:143
-#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/bookmarks_dialog.cpp:342 ../src/interface/dialogex.cpp:317
 #: ../src/interface/loginmanager.cpp:75 ../src/interface/loginmanager.cpp:241
-#: ../src/interface/loginmanager.cpp:353 ../src/interface/dialogex.cpp:317
-#: ../src/interface/sitemanager_dialog.cpp:349
-#: ../src/interface/settings/settingsdialog.cpp:75
-#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/loginmanager.cpp:353 ../src/interface/chmoddialog.cpp:160
+#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
+#: ../src/interface/listctrlex.cpp:745 ../src/interface/filteredit.cpp:143
 #: ../src/interface/fileexistsdlg.cpp:104
-#: ../src/interface/osx_sandbox_userdirs.cpp:315
-#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/clearprivatedata.cpp:56
 msgid "Cancel"
 msgstr "Abbandunà"
 
@@ -1999,7 +2000,7 @@ msgstr ""
 "Ùn si pò micca cambià u cartulare, chì ci hè dighjà un’operazione di "
 "sfugliendu sincrunizatu in corsu."
 
-#: ../src/interface/context_control.cpp:468
+#: ../src/interface/context_control.cpp:481
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -2007,7 +2008,7 @@ msgstr ""
 "Ùn si pò micca chjode l’unghjetta quand’ella hè impiegata.\n"
 "Vulete abbandunà l’azzione in corsu è chjode l’unghjetta quantunque ?"
 
-#: ../src/interface/context_control.cpp:600
+#: ../src/interface/context_control.cpp:613
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2050,8 +2051,8 @@ msgstr ""
 msgid "Cannot load key file"
 msgstr "Ùn si pò micca caricà u schedariu di chjave"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Cannot rename entry"
 msgstr "Ùn si pò micca rinuminà l’elementu"
 
@@ -2131,7 +2132,7 @@ msgstr "Cambià l’attributi di u schedariu"
 msgid "Change the file permissions."
 msgstr "Cambià i diritti d’accessu à u schedariu."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid "Character encoding issue"
 msgstr "Prublema di cudificazione di caratteru"
 
@@ -2201,9 +2202,9 @@ msgstr "Sceglie un schedariu di chjave"
 msgid "Choose the default local directory"
 msgstr "Sciglite u cartulare lucale predefinitu"
 
+#: ../src/interface/sitemanager_dialog.cpp:1987
 #: ../src/interface/bookmarks_dialog.cpp:195
 #: ../src/interface/bookmarks_dialog.cpp:487
-#: ../src/interface/sitemanager_dialog.cpp:1987
 msgid "Choose the local directory"
 msgstr "Sciglite u cartulare lucale"
 
@@ -2211,7 +2212,7 @@ msgstr "Sciglite u cartulare lucale"
 msgid "Cipher:"
 msgstr "Cudificazione :"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:655
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
 msgid "Cl&ose tab"
 msgstr "Chjode l’&unghjetta"
 
@@ -2293,10 +2294,10 @@ msgstr "Ozzione di a culonna"
 msgid "Command and its arguments need to be properly quoted."
 msgstr "A cumanda è i so parametri devenu esse scritti currettamente."
 
-#: ../src/interface/fzputtygen_interface.cpp:218
-#: ../src/interface/fzputtygen_interface.cpp:242
 #: ../src/interface/storj_key_interface.cpp:89
 #: ../src/interface/storj_key_interface.cpp:113
+#: ../src/interface/fzputtygen_interface.cpp:218
+#: ../src/interface/fzputtygen_interface.cpp:242
 msgid "Command failed"
 msgstr "Cumanda fiasca"
 
@@ -2402,10 +2403,10 @@ msgstr ""
 msgid "Confirm deletion"
 msgstr "Cunfirmà a squassatura"
 
-#: ../src/interface/file_utils.cpp:375 ../src/interface/search.cpp:1695
-#: ../src/interface/search.cpp:2110 ../src/interface/edithandler.cpp:1102
-#: ../src/interface/RemoteListView.cpp:1542
+#: ../src/interface/RemoteListView.cpp:1542 ../src/interface/search.cpp:1695
+#: ../src/interface/search.cpp:2110 ../src/interface/file_utils.cpp:375
 #: ../src/interface/RemoteTreeView.cpp:1092
+#: ../src/interface/edithandler.cpp:1102
 #: ../src/interface/LocalListView.cpp:2040
 msgid "Confirmation needed"
 msgstr "Cunfirmazione necessaria"
@@ -2445,13 +2446,13 @@ msgstr "Cunnessione in corsu"
 msgid "Connecting to %s"
 msgstr "Cunnessione à %s"
 
-#: ../src/engine/ftp/logon.cpp:104 ../src/engine/controlsocket.cpp:878
+#: ../src/engine/controlsocket.cpp:878 ../src/engine/ftp/logon.cpp:104
 #, c-format
 msgid "Connecting to %s through %s proxy"
 msgstr "Cunnessione à %s via u proxy %s"
 
-#: ../src/engine/sftp/connect.cpp:40 ../src/engine/storj/connect.cpp:33
-#: ../src/engine/controlsocket.cpp:818
+#: ../src/engine/controlsocket.cpp:818 ../src/engine/sftp/connect.cpp:40
+#: ../src/engine/storj/connect.cpp:33
 #, c-format
 msgid "Connecting to %s..."
 msgstr "Cunnessione à %s…"
@@ -2475,7 +2476,7 @@ msgstr ""
 msgid "Connection attempt failed with \"%s\"."
 msgstr "A prova di cunnessione hà fiascatu cù « %s »."
 
-#: ../src/engine/engineprivate.cpp:723 ../src/engine/controlsocket.cpp:177
+#: ../src/engine/controlsocket.cpp:177 ../src/engine/engineprivate.cpp:723
 msgid "Connection attempt interrupted by user"
 msgstr "A prova di cunnessione hè stata interrotta da l’utilizatore"
 
@@ -2609,7 +2610,7 @@ msgstr ""
 msgid "Could not convert private key"
 msgstr "Ùn si pò micca convertisce a chjave privata"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
 msgid "Could not copy URLs"
 msgstr "Ùn si pò micca cupià l’indirizzi URL"
@@ -2668,7 +2669,7 @@ msgstr ""
 msgid "Could not establish connection to server"
 msgstr "Ùn si pò micca stabilisce a cunnessione cù u servitore"
 
-#: ../src/interface/FileZilla.cpp:343
+#: ../src/interface/FileZilla.cpp:350
 msgid ""
 "Could not find the resource files for TabFTP, closing TabFTP.\n"
 "You can specify the data directory of TabFTP by setting the FZ_DATADIR "
@@ -2679,8 +2680,8 @@ msgstr ""
 msgid "Could not generate custom login sequence."
 msgstr "Ùn si pò micca ingenerà una sequenza d’identificazione persunalizata."
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Could not generate key"
 msgstr "Ùn si pò micca ingenerà di chjave"
 
@@ -2793,9 +2794,9 @@ msgstr "Ùn si pò micca ottene a dimensione di « %s »"
 msgid "Could not open '%s'"
 msgstr "Ùn si pò micca apre « %s »"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
-#: ../src/interface/aboutdialog.cpp:222
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
+#: ../src/interface/aboutdialog.cpp:222
 msgid "Could not open clipboard"
 msgstr "Ùn si pò micca apre u preme’papei"
 
@@ -2849,8 +2850,8 @@ msgstr "Ùn si pò micca mandà a cumanda à « fzstorj »."
 msgid "Could not start transfer"
 msgstr "Ùn si pò micca principià u trasferimentu"
 
-#: ../src/interface/sitemanager.cpp:329
 #: ../src/interface/sitemanager_dialog.cpp:799
+#: ../src/interface/sitemanager.cpp:329
 #, c-format
 msgid ""
 "Could not write \"%s\", any changes to the Site Manager could not be saved: "
@@ -2871,16 +2872,16 @@ msgstr ""
 "Ùn si pò micca scrive « %s », l’indette glubale ùn ponu micca esse "
 "arregistrate : %s"
 
-#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #: ../src/interface/sitemanager_dialog.cpp:1970
+#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #, c-format
 msgid "Could not write \"%s\", the selected sites could not be exported: %s"
 msgstr ""
 "Ùn si pò micca scrive « %s », i siti selezziunati ùn ponu micca esse "
 "arregistrati : %s"
 
-#: ../src/interface/verifycertdialog.cpp:29
 #: ../src/interface/xmlfunctions.cpp:16 ../src/interface/Options.cpp:185
+#: ../src/interface/verifycertdialog.cpp:29
 #, c-format
 msgid "Could not write \"%s\":"
 msgstr "Ùn si pò micca scrive « %s » :"
@@ -2915,15 +2916,15 @@ msgstr "Creà u cartulare lucale chì &manca è andaci"
 msgid "Create &missing remote directory and enter it"
 msgstr "Creà u cartulare alluntanatu chì &manca è andaci"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "Create a new subdirectory in the current directory"
 msgstr "Creà un sottucartulare novu in u cartulare currente"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create a new subdirectory in the current directory and change into it"
@@ -2933,15 +2934,15 @@ msgstr "Creà un sottucartulare novu in u cartulare currente è impiegallu"
 msgid "Create a new, empty file in the current directory"
 msgstr "Creà un schedariu novu è viotu in u cartulare currente"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create director&y and enter it"
 msgstr "Creà un cartulare è impie&gallu"
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Create directory"
@@ -2955,8 +2956,8 @@ msgstr "Creà un schedariu viotu"
 msgid "Creating directory"
 msgstr "Creazione d’un cartulare"
 
-#: ../src/engine/sftp/mkd.cpp:35 ../src/engine/storj/mkd.cpp:25
-#: ../src/engine/ftp/mkd.cpp:37
+#: ../src/engine/ftp/mkd.cpp:37 ../src/engine/sftp/mkd.cpp:35
+#: ../src/engine/storj/mkd.cpp:25
 #, c-format
 msgid "Creating directory '%s'..."
 msgstr "Creazione di u cartulare « %s »…"
@@ -3062,9 +3063,8 @@ msgstr ""
 msgid "D&efault"
 msgstr "Pr&edefinitu"
 
-#: ../src/interface/search.cpp:1264 ../src/interface/search.cpp:1275
-#: ../src/interface/RemoteListView.cpp:1182
-#: ../src/interface/RemoteTreeView.cpp:909
+#: ../src/interface/RemoteListView.cpp:1182 ../src/interface/search.cpp:1264
+#: ../src/interface/search.cpp:1275 ../src/interface/RemoteTreeView.cpp:909
 msgid "D&elete"
 msgstr "S&quassà"
 
@@ -3076,8 +3076,8 @@ msgstr "&Paragone di cartulare"
 msgid "D&isable all"
 msgstr "&Disattivà tuttu"
 
-#: ../src/interface/asksavepassworddialog.cpp:44
 #: ../src/interface/settings/optionspage_passwords.cpp:45
+#: ../src/interface/asksavepassworddialog.cpp:44
 msgid "D&o not save passwords"
 msgstr "Ùn arregistrà &micca e parolle d’intesa"
 
@@ -3169,8 +3169,8 @@ msgstr "Modu predefinitu di trasferimentu :"
 msgid "Default transfer type:"
 msgstr "Tipu predefinitu di trasferimentu :"
 
-#: ../src/interface/netconfwizard.cpp:159
 #: ../src/interface/settings/optionspage_connection_active.cpp:87
+#: ../src/interface/netconfwizard.cpp:159
 msgid "Default: http://ip.tabftp.org/ip.php"
 msgstr "Predefinitu : http://ip.tabftp.org/ip.php"
 
@@ -3228,12 +3228,12 @@ msgstr "Squassatura di u liame simbulicu"
 msgid "Desktop"
 msgstr "Scagnu"
 
-#: ../src/interface/verifycertdialog.cpp:327
 #: ../src/interface/verifyhostkeydialog.cpp:58
+#: ../src/interface/verifycertdialog.cpp:327
 msgid "Details"
 msgstr "Detaglii"
 
-#: ../src/interface/sitemanager_dialog.cpp:724 ../src/interface/import.cpp:92
+#: ../src/interface/import.cpp:92 ../src/interface/sitemanager_dialog.cpp:724
 msgid "Detected newer version of TabFTP"
 msgstr ""
 
@@ -3253,12 +3253,12 @@ msgstr "Cartulare"
 msgid "Directory access permissions"
 msgstr "Diritti d’accessu à u cartulare"
 
-#: ../src/interface/Mainfrm.cpp:2580 ../src/interface/Mainfrm.cpp:2601
-#: ../src/interface/filelistctrl.cpp:495 ../src/interface/view.cpp:116
-#: ../src/interface/toolbar.cpp:112
-#: ../src/interface/sitemanager_controls.cpp:1161
 #: ../src/interface/sitemanager_dialog.cpp:283
 #: ../src/interface/settings/optionspage_filelists.cpp:64
+#: ../src/interface/view.cpp:116 ../src/interface/Mainfrm.cpp:2580
+#: ../src/interface/Mainfrm.cpp:2601 ../src/interface/filelistctrl.cpp:495
+#: ../src/interface/toolbar.cpp:112
+#: ../src/interface/sitemanager_controls.cpp:1161
 msgid "Directory comparison"
 msgstr "Paragone di cartulare"
 
@@ -3313,9 +3313,9 @@ msgstr ""
 msgid "Disconnect from server"
 msgstr "Discunnette da u servitore"
 
-#: ../src/interface/queue.cpp:398 ../src/engine/ftp/ftpcontrolsocket.cpp:67
-#: ../src/engine/controlsocket.cpp:54 ../src/engine/controlsocket.cpp:739
-#: ../src/engine/controlsocket.cpp:838
+#: ../src/interface/queue.cpp:398 ../src/engine/controlsocket.cpp:54
+#: ../src/engine/controlsocket.cpp:739 ../src/engine/controlsocket.cpp:838
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:67
 msgid "Disconnected from server"
 msgstr "Discunnessu da u servitore"
 
@@ -3402,8 +3402,8 @@ msgstr "Azzione di u doppiu cliccu"
 msgid "Download"
 msgstr "Scaricà"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:78
 #: ../src/interface/speedlimits_dialog.cpp:65
+#: ../src/interface/settings/optionspage_transfer.cpp:78
 msgid "Download &limit:"
 msgstr "&Limitazione di scaricamentu :"
 
@@ -3447,16 +3447,16 @@ msgstr "Scaricamentu di %s"
 msgid "Downloading update..."
 msgstr "Scaricamentu di u rinnovu…"
 
-#: ../src/interface/LocalTreeView.cpp:118 ../src/interface/QueueView.cpp:104
 #: ../src/interface/RemoteListView.cpp:120
-#: ../src/interface/RemoteTreeView.cpp:91
+#: ../src/interface/LocalTreeView.cpp:118
+#: ../src/interface/RemoteTreeView.cpp:91 ../src/interface/QueueView.cpp:104
 #: ../src/interface/LocalListView.cpp:122
 msgid ""
 "Drag&drop between different instances of TabFTP has not been implemented yet."
 msgstr ""
 
-#: ../src/interface/LocalTreeView.cpp:143 ../src/interface/QueueView.cpp:118
-#: ../src/interface/RemoteTreeView.cpp:96
+#: ../src/interface/LocalTreeView.cpp:143
+#: ../src/interface/RemoteTreeView.cpp:96 ../src/interface/QueueView.cpp:118
 #: ../src/interface/LocalListView.cpp:146
 msgid "Drag&drop between different servers has not been implemented yet."
 msgstr "Sguillà è Depone trà parechji servitori ùn hè micca pussibule avà."
@@ -3486,8 +3486,8 @@ msgstr "Ese&guisce"
 msgid "E&xit"
 msgstr "E&sce"
 
-#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 #: ../src/interface/queueview_successful.cpp:34
+#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 msgid "E&xport..."
 msgstr "Es&purtà…"
 
@@ -3708,8 +3708,8 @@ msgstr "U schedariu indicatu serà trasferatu cum’è ASCII"
 msgid "Entered file would transfer as binary"
 msgstr "U schedariu indicatu serà trasferatu cum’è binariu"
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Error"
 msgstr "Sbagliu"
 
@@ -3730,21 +3730,22 @@ msgstr "Sbagliu durante l’impurtazione"
 msgid "Error loading queue"
 msgstr "Sbagliu durante u caricamentu di a fila d’attesa"
 
-#: ../src/interface/wrapengine.cpp:970 ../src/interface/sitemanager.cpp:44
-#: ../src/interface/sitemanager.cpp:281 ../src/interface/sitemanager.cpp:358
-#: ../src/interface/sitemanager.cpp:446 ../src/interface/sitemanager.cpp:544
-#: ../src/interface/sitemanager.cpp:600 ../src/interface/search.cpp:1839
-#: ../src/interface/search.cpp:1873 ../src/interface/bookmarks_dialog.cpp:235
+#: ../src/interface/sitemanager_dialog.cpp:717
+#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/sitemanager.cpp:44 ../src/interface/sitemanager.cpp:281
+#: ../src/interface/sitemanager.cpp:358 ../src/interface/sitemanager.cpp:446
+#: ../src/interface/sitemanager.cpp:544 ../src/interface/sitemanager.cpp:600
+#: ../src/interface/osx_sandbox_userdirs.cpp:67
+#: ../src/interface/osx_sandbox_userdirs.cpp:138
+#: ../src/interface/search.cpp:1839 ../src/interface/search.cpp:1873
+#: ../src/interface/wrapengine.cpp:970 ../src/interface/Options.cpp:156
+#: ../src/interface/bookmarks_dialog.cpp:235
 #: ../src/interface/bookmarks_dialog.cpp:397
 #: ../src/interface/bookmarks_dialog.cpp:853
 #: ../src/interface/bookmarks_dialog.cpp:893
-#: ../src/interface/bookmarks_dialog.cpp:946 ../src/interface/Options.cpp:156
-#: ../src/interface/sitemanager_dialog.cpp:717
-#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/bookmarks_dialog.cpp:946
 #: ../src/interface/filter_manager.cpp:527
 #: ../src/interface/filter_manager.cpp:570
-#: ../src/interface/osx_sandbox_userdirs.cpp:67
-#: ../src/interface/osx_sandbox_userdirs.cpp:138
 msgid "Error loading xml file"
 msgstr "Sbagliu durante u caricamentu di u schedariu xml"
 
@@ -3752,21 +3753,20 @@ msgstr "Sbagliu durante u caricamentu di u schedariu xml"
 msgid "Error saving queue"
 msgstr "Sbagliu durante l’arregistramentu di a fila d’attesa"
 
-#: ../src/interface/fzputtygen_interface.cpp:182
-#: ../src/interface/fzputtygen_interface.cpp:197
 #: ../src/interface/storj_key_interface.cpp:53
 #: ../src/interface/storj_key_interface.cpp:68
+#: ../src/interface/fzputtygen_interface.cpp:182
+#: ../src/interface/fzputtygen_interface.cpp:197
 msgid "Error starting program"
 msgstr "Sbagliu durante l’iniziu di u prugramma"
 
-#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
-#: ../src/interface/sitemanager.cpp:480
-#: ../src/interface/verifycertdialog.cpp:30
-#: ../src/interface/bookmarks_dialog.cpp:433
-#: ../src/interface/bookmarks_dialog.cpp:988
-#: ../src/interface/xmlfunctions.cpp:20 ../src/interface/Options.cpp:190
 #: ../src/interface/sitemanager_dialog.cpp:800
 #: ../src/interface/sitemanager_dialog.cpp:1971
+#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
+#: ../src/interface/sitemanager.cpp:480 ../src/interface/xmlfunctions.cpp:20
+#: ../src/interface/Options.cpp:190 ../src/interface/verifycertdialog.cpp:30
+#: ../src/interface/bookmarks_dialog.cpp:433
+#: ../src/interface/bookmarks_dialog.cpp:988
 msgid "Error writing xml file"
 msgstr "Sbagliu durante a scrittura di u schedariu xml"
 
@@ -3849,8 +3849,8 @@ msgstr "FTP - Protocollu di trasferimentu di schedariu micca sicuru"
 msgid "FTP Keep-alive"
 msgstr "FTP Sempre-vivu"
 
-#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 #: ../src/interface/settings/settingsdialog.cpp:126
+#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 msgid "FTP Proxy"
 msgstr "Proxy di FTP"
 
@@ -4095,8 +4095,8 @@ msgstr "U schedariu hà cambiatu"
 msgid "File lists"
 msgstr "Liste di schedarii"
 
-#: ../src/interface/edithandler.cpp:1903 ../src/interface/FileZilla.cpp:489
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/FileZilla.cpp:496 ../src/interface/edithandler.cpp:1903
 msgid "File not found"
 msgstr "U schedariu ùn esiste micca"
 
@@ -4147,15 +4147,15 @@ msgstr "I trasferimenti di schedariu sò sempre in corsu."
 msgid "Filelist status &bars"
 msgstr "Barre di &statu di l’arburiscenze"
 
-#: ../src/interface/search.cpp:164 ../src/interface/edithandler.cpp:1391
 #: ../src/interface/RemoteListView.cpp:442
-#: ../src/interface/filter_conditions_dialog.cpp:100
 #: ../src/interface/settings/optionspage_connection_sftp.cpp:85
-#: ../src/interface/LocalListView.cpp:314
+#: ../src/interface/search.cpp:164
+#: ../src/interface/filter_conditions_dialog.cpp:100
+#: ../src/interface/edithandler.cpp:1391 ../src/interface/LocalListView.cpp:314
 msgid "Filename"
 msgstr "Nome di schedariu"
 
-#: ../src/engine/sftp/delete.cpp:16 ../src/engine/ftp/delete.cpp:31
+#: ../src/engine/ftp/delete.cpp:31 ../src/engine/sftp/delete.cpp:16
 #, c-format
 msgid "Filename cannot be constructed for directory %s and filename %s"
 msgstr ""
@@ -4170,8 +4170,8 @@ msgstr "Nome di schedariu inaccettevule"
 msgid "Filename unchanged"
 msgstr "U nome di schedariu ùn hà micca cambiatu"
 
-#: ../src/interface/edithandler.cpp:795
 #: ../src/interface/settings/optionspage_logging.cpp:50
+#: ../src/interface/edithandler.cpp:795
 msgid "Filename:"
 msgstr "Nome di schedariu :"
 
@@ -4196,7 +4196,7 @@ msgstr ""
 "I schedarii chì currispondenu à una regula di filtrazione sò cacciati da e "
 "liste di cartulare."
 
-#: ../src/interface/search.cpp:166 ../src/interface/RemoteListView.cpp:443
+#: ../src/interface/RemoteListView.cpp:443 ../src/interface/search.cpp:166
 #: ../src/interface/filter_conditions_dialog.cpp:104
 #: ../src/interface/LocalListView.cpp:315
 msgid "Filesize"
@@ -4206,7 +4206,7 @@ msgstr "Dimensione di schedariu"
 msgid "Filesize format"
 msgstr "Furmatu di a dimensione di schedariu"
 
-#: ../src/interface/search.cpp:167 ../src/interface/RemoteListView.cpp:444
+#: ../src/interface/RemoteListView.cpp:444 ../src/interface/search.cpp:167
 #: ../src/interface/LocalListView.cpp:316
 msgid "Filetype"
 msgstr "Tipu di schedariu"
@@ -4462,10 +4462,10 @@ msgstr "L’ospite principia cù « [ » ma manca u segnu di diritta."
 msgid "Host unreachable"
 msgstr "Ospite inaccessibile"
 
+#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/verifycertdialog.cpp:350
 #: ../src/interface/verifycertdialog.cpp:626
 #: ../src/interface/verifycertdialog.cpp:696
-#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/loginmanager.cpp:37 ../src/interface/loginmanager.cpp:165
 msgid "Host:"
 msgstr "Ospite :"
@@ -4589,8 +4589,8 @@ msgstr ""
 #: ../src/interface/netconfwizard.cpp:767
 msgid "If this problem stays, please contact your router manufacturer."
 msgstr ""
-"S’è stu penseru ùn smarisce micca, ci vole à chjamà u custruttore di u "
-"« router »."
+"S’è stu penseru ùn smarisce micca, ci vole à chjamà u custruttore di u « "
+"router »."
 
 #: ../src/interface/defaultfileexistsdlg.cpp:69
 #: ../src/interface/settings/optionspage_fileexists.cpp:59
@@ -4728,8 +4728,8 @@ msgid ""
 "TabFTP has no influence on the ports your system chooses."
 msgstr ""
 
-#: ../src/interface/netconfwizard.cpp:143
 #: ../src/interface/settings/optionspage_connection_active.cpp:74
+#: ../src/interface/netconfwizard.cpp:143
 msgid ""
 "In order to use active mode, TabFTP needs to know your external IP address."
 msgstr ""
@@ -4848,7 +4848,7 @@ msgstr "Chjassu inaccettevule"
 msgid "Invalid port given. The port has to be a value from 1 to 65535."
 msgstr "U numeru di portu hè inaccettevule. Deve esse sceltu trà 1 è 65535."
 
-#: ../src/interface/quickconnectbar.cpp:173 ../src/commonui/site.cpp:207
+#: ../src/commonui/site.cpp:207 ../src/interface/quickconnectbar.cpp:173
 msgid ""
 "Invalid protocol specified. Valid protocols are:\n"
 "ftp:// for normal FTP with optional encryption,\n"
@@ -4958,7 +4958,7 @@ msgstr "Lingua"
 msgid "Language changed"
 msgstr "Lingua mudificata"
 
-#: ../src/interface/search.cpp:168 ../src/interface/RemoteListView.cpp:445
+#: ../src/interface/RemoteListView.cpp:445 ../src/interface/search.cpp:168
 #: ../src/interface/LocalListView.cpp:317
 msgid "Last modified"
 msgstr "Mudificatu u"
@@ -4972,8 +4972,8 @@ msgid "Leave empty to keep existing data."
 msgstr "Lascià viotu per cunservà i dati esistente."
 
 #. @translator: Keep this string as short as possible
-#: ../src/interface/sitemanager_controls.cpp:377
 #: ../src/interface/settings/optionspage_passwords.cpp:95
+#: ../src/interface/sitemanager_controls.cpp:377
 msgid "Leave empty to keep existing password."
 msgstr "Lascià viotu per cunservà a parolla esistente."
 
@@ -5015,7 +5015,7 @@ msgid "Lo&west available port:"
 msgstr "P&ortu u più bassu dispunibule :"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:264
+#: ../src/interface/context_control.cpp:284
 msgid "Local"
 msgstr "Lucale"
 
@@ -5083,8 +5083,8 @@ msgstr "Ghjurnale di messaghji"
 msgid "Logged in"
 msgstr "Ben cunnessu"
 
-#: ../src/interface/settings/optionspage_logging.cpp:40
 #: ../src/interface/settings/settingsdialog.cpp:151
+#: ../src/interface/settings/optionspage_logging.cpp:40
 msgid "Logging"
 msgstr "Arregistramentu di i messaghji"
 
@@ -5242,9 +5242,9 @@ msgstr "U mo Urdinatore"
 msgid "My Documents"
 msgstr "I mo Ducumenti"
 
-#: ../src/interface/sitemanager.cpp:203
 #: ../src/interface/sitemanager_dialog.cpp:703
 #: ../src/interface/sitemanager_dialog.cpp:706
+#: ../src/interface/sitemanager.cpp:203
 msgid "My Sites"
 msgstr "I mo Siti"
 
@@ -5261,8 +5261,8 @@ msgstr "M/d"
 msgid "Name"
 msgstr "Nome"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Name already exists"
 msgstr "Stu nome esiste dighjà"
 
@@ -5320,11 +5320,12 @@ msgstr "Novu &cartulare"
 msgid "New &tab"
 msgstr "&Nova unghjetta"
 
-#: ../src/interface/bookmarks_dialog.cpp:331
 #: ../src/interface/sitemanager_dialog.cpp:332
+#: ../src/interface/bookmarks_dialog.cpp:331
 msgid "New Book&mark"
 msgstr "Nova &indetta"
 
+#: ../src/interface/sitemanager_dialog.cpp:1888
 #: ../src/interface/sitemanager.cpp:389
 #: ../src/interface/bookmarks_dialog.cpp:57
 #: ../src/interface/bookmarks_dialog.cpp:122
@@ -5340,12 +5341,11 @@ msgstr "Nova &indetta"
 #: ../src/interface/bookmarks_dialog.cpp:680
 #: ../src/interface/bookmarks_dialog.cpp:701
 #: ../src/interface/bookmarks_dialog.cpp:958
-#: ../src/interface/sitemanager_dialog.cpp:1888
 msgid "New bookmark"
 msgstr "Nova indetta"
 
-#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteListView.cpp:1452
+#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteTreeView.cpp:1305
 msgid "New directory"
 msgstr "Novu cartulare"
@@ -5363,8 +5363,8 @@ msgstr "Novu filtru"
 msgid "New folder"
 msgstr "Novu cartulare"
 
-#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 #: ../src/interface/sitemanager_dialog.cpp:1861
+#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 msgid "New site"
 msgstr "Novu situ"
 
@@ -5476,9 +5476,10 @@ msgstr "Metodu d’autenticazione SOCKS5 micca accettatu"
 msgid "No username given."
 msgstr "Nisunu nome d’utilizatore indicatu."
 
-#: ../src/interface/sitemanager.cpp:25 ../src/interface/verifycertdialog.cpp:98
+#: ../src/interface/sitemanager.cpp:25
 #: ../src/interface/settings/optionspage_filelists.cpp:84
 #: ../src/interface/settings/optionspage_filelists.cpp:90
+#: ../src/interface/verifycertdialog.cpp:98
 msgid "None"
 msgstr "Nisuna"
 
@@ -5550,14 +5551,13 @@ msgstr "Numeru di decimali :"
 msgid "Number of retries has to be between 0 and 99."
 msgstr "U numeru di prove deve esse sceltu trà 0 è 99."
 
-#: ../src/interface/verifycertdialog.cpp:389
-#: ../src/interface/edithandler.cpp:1205 ../src/interface/edithandler.cpp:1488
-#: ../src/interface/edithandler.cpp:1797
-#: ../src/interface/welcome_dialog.cpp:119 ../src/interface/listctrlex.cpp:742
-#: ../src/interface/filteredit.cpp:140
 #: ../src/interface/sftp_crypt_info_dlg.cpp:48
-#: ../src/interface/aboutdialog.cpp:133
+#: ../src/interface/welcome_dialog.cpp:119
 #: ../src/interface/settings/settingsdialog.cpp:71
+#: ../src/interface/verifycertdialog.cpp:389
+#: ../src/interface/aboutdialog.cpp:133 ../src/interface/edithandler.cpp:1205
+#: ../src/interface/edithandler.cpp:1488 ../src/interface/edithandler.cpp:1797
+#: ../src/interface/listctrlex.cpp:742 ../src/interface/filteredit.cpp:140
 #: ../src/interface/filter_manager.cpp:123
 msgid "OK"
 msgstr "Vai"
@@ -5687,8 +5687,8 @@ msgstr "Altre ozzioni SFTP"
 msgid "Other:"
 msgstr "Altru :"
 
-#: ../src/interface/verifycertdialog.cpp:283
 #: ../src/interface/settings/optionspage_connection_ftp.cpp:37
+#: ../src/interface/verifycertdialog.cpp:283
 msgid "Overview"
 msgstr "Discrizzione generale"
 
@@ -5734,7 +5734,7 @@ msgstr "Vostru tipu di custruzzione : %s\n"
 msgid "Owner permissions"
 msgstr "Permessi di u pruprietariu"
 
-#: ../src/interface/search.cpp:170 ../src/interface/RemoteListView.cpp:447
+#: ../src/interface/RemoteListView.cpp:447 ../src/interface/search.cpp:170
 msgid "Owner/Group"
 msgstr "Pruprietariu / Gruppu"
 
@@ -5767,7 +5767,7 @@ msgstr "Schedarii PPK"
 msgid "Pa&ssive (recommended)"
 msgstr "&Passivu (ricumandatu)"
 
-#: ../src/interface/Mainfrm.cpp:2775
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
 msgid "Parameter not a valid URL"
 msgstr "U parametru ùn hè micca un URL accettevule"
 
@@ -5802,8 +5802,8 @@ msgstr ""
 msgid "Password required"
 msgstr "A parolla d’intesa hè richiesta"
 
-#: ../src/interface/settings/optionspage_passwords.cpp:41
 #: ../src/interface/settings/settingsdialog.cpp:138
+#: ../src/interface/settings/optionspage_passwords.cpp:41
 msgid "Passwords"
 msgstr "Parolle d’intesa"
 
@@ -5812,14 +5812,14 @@ msgstr "Parolle d’intesa"
 msgid "Path"
 msgstr "Chjassu"
 
-#: ../src/engine/sftp/rmd.cpp:14 ../src/engine/ftp/rmd.cpp:28
-#: ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/ftp/rmd.cpp:28 ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/sftp/rmd.cpp:14
 #, c-format
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr ""
 "U chjassu ùn pò micca esse custruitu per u cartulare %s è sottucartulare %s"
 
-#: ../src/interface/Mainfrm.cpp:2733
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
 msgid "Path not found:"
 msgstr "U chjassu ùn esiste micca :"
 
@@ -5840,7 +5840,7 @@ msgstr "In attesa di ritiru"
 msgid "Permission"
 msgstr "Permessu"
 
-#: ../src/interface/search.cpp:169 ../src/interface/RemoteListView.cpp:446
+#: ../src/interface/RemoteListView.cpp:446 ../src/interface/search.cpp:169
 msgid "Permissions"
 msgstr "Permessi"
 
@@ -5914,8 +5914,8 @@ msgstr ""
 "Ci vole à stampittà una data in un furmatu AAAA-MM-GG cum’è per indettu "
 "2010-07-18."
 
-#: ../src/interface/settings/optionspage_transfer.cpp:201
 #: ../src/interface/speedlimits_dialog.cpp:110
+#: ../src/interface/settings/optionspage_transfer.cpp:201
 #, c-format
 msgid "Please enter a download speed limit greater or equal to 0 %s/s."
 msgstr ""
@@ -5989,8 +5989,8 @@ msgstr "Ci vole à stampittà una stesa di porti accettevule."
 msgid "Please enter an URL where to get your external address from"
 msgstr "Ci vole à stampittà un URL induve si trova u vostru indirizzu esternu"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:206
 #: ../src/interface/speedlimits_dialog.cpp:116
+#: ../src/interface/settings/optionspage_transfer.cpp:206
 #, c-format
 msgid "Please enter an upload speed limit greater or equal to 0 %s/s."
 msgstr ""
@@ -6025,8 +6025,8 @@ msgstr ""
 "Unix.\n"
 "Fate casu di scrive bè e cumande è i so parametri s’elli cuntenenu spazii."
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Please enter the name of the directory which should be created:"
@@ -6208,8 +6208,8 @@ msgstr "Pre&allucazione di spaziu nanzu di scaricà"
 msgid "Preallocation"
 msgstr "Preallucazione"
 
-#: ../src/interface/sitemanager.cpp:202
 #: ../src/interface/sitemanager_dialog.cpp:1538
+#: ../src/interface/sitemanager.cpp:202
 msgid "Predefined Sites"
 msgstr "Siti Predefiniti"
 
@@ -6383,10 +6383,10 @@ msgstr "Ricerca Pronta :"
 msgid "Quick search cannot be opened if comparing directories."
 msgstr "A ricerca pronta ùn pò micca esse aperta s’è vo paragunate cartulari."
 
-#: ../src/interface/edithandler.cpp:1785
 #: ../src/interface/settings/optionspage_edit_associations.cpp:33
 #: ../src/interface/settings/optionspage_edit.cpp:41
 #: ../src/interface/settings/optionspage_edit.cpp:78
+#: ../src/interface/edithandler.cpp:1785
 msgid "Quoting rules"
 msgstr "Regule di quotazione"
 
@@ -6398,8 +6398,8 @@ msgstr "&Rilancià l’urdinatore"
 msgid "R&emote directory tree"
 msgstr "Arburiscenza di u cartulare all&untanatu"
 
-#: ../src/interface/queueview_failed.cpp:40
 #: ../src/interface/queueview_successful.cpp:30
+#: ../src/interface/queueview_failed.cpp:40
 msgid "R&eset and requeue selected files"
 msgstr "Rilancià è rim&ette tutti i schedarii selezziunati in a fila d’attesa"
 
@@ -6445,7 +6445,7 @@ msgstr "Fiascu di a lettura nant’à « %s »."
 msgid "Really cancel current operation?"
 msgstr "Da veru, vulete abbandunà l’operazione in corsu ?"
 
-#: ../src/interface/search.cpp:1736 ../src/interface/RemoteListView.cpp:1534
+#: ../src/interface/RemoteListView.cpp:1534 ../src/interface/search.cpp:1736
 #, c-format
 msgid "Really delete %d directory with its contents from the server?"
 msgid_plural ""
@@ -6455,14 +6455,14 @@ msgstr[0] ""
 msgstr[1] ""
 "Da veru, vulete caccià %d cartulari cù i so cuntenuti di u servitore ?"
 
-#: ../src/interface/search.cpp:1733 ../src/interface/RemoteListView.cpp:1531
+#: ../src/interface/RemoteListView.cpp:1531 ../src/interface/search.cpp:1733
 #, c-format
 msgid "Really delete %d file from the server?"
 msgid_plural "Really delete %d files from the server?"
 msgstr[0] "Da veru, vulete caccià %d schedariu di u servitore ?"
 msgstr[1] "Da veru, vulete caccià %d schedarii di u servitore ?"
 
-#: ../src/interface/search.cpp:1741 ../src/interface/RemoteListView.cpp:1539
+#: ../src/interface/RemoteListView.cpp:1539 ../src/interface/search.cpp:1741
 #, c-format
 msgid "Really delete %s and %s from the server?"
 msgstr "Da veru, vulete caccià %s è %s di u servitore ?"
@@ -6515,7 +6515,7 @@ msgstr "Caratteri inaccettevule ricevuti in l’infurmazione di versione"
 msgid "Received multi-line response with more than %u lines."
 msgstr "Ricezzione d’una risposta multilinee cù più di %u linee."
 
-#: ../src/engine/sftp/list.cpp:131 ../src/engine/ftp/ftpcontrolsocket.cpp:113
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:113 ../src/engine/sftp/list.cpp:131
 msgid "Received too long response line from server, closing connection."
 msgstr ""
 "Linea di risposta troppu longa ricevuta da u servitore ; cunnessione chjosa."
@@ -6619,9 +6619,9 @@ msgstr ""
 "un chjassu esplicitu accettevule è accettatu da u tipu di servitore (%s) "
 "selezziunatu nant’à u situ parente."
 
+#: ../src/interface/sitemanager_dialog.cpp:935
 #: ../src/interface/bookmarks_dialog.cpp:546
 #: ../src/interface/bookmarks_dialog.cpp:551
-#: ../src/interface/sitemanager_dialog.cpp:935
 msgid "Remote path cannot be parsed. Make sure it is a valid absolute path."
 msgstr ""
 "U chjassu alluntanatu ùn pò micca esse determinatu. Assicuratevi ch’ellu hè "
@@ -6647,13 +6647,13 @@ msgstr "Risultati alluntanati :"
 msgid "Remote site:"
 msgstr "Situ alluntanatu :"
 
-#: ../src/interface/queueview_failed.cpp:35
 #: ../src/interface/queueview_successful.cpp:25
+#: ../src/interface/queueview_failed.cpp:35
 msgid "Remove &all"
 msgstr "Caccià &tuttu"
 
-#: ../src/interface/queueview_failed.cpp:39
 #: ../src/interface/queueview_successful.cpp:29
+#: ../src/interface/queueview_failed.cpp:39
 msgid "Remove &selected"
 msgstr "&Caccià l’elementi selezziunati"
 
@@ -6673,7 +6673,7 @@ msgstr "Rinuminà u cartulare selezziunatu"
 msgid "Rename selected files and directories"
 msgstr "Rinuminà i schedarii è i cartulari selezziunati"
 
-#: ../src/engine/sftp/rename.cpp:21 ../src/engine/ftp/rename.cpp:22
+#: ../src/engine/ftp/rename.cpp:22 ../src/engine/sftp/rename.cpp:21
 #, c-format
 msgid "Renaming '%s' to '%s'"
 msgstr "Rinuminà « %s » ver di « %s »"
@@ -6752,13 +6752,13 @@ msgstr ""
 "servitore impiega un furmatu sfarente di fine di linea chè quellu di u "
 "cliente."
 
-#: ../src/engine/sftp/list.cpp:32 ../src/engine/storj/list.cpp:26
-#: ../src/engine/ftp/list.cpp:68
+#: ../src/engine/ftp/list.cpp:68 ../src/engine/sftp/list.cpp:32
+#: ../src/engine/storj/list.cpp:26
 #, c-format
 msgid "Retrieving directory listing of \"%s\"..."
 msgstr "Ricuperazione di a lista di u cartulare « %s »…"
 
-#: ../src/engine/sftp/list.cpp:29 ../src/engine/ftp/list.cpp:65
+#: ../src/engine/ftp/list.cpp:65 ../src/engine/sftp/list.cpp:29
 msgid "Retrieving directory listing..."
 msgstr "Ricuperazione di a lista di cartulare…"
 
@@ -6826,7 +6826,7 @@ msgstr "S3 via IAM Identity Center (nanzu SSO) :"
 msgid "SFTP"
 msgstr "SFTP"
 
-#: ../src/interface/FileZilla.cpp:468
+#: ../src/interface/FileZilla.cpp:475
 msgid "SFTP support"
 msgstr "Permette SFTP"
 
@@ -6846,8 +6846,8 @@ msgstr ""
 msgid "SQLite:"
 msgstr "SQLite :"
 
-#: ../src/interface/asksavepassworddialog.cpp:45
 #: ../src/interface/settings/optionspage_passwords.cpp:47
+#: ../src/interface/asksavepassworddialog.cpp:45
 msgid "Sa&ve passwords protected by a master password"
 msgstr ""
 "Arregistrà e parolle d’intesa &prutette da una parolla d’intesa principale"
@@ -6860,8 +6860,8 @@ msgstr "Identicu à u sughjettu ; u certificatu hè auto-firmatu"
 msgid "Satellite:"
 msgstr "Satellitu :"
 
-#: ../src/interface/asksavepassworddialog.cpp:43
 #: ../src/interface/settings/optionspage_passwords.cpp:43
+#: ../src/interface/asksavepassworddialog.cpp:43
 msgid "Sav&e passwords"
 msgstr "&Arregistrà e parolle d’intesa"
 
@@ -6953,8 +6953,8 @@ msgstr ""
 "Selezziunà un azzione predefinita à fà s’è u schedariu di destinazione d’un "
 "trasferimentu esiste dighjà."
 
-#: ../src/interface/edithandler.cpp:1882
 #: ../src/interface/settings/optionspage_edit.cpp:173
+#: ../src/interface/edithandler.cpp:1882
 msgid "Select default editor"
 msgstr "Selezziunà l’editore predefinitu"
 
@@ -7081,8 +7081,8 @@ msgstr "%s è %s selezziunati. Dimensione tutale : %s"
 msgid "Selected %s and %s. Total size: At least %s"
 msgstr "%s è %s selezziunati. Dimensione tutale : Almenu %s"
 
-#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 msgid "Selected editor does not exist."
 msgstr "L’editore selezziunatu ùn esiste micca."
 
@@ -7267,8 +7267,8 @@ msgstr "Cudificazione per a cunnessione servitore à cliente :"
 msgid "Server/Local file"
 msgstr "Servitore / Schedariu lucale"
 
-#: ../src/interface/edithandler.cpp:810
 #: ../src/interface/manual_transfer.cpp:133
+#: ../src/interface/edithandler.cpp:810
 msgid "Server:"
 msgstr "Servitore :"
 
@@ -7280,7 +7280,7 @@ msgstr "Detaglii di a sessione"
 msgid "Set &Priority"
 msgstr "Definisce a &priurità"
 
-#: ../src/engine/sftp/chmod.cpp:18 ../src/engine/ftp/chmod.cpp:18
+#: ../src/engine/ftp/chmod.cpp:18 ../src/engine/sftp/chmod.cpp:18
 #, c-format
 msgid "Setting permissions of '%s' to '%s'"
 msgstr "Definizione di i permessi da « %s » à « %s »"
@@ -7354,6 +7354,9 @@ msgstr "Ghjestiunariu di siti"
 msgid "Site Manager - Cannot remember password"
 msgstr "Ghjestiunariu di siti - Ùn si pò arricurdassi di a parolla d’intesa"
 
+#: ../src/interface/sitemanager_dialog.cpp:937
+#: ../src/interface/sitemanager_dialog.cpp:946
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/sitemanager_controls.cpp:706
 #: ../src/interface/sitemanager_controls.cpp:717
 #: ../src/interface/sitemanager_controls.cpp:775
@@ -7370,9 +7373,6 @@ msgstr "Ghjestiunariu di siti - Ùn si pò arricurdassi di a parolla d’intesa"
 #: ../src/interface/sitemanager_controls.cpp:1723
 #: ../src/interface/sitemanager_controls.cpp:1737
 #: ../src/interface/sitemanager_controls.cpp:1761
-#: ../src/interface/sitemanager_dialog.cpp:937
-#: ../src/interface/sitemanager_dialog.cpp:946
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid "Site Manager - Invalid data"
 msgstr "Ghjestiunariu di siti - Dati inaccettevule"
 
@@ -7444,8 +7444,8 @@ msgstr ""
 "Certi schedarii sò sempre in corsu di mudificazione o anu bisognu d’esse "
 "incaricati."
 
-#: ../src/interface/netconfwizard.cpp:130
 #: ../src/interface/settings/optionspage_connection_passive.cpp:34
+#: ../src/interface/netconfwizard.cpp:130
 msgid ""
 "Some misconfigured remote servers which are behind a router, may reply with "
 "their local IP address."
@@ -7493,8 +7493,8 @@ msgstr "Schedariu d’origine :"
 msgid "Speed Limits"
 msgstr "Limiti di vitezza per i trasferimenti"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:71
 #: ../src/interface/speedlimits_dialog.cpp:41
+#: ../src/interface/settings/optionspage_transfer.cpp:71
 msgid "Speed limits"
 msgstr "Limiti di vitezza per i trasferimenti"
 
@@ -7537,16 +7537,14 @@ msgstr "Principià cù l’apertura di u Ghjestiunariu di siti"
 msgid "Started update check on %s\n"
 msgstr "Iniziu di u cuntrolu autumaticu di e nove versioni in %s\n"
 
-#: ../src/engine/sftp/filetransfer.cpp:36
+#: ../src/engine/ftp/filetransfer.cpp:46 ../src/engine/sftp/filetransfer.cpp:36
 #: ../src/engine/storj/file_transfer.cpp:40
-#: ../src/engine/ftp/filetransfer.cpp:46
 #, c-format
 msgid "Starting download of %s"
 msgstr "Lanciu di u scaricamentu di %s"
 
-#: ../src/engine/sftp/filetransfer.cpp:39
+#: ../src/engine/ftp/filetransfer.cpp:49 ../src/engine/sftp/filetransfer.cpp:39
 #: ../src/engine/storj/file_transfer.cpp:43
-#: ../src/engine/ftp/filetransfer.cpp:49
 #, c-format
 msgid "Starting upload of %s"
 msgstr "Lanciu di l’incaricamentu di %s"
@@ -7559,7 +7557,7 @@ msgstr "Lancia u situ lucale in u chjassu indicatu"
 msgid "State or province:"
 msgstr "Statu o pruvincia :"
 
-#: ../src/interface/edithandler.cpp:1394 ../src/interface/queue.cpp:1330
+#: ../src/interface/queue.cpp:1330 ../src/interface/edithandler.cpp:1394
 msgid "Status"
 msgstr "Statu"
 
@@ -7589,7 +7587,7 @@ msgstr "Storj (impieghendu a chjave API eridita)"
 msgid "Storj - Decentralized Cloud Storage"
 msgstr "Storj - Allucamentu diccentralizatu nant’à u nivulu"
 
-#: ../src/interface/FileZilla.cpp:475
+#: ../src/interface/FileZilla.cpp:482
 msgid "Storj support"
 msgstr "Permette Storj"
 
@@ -7621,14 +7619,14 @@ msgstr ""
 "I liami simbolichi (symlink) ver di i schedarii ùn sò micca affettati da sta "
 "scelta, chì tale liami sò sempre squassati."
 
-#: ../src/interface/state.cpp:286 ../src/interface/state.cpp:319
-#: ../src/interface/state.cpp:326 ../src/interface/state.cpp:337
-#: ../src/interface/state.cpp:436 ../src/interface/state.cpp:444
-#: ../src/interface/state.cpp:452 ../src/interface/state.cpp:1107
-#: ../src/interface/state.cpp:1172 ../src/interface/state.cpp:1180
-#: ../src/interface/state.cpp:1187 ../src/interface/state.cpp:1196
-#: ../src/interface/state.cpp:1203 ../src/interface/state.cpp:1239
-#: ../src/interface/toolbar.cpp:113
+#: ../src/interface/toolbar.cpp:113 ../src/interface/state.cpp:286
+#: ../src/interface/state.cpp:319 ../src/interface/state.cpp:326
+#: ../src/interface/state.cpp:337 ../src/interface/state.cpp:436
+#: ../src/interface/state.cpp:444 ../src/interface/state.cpp:452
+#: ../src/interface/state.cpp:1107 ../src/interface/state.cpp:1172
+#: ../src/interface/state.cpp:1180 ../src/interface/state.cpp:1187
+#: ../src/interface/state.cpp:1196 ../src/interface/state.cpp:1203
+#: ../src/interface/state.cpp:1239
 msgid "Synchronized browsing"
 msgstr "Sfugliendu sincrunizatu"
 
@@ -7641,10 +7639,11 @@ msgstr "Avà, u sfugliendu sincrunizatu ùn hè più attivu."
 msgid "Syntax error"
 msgstr "Sbagliu di sintassa"
 
-#: ../src/interface/Mainfrm.cpp:2735 ../src/interface/Mainfrm.cpp:2777
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
-#: ../src/interface/cmdline.cpp:104
+#: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
+#: ../src/interface/Mainfrm.cpp:2908
 msgid "Syntax error in command line"
 msgstr "Sbagliu di sintassa in a linea di cumanda"
 
@@ -7693,7 +7692,7 @@ msgstr ""
 msgid "TTL expired"
 msgstr "TTL scadutu"
 
-#: ../src/interface/FileZilla.cpp:344
+#: ../src/interface/FileZilla.cpp:351
 msgid "TabFTP Error"
 msgstr ""
 
@@ -7723,7 +7722,7 @@ msgstr "U schedariu di destinazione esiste dighjà"
 msgid "Target file:"
 msgstr "Schedariu di destinazione :"
 
-#: ../src/interface/file_utils.cpp:407 ../src/interface/RemoteListView.cpp:2908
+#: ../src/interface/RemoteListView.cpp:2908 ../src/interface/file_utils.cpp:407
 msgid "Target filename already exists!"
 msgstr "U nome di u schedariu di destinazione esiste dighjà !"
 
@@ -7830,8 +7829,8 @@ msgstr "L’editore predefinitu per stu tipu di schedariu hè :"
 msgid "The entered filter name already exists, please choose a different name."
 msgstr "U nome di filtru indicatu esiste dighjà, sciglite un altru nome."
 
-#: ../src/interface/asksavepassworddialog.cpp:99
 #: ../src/interface/settings/optionspage_passwords.cpp:200
+#: ../src/interface/asksavepassworddialog.cpp:99
 msgid "The entered passwords are not the same."
 msgstr "E parolle d’intesa scrite ùn sò micca listesse."
 
@@ -7902,7 +7901,7 @@ msgstr ""
 "U schedariu « %s » ùn pò micca esse apertu :\n"
 "A cumanda assuciata hà fiascatu"
 
-#: ../src/interface/sitemanager_dialog.cpp:723 ../src/interface/import.cpp:91
+#: ../src/interface/import.cpp:91 ../src/interface/sitemanager_dialog.cpp:723
 #, c-format
 msgid ""
 "The file '%s' has been created by a more recent version of TabFTP.\n"
@@ -7991,8 +7990,8 @@ msgstr ""
 "U portu dispunibule u più bassu deve esse inferiore o uguale à u portu u più "
 "altu."
 
-#: ../src/interface/asksavepassworddialog.cpp:104
 #: ../src/interface/settings/optionspage_passwords.cpp:209
+#: ../src/interface/asksavepassworddialog.cpp:104
 msgid "The master password needs to be at least 8 characters long."
 msgstr "A parolle d’intesa principale deve cuntene almenu 8 caratteri."
 
@@ -8372,8 +8371,8 @@ msgstr "Appruvà stu servitore è cuntinuà a cunnessione ?"
 msgid "Try again"
 msgstr "Pruvà torna"
 
-#: ../src/interface/edithandler.cpp:1392
 #: ../src/interface/bookmarks_dialog.cpp:65
+#: ../src/interface/edithandler.cpp:1392
 msgid "Type"
 msgstr "Tipu"
 
@@ -8412,9 +8411,9 @@ msgstr ""
 msgid "Unit:"
 msgstr "Unità :"
 
-#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/interface/verifyhostkeydialog.cpp:63
 #: ../src/interface/sftp_crypt_info_dlg.cpp:31
+#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/engine/sizeformatting.cpp:147
 msgid "Unknown"
 msgstr "Scunnisciutu"
@@ -8597,8 +8596,8 @@ msgstr "Impiegà l’editore &persunalizatu :"
 msgid "Use &default editor for text files"
 msgstr "Impiegà l’editore pre&definitu per i schedarii di testu"
 
-#: ../src/interface/bookmarks_dialog.cpp:102
 #: ../src/interface/sitemanager_dialog.cpp:282
+#: ../src/interface/bookmarks_dialog.cpp:102
 msgid "Use &synchronized browsing"
 msgstr "Impiegà u sfugliendu &sincrunizatu"
 
@@ -8650,8 +8649,8 @@ msgstr "Impiegà sta stesa di porti :"
 msgid "Use the server's external IP address instead"
 msgstr "Impiegà piuttostu l’indirizzu IP esternu di u servitore"
 
-#: ../src/interface/netconfwizard.cpp:153
 #: ../src/interface/settings/optionspage_connection_active.cpp:82
+#: ../src/interface/netconfwizard.cpp:153
 msgid ""
 "Use this if you're behind a router and have a static external IP address."
 msgstr ""
@@ -8973,8 +8972,8 @@ msgstr "Ci vole à stampittà un cartulare alluntanatu."
 msgid "You have to enter a resolver."
 msgstr "Ci vole à stampittà una risuluzione."
 
-#: ../src/interface/netconfwizard.cpp:337
 #: ../src/interface/settings/optionspage_connection_active.cpp:175
+#: ../src/interface/netconfwizard.cpp:337
 msgid "You have to enter a valid IPv4 address."
 msgstr "Ci vole à stampittà un indirizzu IPv4 accettevule."
 
@@ -9044,17 +9043,17 @@ msgstr "Ci vole à stampittà un valore."
 msgid "You need to enter an access grant."
 msgstr "Ci vole à stampittà un dirittu d’accessu."
 
+#: ../src/interface/sitemanager_dialog.cpp:946
 #: ../src/interface/bookmarks_dialog.cpp:142
 #: ../src/interface/bookmarks_dialog.cpp:561
-#: ../src/interface/sitemanager_dialog.cpp:946
 msgid "You need to enter at least one path, empty bookmarks are not supported."
 msgstr ""
 "Ci vole à stampittà almenu un chjassu, chì l’indette viote ùn sò micca "
 "accettate."
 
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/bookmarks_dialog.cpp:148
 #: ../src/interface/bookmarks_dialog.cpp:567
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid ""
 "You need to enter both a local and a remote path to enable synchronized "
 "browsing for this bookmark."

@@ -2835,8 +2835,61 @@ void CMainFrame::HandleForwardedCommandLine(std::vector<std::wstring> const& arg
 		}
 	}
 
-	// Every forwarded request gets its own remote tab (this is what TabShell's
-	// "open in TabFTP" relies on); the freshly created tab becomes the current context.
+	// Resolve the requested target site (site manager entry or URL) first so we
+	// can reuse an already-open tab instead of opening a duplicate connection.
+	Site targetSite;
+	CServerPath targetPath;
+	Bookmark targetBookmark;
+	bool haveSite = false;
+
+	if (!siteName.empty()) {
+		auto const data = CSiteManager::GetSiteByPath(options_, siteName);
+		if (data.first) {
+			targetSite = *data.first;
+			targetBookmark = data.second;
+			haveSite = true;
+		}
+	}
+
+	if (!haveSite && !url.empty()) {
+		std::wstring error;
+		Site parsed;
+		if (logontype == L"ask") {
+			parsed.SetLogonType(LogonType::ask);
+		}
+		else if (logontype == L"interactive") {
+			parsed.SetLogonType(LogonType::interactive);
+		}
+
+		if (!parsed.ParseUrl(url, 0, std::wstring(), std::wstring(), error, targetPath)) {
+			wxString str = _("Parameter not a valid URL");
+			str += _T("\n") + error;
+			wxMessageBoxEx(error, _("Syntax error in command line"));
+			return;
+		}
+
+		if (options_.get_int(OPTION_DEFAULT_KIOSKMODE) && parsed.credentials.logonType_ == LogonType::normal) {
+			parsed.SetLogonType(LogonType::ask);
+			CLoginManager::Get().RememberPassword(parsed);
+		}
+
+		targetSite = parsed;
+		targetBookmark.m_remoteDir = targetPath;
+		haveSite = true;
+	}
+
+	// Repeated jumps from TabShell for the same site must not open duplicate
+	// connections: activate the existing tab (if any) and only apply the
+	// requested local directory to it.
+	if (haveSite && GetContextControl() && GetContextControl()->ActivateTabForSite(targetSite)) {
+		CState* pExisting = CContextManager::Get()->GetCurrentContext();
+		if (!localDir.empty() && wxDir::Exists(localDir) && pExisting) {
+			pExisting->SetLocalDir(localDir);
+		}
+		return;
+	}
+
+	// Fresh remote tab for this forwarded request; it becomes the current context.
 	if (GetContextControl()) {
 		GetContextControl()->CreateRemoteTab();
 	}
@@ -2861,40 +2914,8 @@ void CMainFrame::HandleForwardedCommandLine(std::vector<std::wstring> const& arg
 		return;
 	}
 
-	if (!siteName.empty()) {
-		auto const data = CSiteManager::GetSiteByPath(options_, siteName);
-		if (data.first) {
-			ConnectToSite(*data.first, data.second, pState);
-			return;
-		}
-	}
-
-	if (!url.empty()) {
-		std::wstring error;
-		Site site;
-		if (logontype == L"ask") {
-			site.SetLogonType(LogonType::ask);
-		}
-		else if (logontype == L"interactive") {
-			site.SetLogonType(LogonType::interactive);
-		}
-
-		CServerPath path;
-		if (!site.ParseUrl(url, 0, std::wstring(), std::wstring(), error, path)) {
-			wxString str = _("Parameter not a valid URL");
-			str += _T("\n") + error;
-			wxMessageBoxEx(error, _("Syntax error in command line"));
-			return;
-		}
-
-		if (options_.get_int(OPTION_DEFAULT_KIOSKMODE) && site.credentials.logonType_ == LogonType::normal) {
-			site.SetLogonType(LogonType::ask);
-			CLoginManager::Get().RememberPassword(site);
-		}
-
-		Bookmark bm;
-		bm.m_remoteDir = path;
-		ConnectToSite(site, bm, pState);
+	if (haveSite) {
+		ConnectToSite(targetSite, targetBookmark, pState);
 	}
 }
 

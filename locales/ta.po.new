@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FileZilla\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2026-01-16 20:13+0800\n"
+"POT-Creation-Date: 2027-01-01 20:28+0800\n"
 "PO-Revision-Date: 2025-04-08 19:38\n"
 "Last-Translator: தமிழ்நேரம் <https://TamilNeram.github.io>\n"
 "Language-Team: தமிழ்\n"
@@ -49,18 +49,18 @@ msgid_plural "%d directories"
 msgstr[0] "%d அடைவு"
 msgstr[1] "%d அடைவுகள்"
 
-#: ../src/interface/search.cpp:1331 ../src/interface/search.cpp:1740
-#: ../src/interface/RemoteListView.cpp:1538
+#: ../src/interface/RemoteListView.cpp:1538 ../src/interface/search.cpp:1331
+#: ../src/interface/search.cpp:1740
 #, c-format
 msgid "%d directory with its contents"
 msgid_plural "%d directories with their contents"
 msgstr[0] "%d அடைவு அதன் உள்ளடக்கங்கள்"
 msgstr[1] "%d அடைவுகள் அதன் உள்ளடக்கங்கள்"
 
-#: ../src/interface/search.cpp:1330 ../src/interface/search.cpp:1739
-#: ../src/interface/filelist_statusbar.cpp:59
-#: ../src/interface/filelist_statusbar.cpp:84
 #: ../src/interface/RemoteListView.cpp:1537
+#: ../src/interface/filelist_statusbar.cpp:59
+#: ../src/interface/filelist_statusbar.cpp:84 ../src/interface/search.cpp:1330
+#: ../src/interface/search.cpp:1739
 #, c-format
 msgid "%d file"
 msgid_plural "%d files"
@@ -149,7 +149,7 @@ msgid_plural "%s bytes"
 msgstr[0] "%s பைட்"
 msgstr[1] "%s பைட்டுகள்"
 
-#: ../src/interface/FileZilla.cpp:488
+#: ../src/interface/FileZilla.cpp:495
 #, c-format
 msgid ""
 "%s could not be found. Without this component of TabFTP, %s will not work.\n"
@@ -205,9 +205,9 @@ msgstr "கணக்கு அடையாளம்:"
 msgid "&Account:"
 msgstr "கணக்கு:"
 
+#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 #: ../src/interface/netconfwizard.cpp:111
 #: ../src/interface/sitemanager_controls.cpp:1309
-#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 msgid "&Active"
 msgstr "செயலில்"
 
@@ -277,8 +277,9 @@ msgstr "பயன்பாட்டு முதன்மை அடையாள�
 msgid "&Ask your operating system for the external IP address"
 msgstr "வெளிப்புற இநெ முகவரிக்கு உங்கள் இயக்க முறைமையை கேள்"
 
-#: ../src/interface/statusbar.cpp:578 ../src/interface/menu_bar.cpp:100
+#: ../src/interface/menu_bar.cpp:100
 #: ../src/interface/settings/optionspage_filetype.cpp:48
+#: ../src/interface/statusbar.cpp:578
 msgid "&Auto"
 msgstr "தானியங்கி"
 
@@ -290,8 +291,9 @@ msgstr "தானாகக் கண்டறி"
 msgid "&Background color:"
 msgstr "பின்னணி நிறம்:"
 
-#: ../src/interface/statusbar.cpp:580 ../src/interface/menu_bar.cpp:102
+#: ../src/interface/menu_bar.cpp:102
 #: ../src/interface/settings/optionspage_filetype.cpp:52
+#: ../src/interface/statusbar.cpp:580
 msgid "&Binary"
 msgstr "இருமம்"
 
@@ -310,11 +312,11 @@ msgstr "புத்தககுறிகள்"
 msgid "&Browse"
 msgstr "உலாவு"
 
-#: ../src/interface/search.cpp:1343 ../src/interface/edithandler.cpp:1792
-#: ../src/interface/bookmarks_dialog.cpp:94
-#: ../src/interface/sitemanager_controls.cpp:1144
 #: ../src/interface/sitemanager_dialog.cpp:277
 #: ../src/interface/settings/optionspage_edit.cpp:71
+#: ../src/interface/search.cpp:1343 ../src/interface/bookmarks_dialog.cpp:94
+#: ../src/interface/edithandler.cpp:1792
+#: ../src/interface/sitemanager_controls.cpp:1144
 msgid "&Browse..."
 msgstr "உலாவு..."
 
@@ -362,14 +364,14 @@ msgstr "தள நிர்வாகிக்கு நடப்பு இணை
 msgid "&Copy to clipboard"
 msgstr "இடைநிலைப் பலகைக்கு நகலெடு"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "&Create directory"
 msgstr "அடைவை உருவாக்கு"
 
-#: ../src/interface/context_control.cpp:653
+#: ../src/interface/context_control.cpp:666
 msgid "&Create new tab"
 msgstr "புதிய தாவலை உருவாக்கவும்"
 
@@ -393,11 +395,10 @@ msgstr "இயல்புநிலை கோப்பு உள்ளது ச
 msgid "&Delay between failed login attempts:"
 msgstr "தோல்வியுற்ற உள்நுழைவு முயற்சிகளுக்கு இடையில் தாமதம்:"
 
+#: ../src/interface/sitemanager_dialog.cpp:334
 #: ../src/interface/LocalTreeView.cpp:1167
 #: ../src/interface/bookmarks_dialog.cpp:333
-#: ../src/interface/filteredit.cpp:100
-#: ../src/interface/sitemanager_dialog.cpp:334
-#: ../src/interface/LocalListView.cpp:891
+#: ../src/interface/filteredit.cpp:100 ../src/interface/LocalListView.cpp:891
 msgid "&Delete"
 msgstr "அழி"
 
@@ -493,8 +494,8 @@ msgstr "தொகு"
 msgid "&Edit filter rules..."
 msgstr "வடிகட்டி விதிகள் திருத்து..."
 
-#: ../src/interface/statusbar.cpp:568 ../src/interface/menu_bar.cpp:71
-#: ../src/interface/menu_bar.cpp:110 ../src/interface/Mainfrm.cpp:2630
+#: ../src/interface/menu_bar.cpp:71 ../src/interface/menu_bar.cpp:110
+#: ../src/interface/statusbar.cpp:568 ../src/interface/Mainfrm.cpp:2630
 msgid "&Enable"
 msgstr "இயக்கு"
 
@@ -502,8 +503,8 @@ msgstr "இயக்கு"
 msgid "&Enable compression"
 msgstr "சுருக்கத்தை இயக்கு"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:73
 #: ../src/interface/speedlimits_dialog.cpp:56
+#: ../src/interface/settings/optionspage_transfer.cpp:73
 msgid "&Enable speed limits"
 msgstr "வேக வரம்புகளை இயங்கவும்"
 
@@ -527,8 +528,8 @@ msgstr "செயல்படுத்த"
 msgid "&Export Site Manager entries"
 msgstr "ஏற்றுமதி தள மேலாளர் உள்ளீடுகளை"
 
-#: ../src/interface/menu_bar.cpp:39
 #: ../src/interface/sitemanager_dialog.cpp:1919
+#: ../src/interface/menu_bar.cpp:39
 msgid "&Export..."
 msgstr "ஏற்றுமதி செய்க..."
 
@@ -618,8 +619,8 @@ msgstr "&HTTP/1.1 முறையைப் பயன்படுத்தி இ
 msgid "&Help"
 msgstr "உதவி"
 
-#: ../src/interface/menu_bar.cpp:76 ../src/interface/Mainfrm.cpp:2637
-#: ../src/interface/search.cpp:698
+#: ../src/interface/menu_bar.cpp:76 ../src/interface/search.cpp:698
+#: ../src/interface/Mainfrm.cpp:2637
 msgid "&Hide identical files"
 msgstr "சமமான கோப்புகளை மறை"
 
@@ -685,8 +686,8 @@ msgstr "ஒரே நேரத்தில் இணைப்புகளின�
 msgid "&Local directory tree"
 msgstr "உள்ளுர் அடைவு அதன் உள்ளடக்கங்கள்"
 
-#: ../src/interface/bookmarks_dialog.cpp:87
 #: ../src/interface/sitemanager_dialog.cpp:271
+#: ../src/interface/bookmarks_dialog.cpp:87
 msgid "&Local directory:"
 msgstr "உள்ளூர் அடைவு:"
 
@@ -762,14 +763,14 @@ msgstr "புதிய பதிப்பு கிடைக்கும்!"
 msgid "&Next >"
 msgstr "அடுத்தது>"
 
-#: ../src/interface/edithandler.cpp:834 ../src/interface/edithandler.cpp:1215
-#: ../src/interface/dialogex.cpp:325
+#: ../src/interface/dialogex.cpp:325 ../src/interface/edithandler.cpp:834
+#: ../src/interface/edithandler.cpp:1215
 msgid "&No"
 msgstr "இல்லை"
 
-#: ../src/interface/QueueView.cpp:1822
 #: ../src/interface/settings/optionspage_proxy.cpp:48
 #: ../src/interface/settings/optionspage_ftpproxy.cpp:49
+#: ../src/interface/QueueView.cpp:1822
 msgid "&None"
 msgstr "எதுவுமில்லை"
 
@@ -781,22 +782,21 @@ msgstr "இயல்பு"
 msgid "&Numeric value:"
 msgstr "எண் மதிப்பு:"
 
+#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/inputdialog.cpp:27
+#: ../src/interface/verifyhostkeydialog.cpp:73
+#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/manual_transfer.cpp:179
+#: ../src/interface/osx_sandbox_userdirs.cpp:311
+#: ../src/interface/asksavepassworddialog.cpp:65
 #: ../src/interface/verifycertdialog.cpp:636
 #: ../src/interface/verifycertdialog.cpp:706
-#: ../src/interface/asksavepassworddialog.cpp:65
-#: ../src/interface/inputdialog.cpp:27
-#: ../src/interface/bookmarks_dialog.cpp:338
-#: ../src/interface/clearprivatedata.cpp:52
-#: ../src/interface/verifyhostkeydialog.cpp:73
-#: ../src/interface/manual_transfer.cpp:179
-#: ../src/interface/chmoddialog.cpp:155
-#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/bookmarks_dialog.cpp:338 ../src/interface/dialogex.cpp:313
 #: ../src/interface/loginmanager.cpp:71 ../src/interface/loginmanager.cpp:237
-#: ../src/interface/loginmanager.cpp:348 ../src/interface/dialogex.cpp:313
-#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/loginmanager.cpp:348 ../src/interface/chmoddialog.cpp:155
 #: ../src/interface/fileexistsdlg.cpp:100
-#: ../src/interface/osx_sandbox_userdirs.cpp:311
-#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/clearprivatedata.cpp:52
 msgid "&OK"
 msgstr "சரி"
 
@@ -875,8 +875,8 @@ msgstr ""
 msgid "&Remember password until TabFTP is closed"
 msgstr ""
 
-#: ../src/interface/bookmarks_dialog.cpp:98
 #: ../src/interface/sitemanager_dialog.cpp:279
+#: ../src/interface/bookmarks_dialog.cpp:98
 msgid "&Remote directory:"
 msgstr "தொலைநிலை அடைவு:"
 
@@ -896,17 +896,17 @@ msgstr "அகற்று"
 msgid "&Remove key"
 msgstr "திறவுகோல் அகற்று"
 
-#: ../src/interface/QueueView.cpp:1809
 #: ../src/interface/osx_sandbox_userdirs.cpp:306
+#: ../src/interface/QueueView.cpp:1809
 msgid "&Remove selected"
 msgstr "தேர்ந்தெடுக்கப்பட்டது நீக்கு"
 
-#: ../src/interface/LocalTreeView.cpp:1168
-#: ../src/interface/bookmarks_dialog.cpp:332
-#: ../src/interface/filteredit.cpp:101 ../src/interface/RemoteListView.cpp:1183
-#: ../src/interface/RemoteTreeView.cpp:910
 #: ../src/interface/sitemanager_dialog.cpp:333
-#: ../src/interface/LocalListView.cpp:892
+#: ../src/interface/RemoteListView.cpp:1183
+#: ../src/interface/LocalTreeView.cpp:1168
+#: ../src/interface/RemoteTreeView.cpp:910
+#: ../src/interface/bookmarks_dialog.cpp:332
+#: ../src/interface/filteredit.cpp:101 ../src/interface/LocalListView.cpp:892
 msgid "&Rename"
 msgstr "மறுபெயரிடுக"
 
@@ -1156,7 +1156,7 @@ msgstr "பதிப்பு 3"
 msgid "&View"
 msgstr "காண்க"
 
-#: ../src/interface/search.cpp:1274 ../src/interface/RemoteListView.cpp:1173
+#: ../src/interface/RemoteListView.cpp:1173 ../src/interface/search.cpp:1274
 msgid "&View/Edit"
 msgstr "காண்க/திருத்து"
 
@@ -1172,8 +1172,8 @@ msgstr "புதுப்பித்தல்களுக்கு சோத�
 msgid "&Write"
 msgstr "எழுது"
 
-#: ../src/interface/edithandler.cpp:831 ../src/interface/edithandler.cpp:1212
-#: ../src/interface/dialogex.cpp:321
+#: ../src/interface/dialogex.cpp:321 ../src/interface/edithandler.cpp:831
+#: ../src/interface/edithandler.cpp:1212
 msgid "&Yes"
 msgstr "ஆம்"
 
@@ -1253,10 +1253,10 @@ msgstr "(எடுத்துக்காட்டு:%H-%M-%S)"
 msgid "(example: %Y-%m-%d)"
 msgstr "(எடுத்துக்காட்டு:%Y-%m-%d)"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:84
-#: ../src/interface/settings/optionspage_transfer.cpp:92
 #: ../src/interface/speedlimits_dialog.cpp:68
 #: ../src/interface/speedlimits_dialog.cpp:72
+#: ../src/interface/settings/optionspage_transfer.cpp:84
+#: ../src/interface/settings/optionspage_transfer.cpp:92
 #, c-format
 msgid "(in %s/s)"
 msgstr "(%s/நொ இல்)"
@@ -1371,8 +1371,8 @@ msgstr "உள்ளிட்ட பெயருடன் ஒரு புத்
 msgid "A default editor needs to be set."
 msgstr "இயல்புநிலை திருத்தி அமைக்கப்பட வேண்டும்."
 
-#: ../src/interface/state.cpp:919 ../src/interface/RemoteListView.cpp:272
-#: ../src/interface/RemoteTreeView.cpp:115
+#: ../src/interface/RemoteListView.cpp:272
+#: ../src/interface/RemoteTreeView.cpp:115 ../src/interface/state.cpp:919
 msgid "A directory cannot be dragged into one of its subdirectories."
 msgstr "ஒரு அடைவு அதன் துணை அடைவுகளில் ஒன்றை இழுக்க முடியாது."
 
@@ -1398,7 +1398,7 @@ msgstr ""
 "அந்த பெயருடன் ஒரு கோப்பு இன்னும் திருத்தப்பட்டு வருகிறது. தயவுசெய்து அதை மூடிவிட்டு "
 "மீண்டும் முயற்சிக்கவும்."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid ""
 "A local filename could not be decoded.\n"
 "Please make sure the LC_CTYPE (or LC_ALL) environment variable is set "
@@ -1411,8 +1411,8 @@ msgstr ""
 "இந்த சிக்கலைச் சரிசெய்யாமல், கோப்புகளை கோப்பு பட்டியல்களில் காணக்முடியாது.\n"
 "மேலும் முன்னறிவிப்பை இந்த அமர்வு காட்டப்படாது."
 
-#: ../src/interface/asksavepassworddialog.cpp:61
 #: ../src/interface/settings/optionspage_passwords.cpp:60
+#: ../src/interface/asksavepassworddialog.cpp:61
 msgid ""
 "A lost master password cannot be recovered! Please thoroughly memorize your "
 "password."
@@ -1449,8 +1449,9 @@ msgstr ""
 "ஒரு ரிமோட் ஆபரேஷன் முன்னேற்றம் அடைந்து, ஒத்திசைக்கப்பட்ட உலாவல் இயக்கப்பட்டது.\n"
 "ஒத்திசைக்கப்பட்ட உலாவல் முடக்க, உள்ளூர் கோப்பகத்தை மாற்றியமைக்கவா?"
 
-#: ../src/interface/statusbar.cpp:579 ../src/interface/menu_bar.cpp:101
+#: ../src/interface/menu_bar.cpp:101
 #: ../src/interface/settings/optionspage_filetype.cpp:50
+#: ../src/interface/statusbar.cpp:579
 msgid "A&SCII"
 msgstr "அதகுதப"
 
@@ -1837,8 +1838,8 @@ msgstr "கரும்பலகையில்"
 msgid "Blue"
 msgstr "நீலம்"
 
-#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 #: ../src/interface/sitemanager_dialog.cpp:388
+#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 msgid "Bookmark"
 msgstr "புத்தகக்குறி"
 
@@ -1885,12 +1886,12 @@ msgstr "அனைத்தையும் அழி"
 msgid "C&omparative search"
 msgstr "ஒப்பீட்டு தேடல்"
 
-#: ../src/interface/search.cpp:1282 ../src/interface/RemoteListView.cpp:1184
+#: ../src/interface/RemoteListView.cpp:1184 ../src/interface/search.cpp:1282
 #: ../src/interface/RemoteTreeView.cpp:911
 msgid "C&opy URL(s) to clipboard"
 msgstr "முகவரி (களை) இடைநிலைப் பலகைக்கு நகலெடு"
 
-#: ../src/interface/search.cpp:1278 ../src/interface/RemoteListView.cpp:1185
+#: ../src/interface/RemoteListView.cpp:1185 ../src/interface/search.cpp:1278
 #: ../src/interface/RemoteTreeView.cpp:912
 msgid "C&opy URL(s) with password to clipboard"
 msgstr "இடைநிலைப் பலகைக்கு கடவுச்சொல் மூலம் முகவரி (கள்) ஐ நகலெடு"
@@ -1915,26 +1916,26 @@ msgstr "மைசெபி நற்பண்புகள்:"
 msgid "Calculating timezone offset of server..."
 msgstr "சேவையகத்தின் நேரமண்டலத்தை கணக்கிடுகிறது..."
 
+#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/sitemanager_dialog.cpp:349
+#: ../src/interface/inputdialog.cpp:31
+#: ../src/interface/verifyhostkeydialog.cpp:77
+#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/manual_transfer.cpp:184
+#: ../src/interface/osx_sandbox_userdirs.cpp:315
+#: ../src/interface/settings/settingsdialog.cpp:75
+#: ../src/interface/asksavepassworddialog.cpp:69
 #: ../src/interface/verifycertdialog.cpp:393
 #: ../src/interface/verifycertdialog.cpp:643
 #: ../src/interface/verifycertdialog.cpp:713
-#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
-#: ../src/interface/asksavepassworddialog.cpp:69
-#: ../src/interface/inputdialog.cpp:31
-#: ../src/interface/bookmarks_dialog.cpp:342
-#: ../src/interface/clearprivatedata.cpp:56 ../src/interface/listctrlex.cpp:745
-#: ../src/interface/verifyhostkeydialog.cpp:77
-#: ../src/interface/manual_transfer.cpp:184
-#: ../src/interface/chmoddialog.cpp:160 ../src/interface/filteredit.cpp:143
-#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/bookmarks_dialog.cpp:342 ../src/interface/dialogex.cpp:317
 #: ../src/interface/loginmanager.cpp:75 ../src/interface/loginmanager.cpp:241
-#: ../src/interface/loginmanager.cpp:353 ../src/interface/dialogex.cpp:317
-#: ../src/interface/sitemanager_dialog.cpp:349
-#: ../src/interface/settings/settingsdialog.cpp:75
-#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/loginmanager.cpp:353 ../src/interface/chmoddialog.cpp:160
+#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
+#: ../src/interface/listctrlex.cpp:745 ../src/interface/filteredit.cpp:143
 #: ../src/interface/fileexistsdlg.cpp:104
-#: ../src/interface/osx_sandbox_userdirs.cpp:315
-#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/clearprivatedata.cpp:56
 msgid "Cancel"
 msgstr "ரத்துசெய்"
 
@@ -1961,7 +1962,7 @@ msgid ""
 "in progress."
 msgstr "கோப்பகத்தை மாற்ற முடியாது, முன்பே ஒத்திசைக்கப்பட்ட உலாவல் செயல்பாடு உள்ளது."
 
-#: ../src/interface/context_control.cpp:468
+#: ../src/interface/context_control.cpp:481
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1969,7 +1970,7 @@ msgstr ""
 "பிஸியாக இருக்கும் போது தாவலை மூட முடியவில்லை.\n"
 "நடப்பு செயல்பாடு மற்றும் மூட தாவலை ரத்துசெய்?"
 
-#: ../src/interface/context_control.cpp:600
+#: ../src/interface/context_control.cpp:613
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2011,8 +2012,8 @@ msgstr ""
 msgid "Cannot load key file"
 msgstr "திறவுகோல் கோப்பை ஏற்ற முடியவில்லை"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Cannot rename entry"
 msgstr "நுழைவு மறுபெயரிட முடியாது"
 
@@ -2092,7 +2093,7 @@ msgstr "கோப்பு குணங்கள் மாற்று"
 msgid "Change the file permissions."
 msgstr "கோப்பு அனுமதிகளை மாற்றவும்."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid "Character encoding issue"
 msgstr "எழுத்து குறியாக்க சிக்கல்"
 
@@ -2162,9 +2163,9 @@ msgstr "ஒரு திறவுகோல் கோப்பைத் தேர
 msgid "Choose the default local directory"
 msgstr "இயல்புநிலை உள்ளமை கோப்பகத்தை தேர்வு செய்யவும்"
 
+#: ../src/interface/sitemanager_dialog.cpp:1987
 #: ../src/interface/bookmarks_dialog.cpp:195
 #: ../src/interface/bookmarks_dialog.cpp:487
-#: ../src/interface/sitemanager_dialog.cpp:1987
 msgid "Choose the local directory"
 msgstr "உள்ளூர் கோப்பகத்தைத் தேர்வு செய்க"
 
@@ -2172,7 +2173,7 @@ msgstr "உள்ளூர் கோப்பகத்தைத் தேர்�
 msgid "Cipher:"
 msgstr "சைபர்:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:655
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
 msgid "Cl&ose tab"
 msgstr "தாவலை மூடு"
 
@@ -2254,10 +2255,10 @@ msgstr "நெடுவரிசை அமைவு"
 msgid "Command and its arguments need to be properly quoted."
 msgstr "கட்டளை மற்றும் அதன் வாதங்களை சரியாக மேற்கோள் காட்ட வேண்டும்."
 
-#: ../src/interface/fzputtygen_interface.cpp:218
-#: ../src/interface/fzputtygen_interface.cpp:242
 #: ../src/interface/storj_key_interface.cpp:89
 #: ../src/interface/storj_key_interface.cpp:113
+#: ../src/interface/fzputtygen_interface.cpp:218
+#: ../src/interface/fzputtygen_interface.cpp:242
 msgid "Command failed"
 msgstr "கட்டளை தோல்வியடைந்தது"
 
@@ -2363,10 +2364,10 @@ msgstr ""
 msgid "Confirm deletion"
 msgstr "நீக்குதலை உறுதிப்படுத்துக"
 
-#: ../src/interface/file_utils.cpp:375 ../src/interface/search.cpp:1695
-#: ../src/interface/search.cpp:2110 ../src/interface/edithandler.cpp:1102
-#: ../src/interface/RemoteListView.cpp:1542
+#: ../src/interface/RemoteListView.cpp:1542 ../src/interface/search.cpp:1695
+#: ../src/interface/search.cpp:2110 ../src/interface/file_utils.cpp:375
 #: ../src/interface/RemoteTreeView.cpp:1092
+#: ../src/interface/edithandler.cpp:1102
 #: ../src/interface/LocalListView.cpp:2040
 msgid "Confirmation needed"
 msgstr "உறுதிப்படுத்தல் தேவை"
@@ -2406,13 +2407,13 @@ msgstr "இணைக்கிறது"
 msgid "Connecting to %s"
 msgstr "இணைக்கிறது %s"
 
-#: ../src/engine/ftp/logon.cpp:104 ../src/engine/controlsocket.cpp:878
+#: ../src/engine/controlsocket.cpp:878 ../src/engine/ftp/logon.cpp:104
 #, c-format
 msgid "Connecting to %s through %s proxy"
 msgstr "இணைக்கிறது %s மூலம் %s பதிலாள்"
 
-#: ../src/engine/sftp/connect.cpp:40 ../src/engine/storj/connect.cpp:33
-#: ../src/engine/controlsocket.cpp:818
+#: ../src/engine/controlsocket.cpp:818 ../src/engine/sftp/connect.cpp:40
+#: ../src/engine/storj/connect.cpp:33
 #, c-format
 msgid "Connecting to %s..."
 msgstr "%sக்கு இணைக்கிறது..."
@@ -2435,7 +2436,7 @@ msgstr "\"%s\" உடன் இணைப்பு முயற்சி தோ�
 msgid "Connection attempt failed with \"%s\"."
 msgstr "\"%s\" உடன் இணைப்பு முயற்சி தோல்வியடைந்தது."
 
-#: ../src/engine/engineprivate.cpp:723 ../src/engine/controlsocket.cpp:177
+#: ../src/engine/controlsocket.cpp:177 ../src/engine/engineprivate.cpp:723
 msgid "Connection attempt interrupted by user"
 msgstr "பயனரால் குறுக்கிட முயற்சி"
 
@@ -2567,7 +2568,7 @@ msgstr "கட்டளை சேவையக குறியீடாக்க�
 msgid "Could not convert private key"
 msgstr "தனிப்பட்ட திறவுகோலை மாற்ற முடியவில்லை"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
 msgid "Could not copy URLs"
 msgstr "முகவரி கள் நகலெடுக்க முடியவில்லை"
@@ -2625,7 +2626,7 @@ msgstr ""
 msgid "Could not establish connection to server"
 msgstr "சேவையகத்துடன் இணைப்பு நிறுவ முடியவில்லை"
 
-#: ../src/interface/FileZilla.cpp:343
+#: ../src/interface/FileZilla.cpp:350
 msgid ""
 "Could not find the resource files for TabFTP, closing TabFTP.\n"
 "You can specify the data directory of TabFTP by setting the FZ_DATADIR "
@@ -2636,8 +2637,8 @@ msgstr ""
 msgid "Could not generate custom login sequence."
 msgstr "தனிப்பயன் உள்நுழைவு வரிசையை உருவாக்க முடியவில்லை."
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Could not generate key"
 msgstr "திறவுகோல் உருவாக்க முடியவில்லை"
 
@@ -2745,9 +2746,9 @@ msgstr "'%s' அளவுகளைப் பெற முடியவில்�
 msgid "Could not open '%s'"
 msgstr "'%s' திறக்க முடியவில்லை"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
-#: ../src/interface/aboutdialog.cpp:222
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
+#: ../src/interface/aboutdialog.cpp:222
 msgid "Could not open clipboard"
 msgstr "கிளிப்போர்டை திறக்க முடியவில்லை"
 
@@ -2801,8 +2802,8 @@ msgstr "Fzstorj க்கு கட்டளை அனுப்ப முடி�
 msgid "Could not start transfer"
 msgstr "பரிமாற்றத்தைத் தொடங்க முடியவில்லை"
 
-#: ../src/interface/sitemanager.cpp:329
 #: ../src/interface/sitemanager_dialog.cpp:799
+#: ../src/interface/sitemanager.cpp:329
 #, c-format
 msgid ""
 "Could not write \"%s\", any changes to the Site Manager could not be saved: "
@@ -2820,16 +2821,16 @@ msgstr "\"%s\" என எழுத முடியவில்லை, புத�
 msgid "Could not write \"%s\", the global bookmarks could no be saved: %s"
 msgstr "\"%s\" என எழுத முடியவில்லை, உலகளாவிய புத்தகக்குறிகள் சேமிக்கப்படவில்லை: %s"
 
-#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #: ../src/interface/sitemanager_dialog.cpp:1970
+#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #, c-format
 msgid "Could not write \"%s\", the selected sites could not be exported: %s"
 msgstr ""
 "\"%s\" என்பதை எழுத முடியவில்லை, தேர்ந்தெடுக்கப்பட்ட தளங்களை ஏற்றுமதி செய்ய முடியவில்லை: "
 "%s"
 
-#: ../src/interface/verifycertdialog.cpp:29
 #: ../src/interface/xmlfunctions.cpp:16 ../src/interface/Options.cpp:185
+#: ../src/interface/verifycertdialog.cpp:29
 #, c-format
 msgid "Could not write \"%s\":"
 msgstr "\"%s\" எழுத முடியவில்லை:"
@@ -2864,15 +2865,15 @@ msgstr "உள்ளூர் கோப்பகத்தை உருவாக�
 msgid "Create &missing remote directory and enter it"
 msgstr "உருவாக்கவும் மற்றும் தொலைதூர அடைவை இழந்து அதை உள்ளிடவும்"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "Create a new subdirectory in the current directory"
 msgstr "தற்போதைய அடைவில் ஒரு புதிய துணை அடைவு உருவாக்கவும்"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create a new subdirectory in the current directory and change into it"
@@ -2882,15 +2883,15 @@ msgstr "தற்போதைய அடைவில் ஒரு புதிய
 msgid "Create a new, empty file in the current directory"
 msgstr "தற்போதைய அடைவில் ஒரு புதிய, வெற்று கோப்பு உருவாக்கவும்"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create director&y and enter it"
 msgstr "அடைவை உருவாக்கி அதை உள்ளிடவும்"
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Create directory"
@@ -2904,8 +2905,8 @@ msgstr "காலியான கோப்பினை உருவாக்க�
 msgid "Creating directory"
 msgstr "அடைவை உருவாக்குகிறது"
 
-#: ../src/engine/sftp/mkd.cpp:35 ../src/engine/storj/mkd.cpp:25
-#: ../src/engine/ftp/mkd.cpp:37
+#: ../src/engine/ftp/mkd.cpp:37 ../src/engine/sftp/mkd.cpp:35
+#: ../src/engine/storj/mkd.cpp:25
 #, c-format
 msgid "Creating directory '%s'..."
 msgstr "'%s' அடைவு உருவாக்குதல்..."
@@ -3007,9 +3008,8 @@ msgstr ""
 msgid "D&efault"
 msgstr "இயல்புநிலை"
 
-#: ../src/interface/search.cpp:1264 ../src/interface/search.cpp:1275
-#: ../src/interface/RemoteListView.cpp:1182
-#: ../src/interface/RemoteTreeView.cpp:909
+#: ../src/interface/RemoteListView.cpp:1182 ../src/interface/search.cpp:1264
+#: ../src/interface/search.cpp:1275 ../src/interface/RemoteTreeView.cpp:909
 msgid "D&elete"
 msgstr "அழி"
 
@@ -3021,8 +3021,8 @@ msgstr "அடைவு ஒப்பீடு"
 msgid "D&isable all"
 msgstr "அனைத்தையும் முடக்கு"
 
-#: ../src/interface/asksavepassworddialog.cpp:44
 #: ../src/interface/settings/optionspage_passwords.cpp:45
+#: ../src/interface/asksavepassworddialog.cpp:44
 msgid "D&o not save passwords"
 msgstr "கடவுச்சொற்களை சேமிக்க வேண்டாம்"
 
@@ -3113,8 +3113,8 @@ msgstr "இயல்புநிலை பரிமாற்ற முறை:"
 msgid "Default transfer type:"
 msgstr "இயல்புநிலை பரிமாற்ற வகை:"
 
-#: ../src/interface/netconfwizard.cpp:159
 #: ../src/interface/settings/optionspage_connection_active.cpp:87
+#: ../src/interface/netconfwizard.cpp:159
 msgid "Default: http://ip.tabftp.org/ip.php"
 msgstr "இயல்புநிலை: http://ip.tabftp.org/ip.php"
 
@@ -3168,12 +3168,12 @@ msgstr "குறியீட்டு இணைப்பை நீக்கு�
 msgid "Desktop"
 msgstr "மேசை"
 
-#: ../src/interface/verifycertdialog.cpp:327
 #: ../src/interface/verifyhostkeydialog.cpp:58
+#: ../src/interface/verifycertdialog.cpp:327
 msgid "Details"
 msgstr "விவரங்கள்"
 
-#: ../src/interface/sitemanager_dialog.cpp:724 ../src/interface/import.cpp:92
+#: ../src/interface/import.cpp:92 ../src/interface/sitemanager_dialog.cpp:724
 msgid "Detected newer version of TabFTP"
 msgstr ""
 
@@ -3193,12 +3193,12 @@ msgstr "அடைவு"
 msgid "Directory access permissions"
 msgstr "அடைவு அணுகல் அனுமதிகள்"
 
-#: ../src/interface/Mainfrm.cpp:2580 ../src/interface/Mainfrm.cpp:2601
-#: ../src/interface/filelistctrl.cpp:495 ../src/interface/view.cpp:116
-#: ../src/interface/toolbar.cpp:112
-#: ../src/interface/sitemanager_controls.cpp:1161
 #: ../src/interface/sitemanager_dialog.cpp:283
 #: ../src/interface/settings/optionspage_filelists.cpp:64
+#: ../src/interface/view.cpp:116 ../src/interface/Mainfrm.cpp:2580
+#: ../src/interface/Mainfrm.cpp:2601 ../src/interface/filelistctrl.cpp:495
+#: ../src/interface/toolbar.cpp:112
+#: ../src/interface/sitemanager_controls.cpp:1161
 msgid "Directory comparison"
 msgstr "அடைவு ஒப்பிடு"
 
@@ -3251,9 +3251,9 @@ msgstr ""
 msgid "Disconnect from server"
 msgstr "சேவையகத்திலிருந்து துண்டிக்கவும்"
 
-#: ../src/interface/queue.cpp:398 ../src/engine/ftp/ftpcontrolsocket.cpp:67
-#: ../src/engine/controlsocket.cpp:54 ../src/engine/controlsocket.cpp:739
-#: ../src/engine/controlsocket.cpp:838
+#: ../src/interface/queue.cpp:398 ../src/engine/controlsocket.cpp:54
+#: ../src/engine/controlsocket.cpp:739 ../src/engine/controlsocket.cpp:838
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:67
 msgid "Disconnected from server"
 msgstr "சேவையகத்திலிருந்து துண்டிக்கப்பட்டது"
 
@@ -3338,8 +3338,8 @@ msgstr "இரட்டை கிளிக் நடவடிக்கை"
 msgid "Download"
 msgstr "பதிவிறக்க"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:78
 #: ../src/interface/speedlimits_dialog.cpp:65
+#: ../src/interface/settings/optionspage_transfer.cpp:78
 msgid "Download &limit:"
 msgstr "பதிவிறக்க வரம்பு:"
 
@@ -3383,16 +3383,16 @@ msgstr "%s பதிவிறக்குகிறது"
 msgid "Downloading update..."
 msgstr "புதுப்பிப்பை பதிவிறக்குகிறது ..."
 
-#: ../src/interface/LocalTreeView.cpp:118 ../src/interface/QueueView.cpp:104
 #: ../src/interface/RemoteListView.cpp:120
-#: ../src/interface/RemoteTreeView.cpp:91
+#: ../src/interface/LocalTreeView.cpp:118
+#: ../src/interface/RemoteTreeView.cpp:91 ../src/interface/QueueView.cpp:104
 #: ../src/interface/LocalListView.cpp:122
 msgid ""
 "Drag&drop between different instances of TabFTP has not been implemented yet."
 msgstr ""
 
-#: ../src/interface/LocalTreeView.cpp:143 ../src/interface/QueueView.cpp:118
-#: ../src/interface/RemoteTreeView.cpp:96
+#: ../src/interface/LocalTreeView.cpp:143
+#: ../src/interface/RemoteTreeView.cpp:96 ../src/interface/QueueView.cpp:118
 #: ../src/interface/LocalListView.cpp:146
 msgid "Drag&drop between different servers has not been implemented yet."
 msgstr "வெவ்வேறு சேவையகங்களுக்கிடையே இழுக்கவும் & கைவிடவும் இன்னும் செயல்படுத்தப்படவில்லை."
@@ -3422,8 +3422,8 @@ msgstr "செயல்படுத்த"
 msgid "E&xit"
 msgstr "வெளியேறு"
 
-#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 #: ../src/interface/queueview_successful.cpp:34
+#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 msgid "E&xport..."
 msgstr "ஏற்றுமதி..."
 
@@ -3638,8 +3638,8 @@ msgstr "உள்ளிட்ட கோப்பு தபஅநிகு ஆக
 msgid "Entered file would transfer as binary"
 msgstr "உள்ளிட்ட கோப்பு பைனரியாக மாற்றப்படும்"
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Error"
 msgstr "பிழை"
 
@@ -3660,21 +3660,22 @@ msgstr "இறக்குமதி செய்வதில் பிழை"
 msgid "Error loading queue"
 msgstr "வரிசையை ஏற்றுவதில் பிழை"
 
-#: ../src/interface/wrapengine.cpp:970 ../src/interface/sitemanager.cpp:44
-#: ../src/interface/sitemanager.cpp:281 ../src/interface/sitemanager.cpp:358
-#: ../src/interface/sitemanager.cpp:446 ../src/interface/sitemanager.cpp:544
-#: ../src/interface/sitemanager.cpp:600 ../src/interface/search.cpp:1839
-#: ../src/interface/search.cpp:1873 ../src/interface/bookmarks_dialog.cpp:235
+#: ../src/interface/sitemanager_dialog.cpp:717
+#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/sitemanager.cpp:44 ../src/interface/sitemanager.cpp:281
+#: ../src/interface/sitemanager.cpp:358 ../src/interface/sitemanager.cpp:446
+#: ../src/interface/sitemanager.cpp:544 ../src/interface/sitemanager.cpp:600
+#: ../src/interface/osx_sandbox_userdirs.cpp:67
+#: ../src/interface/osx_sandbox_userdirs.cpp:138
+#: ../src/interface/search.cpp:1839 ../src/interface/search.cpp:1873
+#: ../src/interface/wrapengine.cpp:970 ../src/interface/Options.cpp:156
+#: ../src/interface/bookmarks_dialog.cpp:235
 #: ../src/interface/bookmarks_dialog.cpp:397
 #: ../src/interface/bookmarks_dialog.cpp:853
 #: ../src/interface/bookmarks_dialog.cpp:893
-#: ../src/interface/bookmarks_dialog.cpp:946 ../src/interface/Options.cpp:156
-#: ../src/interface/sitemanager_dialog.cpp:717
-#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/bookmarks_dialog.cpp:946
 #: ../src/interface/filter_manager.cpp:527
 #: ../src/interface/filter_manager.cpp:570
-#: ../src/interface/osx_sandbox_userdirs.cpp:67
-#: ../src/interface/osx_sandbox_userdirs.cpp:138
 msgid "Error loading xml file"
 msgstr "Xml கோப்பை ஏற்றுவதில் பிழை"
 
@@ -3682,21 +3683,20 @@ msgstr "Xml கோப்பை ஏற்றுவதில் பிழை"
 msgid "Error saving queue"
 msgstr "வரிசையை சேமிப்பதில் பிழை"
 
-#: ../src/interface/fzputtygen_interface.cpp:182
-#: ../src/interface/fzputtygen_interface.cpp:197
 #: ../src/interface/storj_key_interface.cpp:53
 #: ../src/interface/storj_key_interface.cpp:68
+#: ../src/interface/fzputtygen_interface.cpp:182
+#: ../src/interface/fzputtygen_interface.cpp:197
 msgid "Error starting program"
 msgstr "நிரலைத் துவக்குவதில் பிழை"
 
-#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
-#: ../src/interface/sitemanager.cpp:480
-#: ../src/interface/verifycertdialog.cpp:30
-#: ../src/interface/bookmarks_dialog.cpp:433
-#: ../src/interface/bookmarks_dialog.cpp:988
-#: ../src/interface/xmlfunctions.cpp:20 ../src/interface/Options.cpp:190
 #: ../src/interface/sitemanager_dialog.cpp:800
 #: ../src/interface/sitemanager_dialog.cpp:1971
+#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
+#: ../src/interface/sitemanager.cpp:480 ../src/interface/xmlfunctions.cpp:20
+#: ../src/interface/Options.cpp:190 ../src/interface/verifycertdialog.cpp:30
+#: ../src/interface/bookmarks_dialog.cpp:433
+#: ../src/interface/bookmarks_dialog.cpp:988
 msgid "Error writing xml file"
 msgstr "Xml கோப்பை எழுதுவதில் பிழை"
 
@@ -3777,8 +3777,8 @@ msgstr "கோபநெ - பாதுகாப்பற்ற கோப்ப�
 msgid "FTP Keep-alive"
 msgstr "கோபநெ உயிரோடு வை"
 
-#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 #: ../src/interface/settings/settingsdialog.cpp:126
+#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 msgid "FTP Proxy"
 msgstr "கோபநெ பதிலாள்"
 
@@ -4007,8 +4007,8 @@ msgstr "கோப்பு மாறியுள்ளது"
 msgid "File lists"
 msgstr "கோப்பு பட்டியல்கள்"
 
-#: ../src/interface/edithandler.cpp:1903 ../src/interface/FileZilla.cpp:489
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/FileZilla.cpp:496 ../src/interface/edithandler.cpp:1903
 msgid "File not found"
 msgstr "கோப்பு காணப்படவில்லை"
 
@@ -4056,15 +4056,15 @@ msgstr "கோப்பு இன்னும் முன்னேற்றத�
 msgid "Filelist status &bars"
 msgstr "கோப்பு பட்டியல் நிலை மற்றும் பார்கள்"
 
-#: ../src/interface/search.cpp:164 ../src/interface/edithandler.cpp:1391
 #: ../src/interface/RemoteListView.cpp:442
-#: ../src/interface/filter_conditions_dialog.cpp:100
 #: ../src/interface/settings/optionspage_connection_sftp.cpp:85
-#: ../src/interface/LocalListView.cpp:314
+#: ../src/interface/search.cpp:164
+#: ../src/interface/filter_conditions_dialog.cpp:100
+#: ../src/interface/edithandler.cpp:1391 ../src/interface/LocalListView.cpp:314
 msgid "Filename"
 msgstr "கோப்புபெயர்"
 
-#: ../src/engine/sftp/delete.cpp:16 ../src/engine/ftp/delete.cpp:31
+#: ../src/engine/ftp/delete.cpp:31 ../src/engine/sftp/delete.cpp:16
 #, c-format
 msgid "Filename cannot be constructed for directory %s and filename %s"
 msgstr "அடைவு %s மற்றும் கோப்பு பெயர் %s க்கான கோப்பு பெயரை உருவாக்க முடியாது"
@@ -4077,8 +4077,8 @@ msgstr "கோப்பு பெயர் தவறானது"
 msgid "Filename unchanged"
 msgstr "கோப்பு பெயர் மாற்றப்படாதது"
 
-#: ../src/interface/edithandler.cpp:795
 #: ../src/interface/settings/optionspage_logging.cpp:50
+#: ../src/interface/edithandler.cpp:795
 msgid "Filename:"
 msgstr "கோப்புப் பெயர்:"
 
@@ -4100,7 +4100,7 @@ msgstr "தற்போது திருத்தப்பட்ட கோப�
 msgid "Files matching a filter rule are removed from directory listings."
 msgstr "வடிப்பான் விதிகளுடன் பொருந்தும் கோப்புகள் அடைவு பட்டியலிலிருந்து அகற்றப்படும்."
 
-#: ../src/interface/search.cpp:166 ../src/interface/RemoteListView.cpp:443
+#: ../src/interface/RemoteListView.cpp:443 ../src/interface/search.cpp:166
 #: ../src/interface/filter_conditions_dialog.cpp:104
 #: ../src/interface/LocalListView.cpp:315
 msgid "Filesize"
@@ -4110,7 +4110,7 @@ msgstr "கோப்பின் அளவு"
 msgid "Filesize format"
 msgstr "வடிவமைப்பை கோப்புறை"
 
-#: ../src/interface/search.cpp:167 ../src/interface/RemoteListView.cpp:444
+#: ../src/interface/RemoteListView.cpp:444 ../src/interface/search.cpp:167
 #: ../src/interface/LocalListView.cpp:316
 msgid "Filetype"
 msgstr "கோப்புவகையும்"
@@ -4362,10 +4362,10 @@ msgstr "புரவலன் '[' தொடங்குகிறது ஆனா
 msgid "Host unreachable"
 msgstr "வரம்பற்ற ஹோஸ்ட்"
 
+#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/verifycertdialog.cpp:350
 #: ../src/interface/verifycertdialog.cpp:626
 #: ../src/interface/verifycertdialog.cpp:696
-#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/loginmanager.cpp:37 ../src/interface/loginmanager.cpp:165
 msgid "Host:"
 msgstr "புரவலன்:"
@@ -4617,8 +4617,8 @@ msgid ""
 "TabFTP has no influence on the ports your system chooses."
 msgstr ""
 
-#: ../src/interface/netconfwizard.cpp:143
 #: ../src/interface/settings/optionspage_connection_active.cpp:74
+#: ../src/interface/netconfwizard.cpp:143
 msgid ""
 "In order to use active mode, TabFTP needs to know your external IP address."
 msgstr ""
@@ -4739,7 +4739,7 @@ msgstr ""
 "தவறான போர்ட் கொடுக்கப்பட்டது. துறைமுகத்தில் 1 முதல் 65535 வரை ஒரு மதிப்பு இருக்க "
 "வேண்டும்."
 
-#: ../src/interface/quickconnectbar.cpp:173 ../src/commonui/site.cpp:207
+#: ../src/commonui/site.cpp:207 ../src/interface/quickconnectbar.cpp:173
 msgid ""
 "Invalid protocol specified. Valid protocols are:\n"
 "ftp:// for normal FTP with optional encryption,\n"
@@ -4849,7 +4849,7 @@ msgstr "மொழி"
 msgid "Language changed"
 msgstr "மொழி மாற்றப்பட்டது"
 
-#: ../src/interface/search.cpp:168 ../src/interface/RemoteListView.cpp:445
+#: ../src/interface/RemoteListView.cpp:445 ../src/interface/search.cpp:168
 #: ../src/interface/LocalListView.cpp:317
 msgid "Last modified"
 msgstr "கடைசியாக மாற்றப்பட்டது"
@@ -4863,8 +4863,8 @@ msgid "Leave empty to keep existing data."
 msgstr "இருக்கும் தரவை வைத்திருக்க காலியாக விடவும்."
 
 #. @translator: Keep this string as short as possible
-#: ../src/interface/sitemanager_controls.cpp:377
 #: ../src/interface/settings/optionspage_passwords.cpp:95
+#: ../src/interface/sitemanager_controls.cpp:377
 msgid "Leave empty to keep existing password."
 msgstr "ஏற்கனவே கடவுச்சொல்லை வைத்திருக்க காலியாக விடவும்."
 
@@ -4906,7 +4906,7 @@ msgid "Lo&west available port:"
 msgstr "குறைந்த கிடைக்கக்கூடிய துறை::"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:264
+#: ../src/interface/context_control.cpp:284
 msgid "Local"
 msgstr "உள்ளூர்"
 
@@ -4972,8 +4972,8 @@ msgstr "பதிவு கோப்பு"
 msgid "Logged in"
 msgstr "உள்நுழையப்பட்டது"
 
-#: ../src/interface/settings/optionspage_logging.cpp:40
 #: ../src/interface/settings/settingsdialog.cpp:151
+#: ../src/interface/settings/optionspage_logging.cpp:40
 msgid "Logging"
 msgstr "பதிவு"
 
@@ -5125,9 +5125,9 @@ msgstr "என் கணினி"
 msgid "My Documents"
 msgstr "எனது ஆவணங்கள்"
 
-#: ../src/interface/sitemanager.cpp:203
 #: ../src/interface/sitemanager_dialog.cpp:703
 #: ../src/interface/sitemanager_dialog.cpp:706
+#: ../src/interface/sitemanager.cpp:203
 msgid "My Sites"
 msgstr "என் தளங்கள்"
 
@@ -5144,8 +5144,8 @@ msgstr "N/a"
 msgid "Name"
 msgstr "பெயர்"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Name already exists"
 msgstr "பெயர் ஏற்கனவே உள்ளது"
 
@@ -5203,11 +5203,12 @@ msgstr "புதிய அடைவை"
 msgid "New &tab"
 msgstr "புதிய தாவலில்"
 
-#: ../src/interface/bookmarks_dialog.cpp:331
 #: ../src/interface/sitemanager_dialog.cpp:332
+#: ../src/interface/bookmarks_dialog.cpp:331
 msgid "New Book&mark"
 msgstr "புதிய புத்தகக்குறி"
 
+#: ../src/interface/sitemanager_dialog.cpp:1888
 #: ../src/interface/sitemanager.cpp:389
 #: ../src/interface/bookmarks_dialog.cpp:57
 #: ../src/interface/bookmarks_dialog.cpp:122
@@ -5223,12 +5224,11 @@ msgstr "புதிய புத்தகக்குறி"
 #: ../src/interface/bookmarks_dialog.cpp:680
 #: ../src/interface/bookmarks_dialog.cpp:701
 #: ../src/interface/bookmarks_dialog.cpp:958
-#: ../src/interface/sitemanager_dialog.cpp:1888
 msgid "New bookmark"
 msgstr "புதிய புத்தகக்குறி"
 
-#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteListView.cpp:1452
+#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteTreeView.cpp:1305
 msgid "New directory"
 msgstr "புதிய கோப்புறை"
@@ -5246,8 +5246,8 @@ msgstr "புதிய வடிப்பான்"
 msgid "New folder"
 msgstr "புதிய அடைவு"
 
-#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 #: ../src/interface/sitemanager_dialog.cpp:1861
+#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 msgid "New site"
 msgstr "புதிய தளம்"
 
@@ -5352,9 +5352,10 @@ msgstr "ஆதரிக்கப்படாத SOCKS5 அங்கீகார 
 msgid "No username given."
 msgstr "பயனர் பெயர் கொடுக்கப்படவில்லை."
 
-#: ../src/interface/sitemanager.cpp:25 ../src/interface/verifycertdialog.cpp:98
+#: ../src/interface/sitemanager.cpp:25
 #: ../src/interface/settings/optionspage_filelists.cpp:84
 #: ../src/interface/settings/optionspage_filelists.cpp:90
+#: ../src/interface/verifycertdialog.cpp:98
 msgid "None"
 msgstr "யாரும்"
 
@@ -5426,14 +5427,13 @@ msgstr "தசம இடங்களின் எண்ணிக்கை:"
 msgid "Number of retries has to be between 0 and 99."
 msgstr "பதில்களின் எண்ணிக்கை 0 மற்றும் 99 க்கு இடையில் இருக்க வேண்டும்."
 
-#: ../src/interface/verifycertdialog.cpp:389
-#: ../src/interface/edithandler.cpp:1205 ../src/interface/edithandler.cpp:1488
-#: ../src/interface/edithandler.cpp:1797
-#: ../src/interface/welcome_dialog.cpp:119 ../src/interface/listctrlex.cpp:742
-#: ../src/interface/filteredit.cpp:140
 #: ../src/interface/sftp_crypt_info_dlg.cpp:48
-#: ../src/interface/aboutdialog.cpp:133
+#: ../src/interface/welcome_dialog.cpp:119
 #: ../src/interface/settings/settingsdialog.cpp:71
+#: ../src/interface/verifycertdialog.cpp:389
+#: ../src/interface/aboutdialog.cpp:133 ../src/interface/edithandler.cpp:1205
+#: ../src/interface/edithandler.cpp:1488 ../src/interface/edithandler.cpp:1797
+#: ../src/interface/listctrlex.cpp:742 ../src/interface/filteredit.cpp:140
 #: ../src/interface/filter_manager.cpp:123
 msgid "OK"
 msgstr "சரி"
@@ -5561,8 +5561,8 @@ msgstr "பிற பாகோபநெ விருப்பங்கள்"
 msgid "Other:"
 msgstr "மற்ற:"
 
-#: ../src/interface/verifycertdialog.cpp:283
 #: ../src/interface/settings/optionspage_connection_ftp.cpp:37
+#: ../src/interface/verifycertdialog.cpp:283
 msgid "Overview"
 msgstr "கண்ணோட்டம்"
 
@@ -5607,7 +5607,7 @@ msgstr "சொந்த உருவாக்க வகை: %s\n"
 msgid "Owner permissions"
 msgstr "உரிமையாளர் அனுமதிகள்"
 
-#: ../src/interface/search.cpp:170 ../src/interface/RemoteListView.cpp:447
+#: ../src/interface/RemoteListView.cpp:447 ../src/interface/search.cpp:170
 msgid "Owner/Group"
 msgstr "உரிமையாளர்/குழு"
 
@@ -5640,7 +5640,7 @@ msgstr "பிபிகே கோப்புகள்"
 msgid "Pa&ssive (recommended)"
 msgstr "செயலற்ற (பரிந்துரைக்கப்பட்டது)"
 
-#: ../src/interface/Mainfrm.cpp:2775
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
 msgid "Parameter not a valid URL"
 msgstr "அளவுரு ஒரு செல்லுபடியாகாத முகவரி அல்ல"
 
@@ -5674,8 +5674,8 @@ msgstr "செயலற்ற முறையில் முன்னிரு�
 msgid "Password required"
 msgstr "கடவுச்சொல் தேவை"
 
-#: ../src/interface/settings/optionspage_passwords.cpp:41
 #: ../src/interface/settings/settingsdialog.cpp:138
+#: ../src/interface/settings/optionspage_passwords.cpp:41
 msgid "Passwords"
 msgstr "கடவுச்சொற்கள்"
 
@@ -5684,13 +5684,13 @@ msgstr "கடவுச்சொற்கள்"
 msgid "Path"
 msgstr "பாதை"
 
-#: ../src/engine/sftp/rmd.cpp:14 ../src/engine/ftp/rmd.cpp:28
-#: ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/ftp/rmd.cpp:28 ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/sftp/rmd.cpp:14
 #, c-format
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "அடைவு %s மற்றும் subdir %s க்காக பாதையை உருவாக்க முடியாது"
 
-#: ../src/interface/Mainfrm.cpp:2733
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
 msgid "Path not found:"
 msgstr "பாதை கண்டுபிடிக்கப்படவில்லை:"
 
@@ -5711,7 +5711,7 @@ msgstr "நிலுவையிலுள்ள நீக்கம்"
 msgid "Permission"
 msgstr "அனுமதி"
 
-#: ../src/interface/search.cpp:169 ../src/interface/RemoteListView.cpp:446
+#: ../src/interface/RemoteListView.cpp:446 ../src/interface/search.cpp:169
 msgid "Permissions"
 msgstr "அனுமதிகள்"
 
@@ -5781,8 +5781,8 @@ msgid ""
 "Please enter a date of the form YYYY-MM-DD such as for example 2010-07-18."
 msgstr "2010-07-18 போன்ற படிவத்தின் YYYY-MM-DD படிவத்தின் ஒரு தேதியை உள்ளிடவும்."
 
-#: ../src/interface/settings/optionspage_transfer.cpp:201
 #: ../src/interface/speedlimits_dialog.cpp:110
+#: ../src/interface/settings/optionspage_transfer.cpp:201
 #, c-format
 msgid "Please enter a download speed limit greater or equal to 0 %s/s."
 msgstr "பதிவிறக்க வேக வரம்பை அதிகப்படுத்தவும் அல்லது 0 %s / s க்கு சமமாகவும் உள்ளிடவும்."
@@ -5850,8 +5850,8 @@ msgstr "செல்லுபடியாகும் போர்ட்டர�
 msgid "Please enter an URL where to get your external address from"
 msgstr "உங்கள் வெளிப்புற முகவரியை எங்கு பெற வேண்டுமென்ற முகவரியை உள்ளிடுக"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:206
 #: ../src/interface/speedlimits_dialog.cpp:116
+#: ../src/interface/settings/optionspage_transfer.cpp:206
 #, c-format
 msgid "Please enter an upload speed limit greater or equal to 0 %s/s."
 msgstr "பதிவேற்ற வேக வரம்பை அதிகமாகவோ அல்லது 0 %s/s க்கு சமமாகவோ உள்ளிடவும்."
@@ -5883,8 +5883,8 @@ msgstr ""
 "நீங்கள் இடைவெளிகளைக் கொண்டுள்ளீர்கள் என்றால், சரியாக கட்டளைகளை மற்றும் அவற்றின் விவாதங்களை "
 "நீங்கள் மேற்கோள் காட்ட வேண்டும்."
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Please enter the name of the directory which should be created:"
@@ -6054,8 +6054,8 @@ msgstr "பதிவிறக்குவதற்கு முன்பாக �
 msgid "Preallocation"
 msgstr "முன்ஒதுக்கீடு"
 
-#: ../src/interface/sitemanager.cpp:202
 #: ../src/interface/sitemanager_dialog.cpp:1538
+#: ../src/interface/sitemanager.cpp:202
 msgid "Predefined Sites"
 msgstr "முன் தளங்கள்"
 
@@ -6226,10 +6226,10 @@ msgstr "விரைவு தேடல்:"
 msgid "Quick search cannot be opened if comparing directories."
 msgstr "அடைவுகள் ஒப்பிடுகையில் விரைவு தேடல் திறக்க முடியாது."
 
-#: ../src/interface/edithandler.cpp:1785
 #: ../src/interface/settings/optionspage_edit_associations.cpp:33
 #: ../src/interface/settings/optionspage_edit.cpp:41
 #: ../src/interface/settings/optionspage_edit.cpp:78
+#: ../src/interface/edithandler.cpp:1785
 msgid "Quoting rules"
 msgstr "விதிகளை மேற்கோள் காட்டுதல்"
 
@@ -6241,8 +6241,8 @@ msgstr "ஒரு முறை மீண்டும் துவக்கவு
 msgid "R&emote directory tree"
 msgstr "தொலை அடைவு மரம்"
 
-#: ../src/interface/queueview_failed.cpp:40
 #: ../src/interface/queueview_successful.cpp:30
+#: ../src/interface/queueview_failed.cpp:40
 msgid "R&eset and requeue selected files"
 msgstr "தேர்ந்தெடுத்த கோப்புகளை வரிசையை மீட்டமைக்கவும்"
 
@@ -6288,7 +6288,7 @@ msgstr "'%s' இலிருந்து படிப்பது தோல்�
 msgid "Really cancel current operation?"
 msgstr "நடப்பு நடவடிக்கையை உண்மையில் ரத்துசெய்யவா?"
 
-#: ../src/interface/search.cpp:1736 ../src/interface/RemoteListView.cpp:1534
+#: ../src/interface/RemoteListView.cpp:1534 ../src/interface/search.cpp:1736
 #, c-format
 msgid "Really delete %d directory with its contents from the server?"
 msgid_plural ""
@@ -6296,14 +6296,14 @@ msgid_plural ""
 msgstr[0] "%d கோப்பகத்தை சேவையகத்திலிருந்து அதன் உள்ளடக்கங்களுடன் உண்மையில் நீக்கவா?"
 msgstr[1] "%d கோப்பகத்தை சேவையகத்திலிருந்து அதன் உள்ளடக்கங்களுடன் உண்மையில் நீக்கவா?"
 
-#: ../src/interface/search.cpp:1733 ../src/interface/RemoteListView.cpp:1531
+#: ../src/interface/RemoteListView.cpp:1531 ../src/interface/search.cpp:1733
 #, c-format
 msgid "Really delete %d file from the server?"
 msgid_plural "Really delete %d files from the server?"
 msgstr[0] "சேவையகத்திலிருந்து %d கோப்பை உண்மையில் நீக்கவா?"
 msgstr[1] "சேவையகத்திலிருந்து %d கோப்பை உண்மையில் நீக்கவா?"
 
-#: ../src/interface/search.cpp:1741 ../src/interface/RemoteListView.cpp:1539
+#: ../src/interface/RemoteListView.cpp:1539 ../src/interface/search.cpp:1741
 #, c-format
 msgid "Really delete %s and %s from the server?"
 msgstr "சேவையகத்திலிருந்து %s மற்றும் %s ஐ நிச்சயமாக நீக்கவா?"
@@ -6356,7 +6356,7 @@ msgstr "பதிப்புத் தகவலில் தவறான எழ
 msgid "Received multi-line response with more than %u lines."
 msgstr "%u வரிகளுடன் பல வரி பதிலைப் பெற்றது."
 
-#: ../src/engine/sftp/list.cpp:131 ../src/engine/ftp/ftpcontrolsocket.cpp:113
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:113 ../src/engine/sftp/list.cpp:131
 msgid "Received too long response line from server, closing connection."
 msgstr "சேவையகத்திலிருந்து மிக நீண்ட மறுமொழி வரியைப் பெற்றது, இணைப்பை மூடுகிறது."
 
@@ -6456,9 +6456,9 @@ msgstr ""
 "தொலைதூர பாதை அலச முடியாது. இது சரியான முழுமையான பாதையாக இருப்பதை உறுதிசெய்து, "
 "பெற்றோர் தளத்தில் தேர்ந்தெடுக்கப்பட்ட சேவையகம் வகை ( %s ) ஆதரிக்கப்படுகிறது."
 
+#: ../src/interface/sitemanager_dialog.cpp:935
 #: ../src/interface/bookmarks_dialog.cpp:546
 #: ../src/interface/bookmarks_dialog.cpp:551
-#: ../src/interface/sitemanager_dialog.cpp:935
 msgid "Remote path cannot be parsed. Make sure it is a valid absolute path."
 msgstr ""
 "தொலைதூர பாதை அலச முடியாது. இது சரியான முழுமையான பாதை என்பதை உறுதிப்படுத்தவும்."
@@ -6483,13 +6483,13 @@ msgstr "தொலைநிலை முடிவுகள்:"
 msgid "Remote site:"
 msgstr "தொலை தளம்:"
 
-#: ../src/interface/queueview_failed.cpp:35
 #: ../src/interface/queueview_successful.cpp:25
+#: ../src/interface/queueview_failed.cpp:35
 msgid "Remove &all"
 msgstr "அனைத்து நீக்க"
 
-#: ../src/interface/queueview_failed.cpp:39
 #: ../src/interface/queueview_successful.cpp:29
+#: ../src/interface/queueview_failed.cpp:39
 msgid "Remove &selected"
 msgstr "அகற்று தேர்ந்தெடுக்கப்பட்டது"
 
@@ -6509,7 +6509,7 @@ msgstr "தேர்ந்தெடுத்த அடைவு மறுபெ�
 msgid "Rename selected files and directories"
 msgstr "தேர்ந்தெடுக்கப்பட்ட கோப்புகள் மற்றும் கோப்பகங்களுக்கு மறுபெயரிடு"
 
-#: ../src/engine/sftp/rename.cpp:21 ../src/engine/ftp/rename.cpp:22
+#: ../src/engine/ftp/rename.cpp:22 ../src/engine/sftp/rename.cpp:21
 #, c-format
 msgid "Renaming '%s' to '%s'"
 msgstr "'%s' க்கு '%s' என மறுபெயரிடு"
@@ -6587,13 +6587,13 @@ msgstr ""
 "சேவையகம் வாடிக்கையாளரை விட வடிவம் முடிவடையும் வெவ்வேறு வரிகளை "
 "பயன்படுத்துகிறார்களானால் தபஅநிகு கோப்புகளைப் புதுப்பிப்பது சிக்கல்களை ஏற்படுத்தும்."
 
-#: ../src/engine/sftp/list.cpp:32 ../src/engine/storj/list.cpp:26
-#: ../src/engine/ftp/list.cpp:68
+#: ../src/engine/ftp/list.cpp:68 ../src/engine/sftp/list.cpp:32
+#: ../src/engine/storj/list.cpp:26
 #, c-format
 msgid "Retrieving directory listing of \"%s\"..."
 msgstr "\"%s\"இன் அடைவு பட்டியலை மீட்டெடுக்கிறது..."
 
-#: ../src/engine/sftp/list.cpp:29 ../src/engine/ftp/list.cpp:65
+#: ../src/engine/ftp/list.cpp:65 ../src/engine/sftp/list.cpp:29
 msgid "Retrieving directory listing..."
 msgstr "அடைவு பட்டியலை மீட்டெடுக்கிறது..."
 
@@ -6661,7 +6661,7 @@ msgstr "IAM அடையாள நடுவண் வழியாக S3 (மு�
 msgid "SFTP"
 msgstr "பாகோபநெ"
 
-#: ../src/interface/FileZilla.cpp:468
+#: ../src/interface/FileZilla.cpp:475
 msgid "SFTP support"
 msgstr "பாகோபநெ ஆதரவு"
 
@@ -6680,8 +6680,8 @@ msgstr ""
 msgid "SQLite:"
 msgstr "SQலிட்:"
 
-#: ../src/interface/asksavepassworddialog.cpp:45
 #: ../src/interface/settings/optionspage_passwords.cpp:47
+#: ../src/interface/asksavepassworddialog.cpp:45
 msgid "Sa&ve passwords protected by a master password"
 msgstr "முதன்மை கடவுச்சொல் மூலம் பாதுகாக்கப்படும் கடவுச்சொற்களைச் சேமிக்கவும்"
 
@@ -6693,8 +6693,8 @@ msgstr "பொருள் போலவே, சான்றிதழ் தன�
 msgid "Satellite:"
 msgstr "செயற்கைக்கோள்:"
 
-#: ../src/interface/asksavepassworddialog.cpp:43
 #: ../src/interface/settings/optionspage_passwords.cpp:43
+#: ../src/interface/asksavepassworddialog.cpp:43
 msgid "Sav&e passwords"
 msgstr "சேமி கடவுச்சொற்கள்"
 
@@ -6784,8 +6784,8 @@ msgstr ""
 "பரிமாற்றத்தின் இலக்கு கோப்பினை ஏற்கனவே உள்ளதா என முன்னெடுக்க இயல்புநிலை செயலைத் "
 "தேர்ந்தெடுக்கவும்."
 
-#: ../src/interface/edithandler.cpp:1882
 #: ../src/interface/settings/optionspage_edit.cpp:173
+#: ../src/interface/edithandler.cpp:1882
 msgid "Select default editor"
 msgstr "இயல்புநிலை திருத்தி தேர்வு"
 
@@ -6911,8 +6911,8 @@ msgstr "தேர்ந்தெடுக்கப்பட்டது %s ம�
 msgid "Selected %s and %s. Total size: At least %s"
 msgstr "தேர்ந்தெடுக்கப்பட்டது %s மற்றும் %s. மொத்த அளவு: குறைந்தது %s"
 
-#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 msgid "Selected editor does not exist."
 msgstr "தேர்ந்தெடுத்த திருத்தி இல்லை."
 
@@ -7086,8 +7086,8 @@ msgstr "கிளையன் மறைக்குறியீட்டுக�
 msgid "Server/Local file"
 msgstr "செர்வர்/உள்ளுர் கோப்பு"
 
-#: ../src/interface/edithandler.cpp:810
 #: ../src/interface/manual_transfer.cpp:133
+#: ../src/interface/edithandler.cpp:810
 msgid "Server:"
 msgstr "சேவையகம்:"
 
@@ -7099,7 +7099,7 @@ msgstr "அமர்வு விவரங்கள்"
 msgid "Set &Priority"
 msgstr "அமை முன்னுரிமை"
 
-#: ../src/engine/sftp/chmod.cpp:18 ../src/engine/ftp/chmod.cpp:18
+#: ../src/engine/ftp/chmod.cpp:18 ../src/engine/sftp/chmod.cpp:18
 #, c-format
 msgid "Setting permissions of '%s' to '%s'"
 msgstr "'%s'ன் அனுமதிகளை '%s' க்கு அமைத்தல்"
@@ -7173,6 +7173,9 @@ msgstr "தள மேலாளர்"
 msgid "Site Manager - Cannot remember password"
 msgstr "தள மேலாளர் - கடவுச்சொல்லை நினைவில் கொள்ள முடியாது"
 
+#: ../src/interface/sitemanager_dialog.cpp:937
+#: ../src/interface/sitemanager_dialog.cpp:946
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/sitemanager_controls.cpp:706
 #: ../src/interface/sitemanager_controls.cpp:717
 #: ../src/interface/sitemanager_controls.cpp:775
@@ -7189,9 +7192,6 @@ msgstr "தள மேலாளர் - கடவுச்சொல்லை ந�
 #: ../src/interface/sitemanager_controls.cpp:1723
 #: ../src/interface/sitemanager_controls.cpp:1737
 #: ../src/interface/sitemanager_controls.cpp:1761
-#: ../src/interface/sitemanager_dialog.cpp:937
-#: ../src/interface/sitemanager_dialog.cpp:946
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid "Site Manager - Invalid data"
 msgstr "தள மேலாளர் - தவறான தரவு"
 
@@ -7260,8 +7260,8 @@ msgstr "%s இன் பதிவேற்றத்தை தவிர்"
 msgid "Some files are still being edited or need to be uploaded."
 msgstr "சில கோப்புகள் இன்னும் திருத்தப்பட்டு அல்லது பதிவேற்றப்பட வேண்டும்."
 
-#: ../src/interface/netconfwizard.cpp:130
 #: ../src/interface/settings/optionspage_connection_passive.cpp:34
+#: ../src/interface/netconfwizard.cpp:130
 msgid ""
 "Some misconfigured remote servers which are behind a router, may reply with "
 "their local IP address."
@@ -7306,8 +7306,8 @@ msgstr "மூல கோப்பு:"
 msgid "Speed Limits"
 msgstr "வேகம் வரம்புகள்"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:71
 #: ../src/interface/speedlimits_dialog.cpp:41
+#: ../src/interface/settings/optionspage_transfer.cpp:71
 msgid "Speed limits"
 msgstr "வேகம் வரம்புகள்"
 
@@ -7350,16 +7350,14 @@ msgstr ""
 "%s இல் புதுப்பித்தலைத் தொடங்கவும்\n"
 "\n"
 
-#: ../src/engine/sftp/filetransfer.cpp:36
+#: ../src/engine/ftp/filetransfer.cpp:46 ../src/engine/sftp/filetransfer.cpp:36
 #: ../src/engine/storj/file_transfer.cpp:40
-#: ../src/engine/ftp/filetransfer.cpp:46
 #, c-format
 msgid "Starting download of %s"
 msgstr "%sஇன் தரவைத் தொடங்குகிறது"
 
-#: ../src/engine/sftp/filetransfer.cpp:39
+#: ../src/engine/ftp/filetransfer.cpp:49 ../src/engine/sftp/filetransfer.cpp:39
 #: ../src/engine/storj/file_transfer.cpp:43
-#: ../src/engine/ftp/filetransfer.cpp:49
 #, c-format
 msgid "Starting upload of %s"
 msgstr "%s இன் பதிவேற்றம் தொடங்கும்"
@@ -7372,7 +7370,7 @@ msgstr "கொடுக்கப்பட்ட பாதையில் உள�
 msgid "State or province:"
 msgstr "மாநிலம் அல்லது பிராந்தியம்:"
 
-#: ../src/interface/edithandler.cpp:1394 ../src/interface/queue.cpp:1330
+#: ../src/interface/queue.cpp:1330 ../src/interface/edithandler.cpp:1394
 msgid "Status"
 msgstr "நிலைமை"
 
@@ -7402,7 +7400,7 @@ msgstr "STORJ (மரபு பநிஇ விசையைப் பயன்�
 msgid "Storj - Decentralized Cloud Storage"
 msgstr "ஸ்டோர்ஜ் - ஒழுங்கமைக்கப்பட்ட கிளவுட் ஸ்டோரேஜ்"
 
-#: ../src/interface/FileZilla.cpp:475
+#: ../src/interface/FileZilla.cpp:482
 msgid "Storj support"
 msgstr "ஸ்டோர்ஜ் ஆதரவு"
 
@@ -7434,14 +7432,14 @@ msgstr ""
 "இந்த விருப்பத்தால் கோப்புகளுக்கு Symlinks பாதிக்கப்படாது, அத்தகைய symlinks எப்போதும் "
 "நீக்கப்படும்."
 
-#: ../src/interface/state.cpp:286 ../src/interface/state.cpp:319
-#: ../src/interface/state.cpp:326 ../src/interface/state.cpp:337
-#: ../src/interface/state.cpp:436 ../src/interface/state.cpp:444
-#: ../src/interface/state.cpp:452 ../src/interface/state.cpp:1107
-#: ../src/interface/state.cpp:1172 ../src/interface/state.cpp:1180
-#: ../src/interface/state.cpp:1187 ../src/interface/state.cpp:1196
-#: ../src/interface/state.cpp:1203 ../src/interface/state.cpp:1239
-#: ../src/interface/toolbar.cpp:113
+#: ../src/interface/toolbar.cpp:113 ../src/interface/state.cpp:286
+#: ../src/interface/state.cpp:319 ../src/interface/state.cpp:326
+#: ../src/interface/state.cpp:337 ../src/interface/state.cpp:436
+#: ../src/interface/state.cpp:444 ../src/interface/state.cpp:452
+#: ../src/interface/state.cpp:1107 ../src/interface/state.cpp:1172
+#: ../src/interface/state.cpp:1180 ../src/interface/state.cpp:1187
+#: ../src/interface/state.cpp:1196 ../src/interface/state.cpp:1203
+#: ../src/interface/state.cpp:1239
 msgid "Synchronized browsing"
 msgstr "ஒத்திசைக்கப்பட்ட உலாவல்"
 
@@ -7454,10 +7452,11 @@ msgstr "ஒத்திசைக்கப்பட்ட உலாவல் ம�
 msgid "Syntax error"
 msgstr "தொடரியல் பிழை"
 
-#: ../src/interface/Mainfrm.cpp:2735 ../src/interface/Mainfrm.cpp:2777
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
-#: ../src/interface/cmdline.cpp:104
+#: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
+#: ../src/interface/Mainfrm.cpp:2908
 msgid "Syntax error in command line"
 msgstr "கட்டளை வரியில் தொடரியல் பிழை"
 
@@ -7505,7 +7504,7 @@ msgstr ""
 msgid "TTL expired"
 msgstr "வாழ்நேரம் காலாவதியானது"
 
-#: ../src/interface/FileZilla.cpp:344
+#: ../src/interface/FileZilla.cpp:351
 msgid "TabFTP Error"
 msgstr ""
 
@@ -7535,7 +7534,7 @@ msgstr "இலக்கு கோப்பு ஏற்கனவே உள்ள
 msgid "Target file:"
 msgstr "இலக்கு கோப்பு:"
 
-#: ../src/interface/file_utils.cpp:407 ../src/interface/RemoteListView.cpp:2908
+#: ../src/interface/RemoteListView.cpp:2908 ../src/interface/file_utils.cpp:407
 msgid "Target filename already exists!"
 msgstr "இலக்கு கோப்பு ஏற்கனவே உள்ளது!"
 
@@ -7637,8 +7636,8 @@ msgstr "இந்த கோப்பு வகைக்கான இயல்ப
 msgid "The entered filter name already exists, please choose a different name."
 msgstr "உள்ளிட்ட வடிகட்டி பெயர் ஏற்கனவே உள்ளது, தயவுசெய்து வேறொரு பெயரைத் தேர்வு செய்க."
 
-#: ../src/interface/asksavepassworddialog.cpp:99
 #: ../src/interface/settings/optionspage_passwords.cpp:200
+#: ../src/interface/asksavepassworddialog.cpp:99
 msgid "The entered passwords are not the same."
 msgstr "உள்ளிடப்பட்ட கடவுச்சொற்கள் ஒன்றும் இல்லை."
 
@@ -7704,7 +7703,7 @@ msgid ""
 "The associated command failed"
 msgstr "கோப்பு '%s' திறக்க முடியவில்லை: \\ n தொடர்புடைய கட்டளையை தோல்வியுற்றார்"
 
-#: ../src/interface/sitemanager_dialog.cpp:723 ../src/interface/import.cpp:91
+#: ../src/interface/import.cpp:91 ../src/interface/sitemanager_dialog.cpp:723
 #, c-format
 msgid ""
 "The file '%s' has been created by a more recent version of TabFTP.\n"
@@ -7789,8 +7788,8 @@ msgstr ""
 "மிகக் குறைந்த துறைமுகம் மிக அதிகமான துறைமுகத்தை விட குறைந்த அல்லது சமமாக இருக்க "
 "வேண்டும்."
 
-#: ../src/interface/asksavepassworddialog.cpp:104
 #: ../src/interface/settings/optionspage_passwords.cpp:209
+#: ../src/interface/asksavepassworddialog.cpp:104
 msgid "The master password needs to be at least 8 characters long."
 msgstr "முதன்மை கடவுச்சொல்லை குறைந்தபட்சம் 8 எழுத்துகள் இருக்க வேண்டும்."
 
@@ -8151,8 +8150,8 @@ msgstr "இந்த ஹோஸ்ட்டை நம்பு, இணைப்�
 msgid "Try again"
 msgstr "மீண்டும் முயற்சி செய்"
 
-#: ../src/interface/edithandler.cpp:1392
 #: ../src/interface/bookmarks_dialog.cpp:65
+#: ../src/interface/edithandler.cpp:1392
 msgid "Type"
 msgstr "வகை"
 
@@ -8189,9 +8188,9 @@ msgstr "துரதிர்ஷ்டவசமாக புதிய புத�
 msgid "Unit:"
 msgstr "அலகு:"
 
-#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/interface/verifyhostkeydialog.cpp:63
 #: ../src/interface/sftp_crypt_info_dlg.cpp:31
+#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/engine/sizeformatting.cpp:147
 msgid "Unknown"
 msgstr "தெரியாத"
@@ -8371,8 +8370,8 @@ msgstr "தனிப்பயன் திருத்தியைப் பய�
 msgid "Use &default editor for text files"
 msgstr "உரை கோப்புகளை இயல்புநிலை திருத்தி பயன்படுத்தவும்"
 
-#: ../src/interface/bookmarks_dialog.cpp:102
 #: ../src/interface/sitemanager_dialog.cpp:282
+#: ../src/interface/bookmarks_dialog.cpp:102
 msgid "Use &synchronized browsing"
 msgstr "ஒத்திசைக்கப்பட்ட உலாவுதல் பயன்படுத்தவும்"
 
@@ -8424,8 +8423,8 @@ msgstr "பின்வரும் துறைமுக வரம்பைப�
 msgid "Use the server's external IP address instead"
 msgstr "அதற்கு பதிலாக சேவையகத்தின் வெளி இநெ முகவரியைப் பயன்படுத்து"
 
-#: ../src/interface/netconfwizard.cpp:153
 #: ../src/interface/settings/optionspage_connection_active.cpp:82
+#: ../src/interface/netconfwizard.cpp:153
 msgid ""
 "Use this if you're behind a router and have a static external IP address."
 msgstr ""
@@ -8735,8 +8734,8 @@ msgstr "நீங்கள் ஒரு தொலைநிலை அடைவி
 msgid "You have to enter a resolver."
 msgstr "நீங்கள் ஒரு தீர்வை உள்ளிட வேண்டும்."
 
-#: ../src/interface/netconfwizard.cpp:337
 #: ../src/interface/settings/optionspage_connection_active.cpp:175
+#: ../src/interface/netconfwizard.cpp:337
 msgid "You have to enter a valid IPv4 address."
 msgstr "செல்லுபடியாகும் IPv4 முகவரியை உள்ளிட வேண்டும்."
 
@@ -8806,16 +8805,16 @@ msgstr "நீங்கள் ஒரு மதிப்பு உள்ளிட
 msgid "You need to enter an access grant."
 msgstr "நீங்கள் அணுகல் மானியத்தை உள்ளிட வேண்டும்."
 
+#: ../src/interface/sitemanager_dialog.cpp:946
 #: ../src/interface/bookmarks_dialog.cpp:142
 #: ../src/interface/bookmarks_dialog.cpp:561
-#: ../src/interface/sitemanager_dialog.cpp:946
 msgid "You need to enter at least one path, empty bookmarks are not supported."
 msgstr ""
 "குறைந்தது ஒரு பாதையை நீங்கள் உள்ளிட வேண்டும், வெற்று புத்தகக்குறிகள் ஆதரிக்கப்படவில்லை."
 
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/bookmarks_dialog.cpp:148
 #: ../src/interface/bookmarks_dialog.cpp:567
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid ""
 "You need to enter both a local and a remote path to enable synchronized "
 "browsing for this bookmark."

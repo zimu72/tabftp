@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FileZilla3\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2026-01-16 20:13+0800\n"
+"POT-Creation-Date: 2027-01-01 20:28+0800\n"
 "PO-Revision-Date: 2025-07-31 20:22+0900\n"
 "Last-Translator: DDinghoya <ddinghoya@gmail.com>\n"
 "Language-Team: Korean (Republic of Korea)\n"
@@ -44,17 +44,17 @@ msgid "%d directory"
 msgid_plural "%d directories"
 msgstr[0] "%d 디렉터리"
 
-#: ../src/interface/search.cpp:1331 ../src/interface/search.cpp:1740
-#: ../src/interface/RemoteListView.cpp:1538
+#: ../src/interface/RemoteListView.cpp:1538 ../src/interface/search.cpp:1331
+#: ../src/interface/search.cpp:1740
 #, c-format
 msgid "%d directory with its contents"
 msgid_plural "%d directories with their contents"
 msgstr[0] "%d 디렉터리 및 그 내용"
 
-#: ../src/interface/search.cpp:1330 ../src/interface/search.cpp:1739
-#: ../src/interface/filelist_statusbar.cpp:59
-#: ../src/interface/filelist_statusbar.cpp:84
 #: ../src/interface/RemoteListView.cpp:1537
+#: ../src/interface/filelist_statusbar.cpp:59
+#: ../src/interface/filelist_statusbar.cpp:84 ../src/interface/search.cpp:1330
+#: ../src/interface/search.cpp:1739
 #, c-format
 msgid "%d file"
 msgid_plural "%d files"
@@ -136,7 +136,7 @@ msgid "%s byte"
 msgid_plural "%s bytes"
 msgstr[0] "%s 바이트"
 
-#: ../src/interface/FileZilla.cpp:488
+#: ../src/interface/FileZilla.cpp:495
 #, c-format
 msgid ""
 "%s could not be found. Without this component of TabFTP, %s will not work.\n"
@@ -192,9 +192,9 @@ msgstr "계정 ID(&A):"
 msgid "&Account:"
 msgstr "계정(&A):"
 
+#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 #: ../src/interface/netconfwizard.cpp:111
 #: ../src/interface/sitemanager_controls.cpp:1309
-#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 msgid "&Active"
 msgstr "능동형(&A)"
 
@@ -263,8 +263,9 @@ msgstr "애플리케이션 키 ID(&A):"
 msgid "&Ask your operating system for the external IP address"
 msgstr "운영체계를 통해 외부 IP 주소 확인(&A)"
 
-#: ../src/interface/statusbar.cpp:578 ../src/interface/menu_bar.cpp:100
+#: ../src/interface/menu_bar.cpp:100
 #: ../src/interface/settings/optionspage_filetype.cpp:48
+#: ../src/interface/statusbar.cpp:578
 msgid "&Auto"
 msgstr "자동(&A)"
 
@@ -276,8 +277,9 @@ msgstr "자동 감지(&A)"
 msgid "&Background color:"
 msgstr "배경색(&B):"
 
-#: ../src/interface/statusbar.cpp:580 ../src/interface/menu_bar.cpp:102
+#: ../src/interface/menu_bar.cpp:102
 #: ../src/interface/settings/optionspage_filetype.cpp:52
+#: ../src/interface/statusbar.cpp:580
 msgid "&Binary"
 msgstr "바이너리(&B)"
 
@@ -294,11 +296,11 @@ msgstr "북마크(&B)"
 msgid "&Browse"
 msgstr "찾아보기(&B)"
 
-#: ../src/interface/search.cpp:1343 ../src/interface/edithandler.cpp:1792
-#: ../src/interface/bookmarks_dialog.cpp:94
-#: ../src/interface/sitemanager_controls.cpp:1144
 #: ../src/interface/sitemanager_dialog.cpp:277
 #: ../src/interface/settings/optionspage_edit.cpp:71
+#: ../src/interface/search.cpp:1343 ../src/interface/bookmarks_dialog.cpp:94
+#: ../src/interface/edithandler.cpp:1792
+#: ../src/interface/sitemanager_controls.cpp:1144
 msgid "&Browse..."
 msgstr "찾아보기(&B)..."
 
@@ -346,14 +348,14 @@ msgstr "현재의 연결을 사이트 관리자로 복사(&C)..."
 msgid "&Copy to clipboard"
 msgstr "클립보드로 복사(&C)"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "&Create directory"
 msgstr "디렉터리 만들기(&C)"
 
-#: ../src/interface/context_control.cpp:653
+#: ../src/interface/context_control.cpp:666
 msgid "&Create new tab"
 msgstr "새 탭 만들기(&C)"
 
@@ -377,11 +379,10 @@ msgstr "중복 파일 기본 동작(&D)..."
 msgid "&Delay between failed login attempts:"
 msgstr "실패한 로그인 시도 간격(&D):"
 
+#: ../src/interface/sitemanager_dialog.cpp:334
 #: ../src/interface/LocalTreeView.cpp:1167
 #: ../src/interface/bookmarks_dialog.cpp:333
-#: ../src/interface/filteredit.cpp:100
-#: ../src/interface/sitemanager_dialog.cpp:334
-#: ../src/interface/LocalListView.cpp:891
+#: ../src/interface/filteredit.cpp:100 ../src/interface/LocalListView.cpp:891
 msgid "&Delete"
 msgstr "삭제(&D)"
 
@@ -477,8 +478,8 @@ msgstr "편집(&E)"
 msgid "&Edit filter rules..."
 msgstr "필터 규칙 편집(&E)..."
 
-#: ../src/interface/statusbar.cpp:568 ../src/interface/menu_bar.cpp:71
-#: ../src/interface/menu_bar.cpp:110 ../src/interface/Mainfrm.cpp:2630
+#: ../src/interface/menu_bar.cpp:71 ../src/interface/menu_bar.cpp:110
+#: ../src/interface/statusbar.cpp:568 ../src/interface/Mainfrm.cpp:2630
 msgid "&Enable"
 msgstr "기능 사용(&E)"
 
@@ -486,8 +487,8 @@ msgstr "기능 사용(&E)"
 msgid "&Enable compression"
 msgstr "압축 기능(&E)"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:73
 #: ../src/interface/speedlimits_dialog.cpp:56
+#: ../src/interface/settings/optionspage_transfer.cpp:73
 msgid "&Enable speed limits"
 msgstr "속도 제한 기능 사용(&E)"
 
@@ -511,8 +512,8 @@ msgstr "실행(&E)"
 msgid "&Export Site Manager entries"
 msgstr "사이트 관리자 항목 내보내기(&E)"
 
-#: ../src/interface/menu_bar.cpp:39
 #: ../src/interface/sitemanager_dialog.cpp:1919
+#: ../src/interface/menu_bar.cpp:39
 msgid "&Export..."
 msgstr "내보내기(&E)..."
 
@@ -603,8 +604,8 @@ msgstr "CONNECT 방법을 사용한 HTTP/1.1(&H)"
 msgid "&Help"
 msgstr "도움말(&H)"
 
-#: ../src/interface/menu_bar.cpp:76 ../src/interface/Mainfrm.cpp:2637
-#: ../src/interface/search.cpp:698
+#: ../src/interface/menu_bar.cpp:76 ../src/interface/search.cpp:698
+#: ../src/interface/Mainfrm.cpp:2637
 msgid "&Hide identical files"
 msgstr "동일한 파일 숨기기(&H)"
 
@@ -670,8 +671,8 @@ msgstr "동시 연결 수 제한(&L)"
 msgid "&Local directory tree"
 msgstr "로컬 디렉터리 트리(&L)"
 
-#: ../src/interface/bookmarks_dialog.cpp:87
 #: ../src/interface/sitemanager_dialog.cpp:271
+#: ../src/interface/bookmarks_dialog.cpp:87
 msgid "&Local directory:"
 msgstr "로컬 디렉터리(&L):"
 
@@ -747,14 +748,14 @@ msgstr "새 버전이 있습니다!(&N)"
 msgid "&Next >"
 msgstr "다음(&N) >"
 
-#: ../src/interface/edithandler.cpp:834 ../src/interface/edithandler.cpp:1215
-#: ../src/interface/dialogex.cpp:325
+#: ../src/interface/dialogex.cpp:325 ../src/interface/edithandler.cpp:834
+#: ../src/interface/edithandler.cpp:1215
 msgid "&No"
 msgstr "아니요(&N)"
 
-#: ../src/interface/QueueView.cpp:1822
 #: ../src/interface/settings/optionspage_proxy.cpp:48
 #: ../src/interface/settings/optionspage_ftpproxy.cpp:49
+#: ../src/interface/QueueView.cpp:1822
 msgid "&None"
 msgstr "없음(&N)"
 
@@ -766,22 +767,21 @@ msgstr "일반(&N)"
 msgid "&Numeric value:"
 msgstr "숫자값(&N)"
 
+#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/inputdialog.cpp:27
+#: ../src/interface/verifyhostkeydialog.cpp:73
+#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/manual_transfer.cpp:179
+#: ../src/interface/osx_sandbox_userdirs.cpp:311
+#: ../src/interface/asksavepassworddialog.cpp:65
 #: ../src/interface/verifycertdialog.cpp:636
 #: ../src/interface/verifycertdialog.cpp:706
-#: ../src/interface/asksavepassworddialog.cpp:65
-#: ../src/interface/inputdialog.cpp:27
-#: ../src/interface/bookmarks_dialog.cpp:338
-#: ../src/interface/clearprivatedata.cpp:52
-#: ../src/interface/verifyhostkeydialog.cpp:73
-#: ../src/interface/manual_transfer.cpp:179
-#: ../src/interface/chmoddialog.cpp:155
-#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/bookmarks_dialog.cpp:338 ../src/interface/dialogex.cpp:313
 #: ../src/interface/loginmanager.cpp:71 ../src/interface/loginmanager.cpp:237
-#: ../src/interface/loginmanager.cpp:348 ../src/interface/dialogex.cpp:313
-#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/loginmanager.cpp:348 ../src/interface/chmoddialog.cpp:155
 #: ../src/interface/fileexistsdlg.cpp:100
-#: ../src/interface/osx_sandbox_userdirs.cpp:311
-#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/clearprivatedata.cpp:52
 msgid "&OK"
 msgstr "확인(&O)"
 
@@ -860,8 +860,8 @@ msgstr ""
 msgid "&Remember password until TabFTP is closed"
 msgstr ""
 
-#: ../src/interface/bookmarks_dialog.cpp:98
 #: ../src/interface/sitemanager_dialog.cpp:279
+#: ../src/interface/bookmarks_dialog.cpp:98
 msgid "&Remote directory:"
 msgstr "원격 디렉터리(&R):"
 
@@ -881,17 +881,17 @@ msgstr "제거(&R)"
 msgid "&Remove key"
 msgstr "키 제거(&R)"
 
-#: ../src/interface/QueueView.cpp:1809
 #: ../src/interface/osx_sandbox_userdirs.cpp:306
+#: ../src/interface/QueueView.cpp:1809
 msgid "&Remove selected"
 msgstr "선택된 항목 제거(&R)"
 
-#: ../src/interface/LocalTreeView.cpp:1168
-#: ../src/interface/bookmarks_dialog.cpp:332
-#: ../src/interface/filteredit.cpp:101 ../src/interface/RemoteListView.cpp:1183
-#: ../src/interface/RemoteTreeView.cpp:910
 #: ../src/interface/sitemanager_dialog.cpp:333
-#: ../src/interface/LocalListView.cpp:892
+#: ../src/interface/RemoteListView.cpp:1183
+#: ../src/interface/LocalTreeView.cpp:1168
+#: ../src/interface/RemoteTreeView.cpp:910
+#: ../src/interface/bookmarks_dialog.cpp:332
+#: ../src/interface/filteredit.cpp:101 ../src/interface/LocalListView.cpp:892
 msgid "&Rename"
 msgstr "이름 바꾸기(&R)"
 
@@ -1141,7 +1141,7 @@ msgstr "버전 3(&V)"
 msgid "&View"
 msgstr "보기(&V)"
 
-#: ../src/interface/search.cpp:1274 ../src/interface/RemoteListView.cpp:1173
+#: ../src/interface/RemoteListView.cpp:1173 ../src/interface/search.cpp:1274
 msgid "&View/Edit"
 msgstr "보기/편집(&V)"
 
@@ -1157,8 +1157,8 @@ msgstr "업데이트 확인할 항목(&W):"
 msgid "&Write"
 msgstr "쓰기(&W)"
 
-#: ../src/interface/edithandler.cpp:831 ../src/interface/edithandler.cpp:1212
-#: ../src/interface/dialogex.cpp:321
+#: ../src/interface/dialogex.cpp:321 ../src/interface/edithandler.cpp:831
+#: ../src/interface/edithandler.cpp:1212
 msgid "&Yes"
 msgstr "예(&Y)"
 
@@ -1237,10 +1237,10 @@ msgstr "(예: %H-%M-%S)"
 msgid "(example: %Y-%m-%d)"
 msgstr "(예: %Y-%m-%d)"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:84
-#: ../src/interface/settings/optionspage_transfer.cpp:92
 #: ../src/interface/speedlimits_dialog.cpp:68
 #: ../src/interface/speedlimits_dialog.cpp:72
+#: ../src/interface/settings/optionspage_transfer.cpp:84
+#: ../src/interface/settings/optionspage_transfer.cpp:92
 #, c-format
 msgid "(in %s/s)"
 msgstr "(%s/s)"
@@ -1354,8 +1354,8 @@ msgstr "입력하신 이름은 이미 존재하는 북마크입니다. 다른 �
 msgid "A default editor needs to be set."
 msgstr "기본 편집기를 설정해야 합니다."
 
-#: ../src/interface/state.cpp:919 ../src/interface/RemoteListView.cpp:272
-#: ../src/interface/RemoteTreeView.cpp:115
+#: ../src/interface/RemoteListView.cpp:272
+#: ../src/interface/RemoteTreeView.cpp:115 ../src/interface/state.cpp:919
 msgid "A directory cannot be dragged into one of its subdirectories."
 msgstr "디렉터리를 하위 디렉터리에 끌어다 놓을 수는 없습니다."
 
@@ -1379,7 +1379,7 @@ msgid ""
 "A file with that name is still being edited. Please close it and try again."
 msgstr "같은 이름의 파일이 아직 편집 중입니다. 닫은 후 재시도하십시오."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid ""
 "A local filename could not be decoded.\n"
 "Please make sure the LC_CTYPE (or LC_ALL) environment variable is set "
@@ -1392,8 +1392,8 @@ msgstr ""
 "이 문제를 해결하지 않으면 파일 목록에서 파일이 누락될 수 있습니다.\n"
 "이 메시지는 앞으로 이 세션에서는 더 보여주지 않습니다."
 
-#: ../src/interface/asksavepassworddialog.cpp:61
 #: ../src/interface/settings/optionspage_passwords.cpp:60
+#: ../src/interface/asksavepassworddialog.cpp:61
 msgid ""
 "A lost master password cannot be recovered! Please thoroughly memorize your "
 "password."
@@ -1428,8 +1428,9 @@ msgstr ""
 "원격 작업이 진행 중인데 탐색 동기화 기능이 설정되었습니다.\n"
 "탐색 동기화를 중지하고 로컬 디렉터리를 변경하겠습니까?"
 
-#: ../src/interface/statusbar.cpp:579 ../src/interface/menu_bar.cpp:101
+#: ../src/interface/menu_bar.cpp:101
 #: ../src/interface/settings/optionspage_filetype.cpp:50
+#: ../src/interface/statusbar.cpp:579
 msgid "A&SCII"
 msgstr "ASCII(&S)"
 
@@ -1811,8 +1812,8 @@ msgstr "블랙보드"
 msgid "Blue"
 msgstr "파랑"
 
-#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 #: ../src/interface/sitemanager_dialog.cpp:388
+#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 msgid "Bookmark"
 msgstr "북마크"
 
@@ -1859,12 +1860,12 @@ msgstr "모두 지우기(&L)"
 msgid "C&omparative search"
 msgstr "비교 검색(&O)"
 
-#: ../src/interface/search.cpp:1282 ../src/interface/RemoteListView.cpp:1184
+#: ../src/interface/RemoteListView.cpp:1184 ../src/interface/search.cpp:1282
 #: ../src/interface/RemoteTreeView.cpp:911
 msgid "C&opy URL(s) to clipboard"
 msgstr "클립보드로 URL 복사(&O)"
 
-#: ../src/interface/search.cpp:1278 ../src/interface/RemoteListView.cpp:1185
+#: ../src/interface/RemoteListView.cpp:1185 ../src/interface/search.cpp:1278
 #: ../src/interface/RemoteTreeView.cpp:912
 msgid "C&opy URL(s) with password to clipboard"
 msgstr "비밀번호를 포함한 URL을 클립보드로 복사(&O)"
@@ -1889,26 +1890,26 @@ msgstr "CPU 기능:"
 msgid "Calculating timezone offset of server..."
 msgstr "서버의 시간대 오차 계산..."
 
+#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/sitemanager_dialog.cpp:349
+#: ../src/interface/inputdialog.cpp:31
+#: ../src/interface/verifyhostkeydialog.cpp:77
+#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/manual_transfer.cpp:184
+#: ../src/interface/osx_sandbox_userdirs.cpp:315
+#: ../src/interface/settings/settingsdialog.cpp:75
+#: ../src/interface/asksavepassworddialog.cpp:69
 #: ../src/interface/verifycertdialog.cpp:393
 #: ../src/interface/verifycertdialog.cpp:643
 #: ../src/interface/verifycertdialog.cpp:713
-#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
-#: ../src/interface/asksavepassworddialog.cpp:69
-#: ../src/interface/inputdialog.cpp:31
-#: ../src/interface/bookmarks_dialog.cpp:342
-#: ../src/interface/clearprivatedata.cpp:56 ../src/interface/listctrlex.cpp:745
-#: ../src/interface/verifyhostkeydialog.cpp:77
-#: ../src/interface/manual_transfer.cpp:184
-#: ../src/interface/chmoddialog.cpp:160 ../src/interface/filteredit.cpp:143
-#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/bookmarks_dialog.cpp:342 ../src/interface/dialogex.cpp:317
 #: ../src/interface/loginmanager.cpp:75 ../src/interface/loginmanager.cpp:241
-#: ../src/interface/loginmanager.cpp:353 ../src/interface/dialogex.cpp:317
-#: ../src/interface/sitemanager_dialog.cpp:349
-#: ../src/interface/settings/settingsdialog.cpp:75
-#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/loginmanager.cpp:353 ../src/interface/chmoddialog.cpp:160
+#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
+#: ../src/interface/listctrlex.cpp:745 ../src/interface/filteredit.cpp:143
 #: ../src/interface/fileexistsdlg.cpp:104
-#: ../src/interface/osx_sandbox_userdirs.cpp:315
-#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/clearprivatedata.cpp:56
 msgid "Cancel"
 msgstr "취소"
 
@@ -1937,7 +1938,7 @@ msgid ""
 "in progress."
 msgstr "디렉터리를 변경할 수 없습니다. 이미 탐색 동기화 동작이 진행 중입니다."
 
-#: ../src/interface/context_control.cpp:468
+#: ../src/interface/context_control.cpp:481
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1945,7 +1946,7 @@ msgstr ""
 "동작 중에 탭을 닫을 수 없습니다.\n"
 "현재 작업을 취소하고 탭을 닫습니까?"
 
-#: ../src/interface/context_control.cpp:600
+#: ../src/interface/context_control.cpp:613
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -1983,8 +1984,8 @@ msgstr "SFTP 서버로 FTP를 연결하지 못했습니다. 적합한 프로토�
 msgid "Cannot load key file"
 msgstr "키 파일을 열 수 없음"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Cannot rename entry"
 msgstr "파일명을 바꿀 수 없음"
 
@@ -2064,7 +2065,7 @@ msgstr "파일 속성 바꾸기"
 msgid "Change the file permissions."
 msgstr "파일의 권한을 변경하십시오."
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid "Character encoding issue"
 msgstr "문자 인코딩"
 
@@ -2134,9 +2135,9 @@ msgstr "키 파일을 선택하세요"
 msgid "Choose the default local directory"
 msgstr "기본 로컬 디렉터리 선택"
 
+#: ../src/interface/sitemanager_dialog.cpp:1987
 #: ../src/interface/bookmarks_dialog.cpp:195
 #: ../src/interface/bookmarks_dialog.cpp:487
-#: ../src/interface/sitemanager_dialog.cpp:1987
 msgid "Choose the local directory"
 msgstr "로컬 디렉터리 선택"
 
@@ -2144,7 +2145,7 @@ msgstr "로컬 디렉터리 선택"
 msgid "Cipher:"
 msgstr "암호화:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:655
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
 msgid "Cl&ose tab"
 msgstr "탭 닫기(&O)"
 
@@ -2226,10 +2227,10 @@ msgstr "열 설정"
 msgid "Command and its arguments need to be properly quoted."
 msgstr "명령 및 그 인자는 적절히 따옴표로 감싸야 합니다."
 
-#: ../src/interface/fzputtygen_interface.cpp:218
-#: ../src/interface/fzputtygen_interface.cpp:242
 #: ../src/interface/storj_key_interface.cpp:89
 #: ../src/interface/storj_key_interface.cpp:113
+#: ../src/interface/fzputtygen_interface.cpp:218
+#: ../src/interface/fzputtygen_interface.cpp:242
 msgid "Command failed"
 msgstr "명령 실패"
 
@@ -2335,10 +2336,10 @@ msgstr ""
 msgid "Confirm deletion"
 msgstr "삭제 확인"
 
-#: ../src/interface/file_utils.cpp:375 ../src/interface/search.cpp:1695
-#: ../src/interface/search.cpp:2110 ../src/interface/edithandler.cpp:1102
-#: ../src/interface/RemoteListView.cpp:1542
+#: ../src/interface/RemoteListView.cpp:1542 ../src/interface/search.cpp:1695
+#: ../src/interface/search.cpp:2110 ../src/interface/file_utils.cpp:375
 #: ../src/interface/RemoteTreeView.cpp:1092
+#: ../src/interface/edithandler.cpp:1102
 #: ../src/interface/LocalListView.cpp:2040
 msgid "Confirmation needed"
 msgstr "확인이 필요함"
@@ -2378,13 +2379,13 @@ msgstr "연결 중"
 msgid "Connecting to %s"
 msgstr "%s에 연결"
 
-#: ../src/engine/ftp/logon.cpp:104 ../src/engine/controlsocket.cpp:878
+#: ../src/engine/controlsocket.cpp:878 ../src/engine/ftp/logon.cpp:104
 #, c-format
 msgid "Connecting to %s through %s proxy"
 msgstr "%s 프록시를 통해 %s에 연결"
 
-#: ../src/engine/sftp/connect.cpp:40 ../src/engine/storj/connect.cpp:33
-#: ../src/engine/controlsocket.cpp:818
+#: ../src/engine/controlsocket.cpp:818 ../src/engine/sftp/connect.cpp:40
+#: ../src/engine/storj/connect.cpp:33
 #, c-format
 msgid "Connecting to %s..."
 msgstr "%s에 연결..."
@@ -2407,7 +2408,7 @@ msgstr "\"%s\"(으)로 연결 시도 실패, 다음 주소 시도."
 msgid "Connection attempt failed with \"%s\"."
 msgstr "\"%s\"(으)로 연결 시도 실패."
 
-#: ../src/engine/engineprivate.cpp:723 ../src/engine/controlsocket.cpp:177
+#: ../src/engine/controlsocket.cpp:177 ../src/engine/engineprivate.cpp:723
 msgid "Connection attempt interrupted by user"
 msgstr "사용자에 의해 연결 시도 중단"
 
@@ -2537,7 +2538,7 @@ msgstr "명령을 서버 인코딩으로 변환하지 못함"
 msgid "Could not convert private key"
 msgstr "개인 키를 변환하지 못함"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
 msgid "Could not copy URLs"
 msgstr "URL 복사 실패"
@@ -2595,7 +2596,7 @@ msgstr ""
 msgid "Could not establish connection to server"
 msgstr "서버와의 연결을 수립하지 못함"
 
-#: ../src/interface/FileZilla.cpp:343
+#: ../src/interface/FileZilla.cpp:350
 msgid ""
 "Could not find the resource files for TabFTP, closing TabFTP.\n"
 "You can specify the data directory of TabFTP by setting the FZ_DATADIR "
@@ -2606,8 +2607,8 @@ msgstr ""
 msgid "Could not generate custom login sequence."
 msgstr "사용자 정의 로그인 절차를 생성하지 못함."
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Could not generate key"
 msgstr "키를 생성하지 못함"
 
@@ -2714,9 +2715,9 @@ msgstr "'%s'의 크기를 구하지 못함"
 msgid "Could not open '%s'"
 msgstr "'%s'을 열지 못함"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
-#: ../src/interface/aboutdialog.cpp:222
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
+#: ../src/interface/aboutdialog.cpp:222
 msgid "Could not open clipboard"
 msgstr "클립보드를 열지 못함"
 
@@ -2770,8 +2771,8 @@ msgstr "fzstorj로 명령을 보내지 못함."
 msgid "Could not start transfer"
 msgstr "전송을 시작하지 못함"
 
-#: ../src/interface/sitemanager.cpp:329
 #: ../src/interface/sitemanager_dialog.cpp:799
+#: ../src/interface/sitemanager.cpp:329
 #, c-format
 msgid ""
 "Could not write \"%s\", any changes to the Site Manager could not be saved: "
@@ -2789,14 +2790,14 @@ msgstr "\"%s\" 쓰기에 실패하여 북마크를 추가하지 못했습니다.
 msgid "Could not write \"%s\", the global bookmarks could no be saved: %s"
 msgstr "\"%s\" 쓰기에 실패하여 글로벌 북마크를 저장하지 못했습니다. %s"
 
-#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #: ../src/interface/sitemanager_dialog.cpp:1970
+#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #, c-format
 msgid "Could not write \"%s\", the selected sites could not be exported: %s"
 msgstr "\"%s\" 쓰기에 실패하여 선택하신 사이트를 내보내지 못했습니다. %s"
 
-#: ../src/interface/verifycertdialog.cpp:29
 #: ../src/interface/xmlfunctions.cpp:16 ../src/interface/Options.cpp:185
+#: ../src/interface/verifycertdialog.cpp:29
 #, c-format
 msgid "Could not write \"%s\":"
 msgstr "\"%s\" 쓰지 못함:"
@@ -2831,15 +2832,15 @@ msgstr "로컬에 누락된 디렉터리를 만들고 그 안으로 이동(&M)"
 msgid "Create &missing remote directory and enter it"
 msgstr "원격에 누락된 디렉터리를 만들고 그 안으로 이동(&M)"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "Create a new subdirectory in the current directory"
 msgstr "현재 디렉터리에 새 하위 디렉터리 만들기"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create a new subdirectory in the current directory and change into it"
@@ -2849,15 +2850,15 @@ msgstr "현재 디렉터리에 새 하위 디렉터리 만들고 그 안으로 �
 msgid "Create a new, empty file in the current directory"
 msgstr "현재 디렉터리에 빈 파일 새로 만들기"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create director&y and enter it"
 msgstr "디렉터리 만들고 그 안으로 이동(&Y)"
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Create directory"
@@ -2871,8 +2872,8 @@ msgstr "빈 파일 만들기"
 msgid "Creating directory"
 msgstr "디렉터리 만들기"
 
-#: ../src/engine/sftp/mkd.cpp:35 ../src/engine/storj/mkd.cpp:25
-#: ../src/engine/ftp/mkd.cpp:37
+#: ../src/engine/ftp/mkd.cpp:37 ../src/engine/sftp/mkd.cpp:35
+#: ../src/engine/storj/mkd.cpp:25
 #, c-format
 msgid "Creating directory '%s'..."
 msgstr "'%s' 디렉터리 생성..."
@@ -2973,9 +2974,8 @@ msgstr "십진수 단위의 SI 표기(&E) (예: 1 KB = 1000 bytes)"
 msgid "D&efault"
 msgstr "기본(&E)"
 
-#: ../src/interface/search.cpp:1264 ../src/interface/search.cpp:1275
-#: ../src/interface/RemoteListView.cpp:1182
-#: ../src/interface/RemoteTreeView.cpp:909
+#: ../src/interface/RemoteListView.cpp:1182 ../src/interface/search.cpp:1264
+#: ../src/interface/search.cpp:1275 ../src/interface/RemoteTreeView.cpp:909
 msgid "D&elete"
 msgstr "삭제(&E)"
 
@@ -2987,8 +2987,8 @@ msgstr "디렉터리 비교(&I)"
 msgid "D&isable all"
 msgstr "모두 해제(&I)"
 
-#: ../src/interface/asksavepassworddialog.cpp:44
 #: ../src/interface/settings/optionspage_passwords.cpp:45
+#: ../src/interface/asksavepassworddialog.cpp:44
 msgid "D&o not save passwords"
 msgstr "비밀번호 저장 안함(&O)"
 
@@ -3079,8 +3079,8 @@ msgstr "기본 전송 모드:"
 msgid "Default transfer type:"
 msgstr "기본 전송 유형:"
 
-#: ../src/interface/netconfwizard.cpp:159
 #: ../src/interface/settings/optionspage_connection_active.cpp:87
+#: ../src/interface/netconfwizard.cpp:159
 msgid "Default: http://ip.tabftp.org/ip.php"
 msgstr "기본값: http://ip.tabftp.org/ip.php"
 
@@ -3131,12 +3131,12 @@ msgstr "심볼릭 링크 삭제"
 msgid "Desktop"
 msgstr "바탕 화면"
 
-#: ../src/interface/verifycertdialog.cpp:327
 #: ../src/interface/verifyhostkeydialog.cpp:58
+#: ../src/interface/verifycertdialog.cpp:327
 msgid "Details"
 msgstr "상세 정보"
 
-#: ../src/interface/sitemanager_dialog.cpp:724 ../src/interface/import.cpp:92
+#: ../src/interface/import.cpp:92 ../src/interface/sitemanager_dialog.cpp:724
 msgid "Detected newer version of TabFTP"
 msgstr ""
 
@@ -3156,12 +3156,12 @@ msgstr "디렉터리"
 msgid "Directory access permissions"
 msgstr "디렉터리 접근 권한"
 
-#: ../src/interface/Mainfrm.cpp:2580 ../src/interface/Mainfrm.cpp:2601
-#: ../src/interface/filelistctrl.cpp:495 ../src/interface/view.cpp:116
-#: ../src/interface/toolbar.cpp:112
-#: ../src/interface/sitemanager_controls.cpp:1161
 #: ../src/interface/sitemanager_dialog.cpp:283
 #: ../src/interface/settings/optionspage_filelists.cpp:64
+#: ../src/interface/view.cpp:116 ../src/interface/Mainfrm.cpp:2580
+#: ../src/interface/Mainfrm.cpp:2601 ../src/interface/filelistctrl.cpp:495
+#: ../src/interface/toolbar.cpp:112
+#: ../src/interface/sitemanager_controls.cpp:1161
 msgid "Directory comparison"
 msgstr "디렉터리 비교"
 
@@ -3213,9 +3213,9 @@ msgstr ""
 msgid "Disconnect from server"
 msgstr "서버 연결 종료"
 
-#: ../src/interface/queue.cpp:398 ../src/engine/ftp/ftpcontrolsocket.cpp:67
-#: ../src/engine/controlsocket.cpp:54 ../src/engine/controlsocket.cpp:739
-#: ../src/engine/controlsocket.cpp:838
+#: ../src/interface/queue.cpp:398 ../src/engine/controlsocket.cpp:54
+#: ../src/engine/controlsocket.cpp:739 ../src/engine/controlsocket.cpp:838
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:67
 msgid "Disconnected from server"
 msgstr "서버와의 연결이 종료됨"
 
@@ -3298,8 +3298,8 @@ msgstr "더블 클릭 동작"
 msgid "Download"
 msgstr "다운로드"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:78
 #: ../src/interface/speedlimits_dialog.cpp:65
+#: ../src/interface/settings/optionspage_transfer.cpp:78
 msgid "Download &limit:"
 msgstr "다운로드 제한(&L):"
 
@@ -3343,16 +3343,16 @@ msgstr "%s 다운로드"
 msgid "Downloading update..."
 msgstr "업데이트 다운로드..."
 
-#: ../src/interface/LocalTreeView.cpp:118 ../src/interface/QueueView.cpp:104
 #: ../src/interface/RemoteListView.cpp:120
-#: ../src/interface/RemoteTreeView.cpp:91
+#: ../src/interface/LocalTreeView.cpp:118
+#: ../src/interface/RemoteTreeView.cpp:91 ../src/interface/QueueView.cpp:104
 #: ../src/interface/LocalListView.cpp:122
 msgid ""
 "Drag&drop between different instances of TabFTP has not been implemented yet."
 msgstr ""
 
-#: ../src/interface/LocalTreeView.cpp:143 ../src/interface/QueueView.cpp:118
-#: ../src/interface/RemoteTreeView.cpp:96
+#: ../src/interface/LocalTreeView.cpp:143
+#: ../src/interface/RemoteTreeView.cpp:96 ../src/interface/QueueView.cpp:118
 #: ../src/interface/LocalListView.cpp:146
 msgid "Drag&drop between different servers has not been implemented yet."
 msgstr "서로 다른 서버 사이에서의 끌어서 놓기는 아직 지원되지 않습니다."
@@ -3382,8 +3382,8 @@ msgstr "실행(&X)"
 msgid "E&xit"
 msgstr "나가기(&X)"
 
-#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 #: ../src/interface/queueview_successful.cpp:34
+#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 msgid "E&xport..."
 msgstr "내보내기(&X)..."
 
@@ -3599,8 +3599,8 @@ msgstr "입력 파일은 ASCII로 전송됩니다"
 msgid "Entered file would transfer as binary"
 msgstr "입력 파일은 이진으로 전송됩니다"
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Error"
 msgstr "오류"
 
@@ -3621,21 +3621,22 @@ msgstr "가져오기 오류"
 msgid "Error loading queue"
 msgstr "대기열 로딩 오류"
 
-#: ../src/interface/wrapengine.cpp:970 ../src/interface/sitemanager.cpp:44
-#: ../src/interface/sitemanager.cpp:281 ../src/interface/sitemanager.cpp:358
-#: ../src/interface/sitemanager.cpp:446 ../src/interface/sitemanager.cpp:544
-#: ../src/interface/sitemanager.cpp:600 ../src/interface/search.cpp:1839
-#: ../src/interface/search.cpp:1873 ../src/interface/bookmarks_dialog.cpp:235
+#: ../src/interface/sitemanager_dialog.cpp:717
+#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/sitemanager.cpp:44 ../src/interface/sitemanager.cpp:281
+#: ../src/interface/sitemanager.cpp:358 ../src/interface/sitemanager.cpp:446
+#: ../src/interface/sitemanager.cpp:544 ../src/interface/sitemanager.cpp:600
+#: ../src/interface/osx_sandbox_userdirs.cpp:67
+#: ../src/interface/osx_sandbox_userdirs.cpp:138
+#: ../src/interface/search.cpp:1839 ../src/interface/search.cpp:1873
+#: ../src/interface/wrapengine.cpp:970 ../src/interface/Options.cpp:156
+#: ../src/interface/bookmarks_dialog.cpp:235
 #: ../src/interface/bookmarks_dialog.cpp:397
 #: ../src/interface/bookmarks_dialog.cpp:853
 #: ../src/interface/bookmarks_dialog.cpp:893
-#: ../src/interface/bookmarks_dialog.cpp:946 ../src/interface/Options.cpp:156
-#: ../src/interface/sitemanager_dialog.cpp:717
-#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/bookmarks_dialog.cpp:946
 #: ../src/interface/filter_manager.cpp:527
 #: ../src/interface/filter_manager.cpp:570
-#: ../src/interface/osx_sandbox_userdirs.cpp:67
-#: ../src/interface/osx_sandbox_userdirs.cpp:138
 msgid "Error loading xml file"
 msgstr "xml 파일 여는 중 오류"
 
@@ -3643,21 +3644,20 @@ msgstr "xml 파일 여는 중 오류"
 msgid "Error saving queue"
 msgstr "대기열 저장 오류"
 
-#: ../src/interface/fzputtygen_interface.cpp:182
-#: ../src/interface/fzputtygen_interface.cpp:197
 #: ../src/interface/storj_key_interface.cpp:53
 #: ../src/interface/storj_key_interface.cpp:68
+#: ../src/interface/fzputtygen_interface.cpp:182
+#: ../src/interface/fzputtygen_interface.cpp:197
 msgid "Error starting program"
 msgstr "프로그램 시작 오류"
 
-#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
-#: ../src/interface/sitemanager.cpp:480
-#: ../src/interface/verifycertdialog.cpp:30
-#: ../src/interface/bookmarks_dialog.cpp:433
-#: ../src/interface/bookmarks_dialog.cpp:988
-#: ../src/interface/xmlfunctions.cpp:20 ../src/interface/Options.cpp:190
 #: ../src/interface/sitemanager_dialog.cpp:800
 #: ../src/interface/sitemanager_dialog.cpp:1971
+#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
+#: ../src/interface/sitemanager.cpp:480 ../src/interface/xmlfunctions.cpp:20
+#: ../src/interface/Options.cpp:190 ../src/interface/verifycertdialog.cpp:30
+#: ../src/interface/bookmarks_dialog.cpp:433
+#: ../src/interface/bookmarks_dialog.cpp:988
 msgid "Error writing xml file"
 msgstr "xml 파일 쓰는 중 오류"
 
@@ -3738,8 +3738,8 @@ msgstr "FTP - 보안되지 않은 파일 전송 프로토콜"
 msgid "FTP Keep-alive"
 msgstr "FTP 연결 유지"
 
-#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 #: ../src/interface/settings/settingsdialog.cpp:126
+#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 msgid "FTP Proxy"
 msgstr "FTP 프록시"
 
@@ -3964,8 +3964,8 @@ msgstr "파일이 변경됨"
 msgid "File lists"
 msgstr "파일 목록"
 
-#: ../src/interface/edithandler.cpp:1903 ../src/interface/FileZilla.cpp:489
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/FileZilla.cpp:496 ../src/interface/edithandler.cpp:1903
 msgid "File not found"
 msgstr "파일을 찾을 수 없음"
 
@@ -4013,15 +4013,15 @@ msgstr "파일 전송이 아직 진행 중입니다."
 msgid "Filelist status &bars"
 msgstr "파일 목록 상태 표시줄(&B)"
 
-#: ../src/interface/search.cpp:164 ../src/interface/edithandler.cpp:1391
 #: ../src/interface/RemoteListView.cpp:442
-#: ../src/interface/filter_conditions_dialog.cpp:100
 #: ../src/interface/settings/optionspage_connection_sftp.cpp:85
-#: ../src/interface/LocalListView.cpp:314
+#: ../src/interface/search.cpp:164
+#: ../src/interface/filter_conditions_dialog.cpp:100
+#: ../src/interface/edithandler.cpp:1391 ../src/interface/LocalListView.cpp:314
 msgid "Filename"
 msgstr "파일명"
 
-#: ../src/engine/sftp/delete.cpp:16 ../src/engine/ftp/delete.cpp:31
+#: ../src/engine/ftp/delete.cpp:31 ../src/engine/sftp/delete.cpp:16
 #, c-format
 msgid "Filename cannot be constructed for directory %s and filename %s"
 msgstr "%s 디렉터리와 %s 파일명으로 파일명을 구성할 수 없습니다"
@@ -4034,8 +4034,8 @@ msgstr "파일명이 올바르지 않음"
 msgid "Filename unchanged"
 msgstr "파일명이 변경되지 않음"
 
-#: ../src/interface/edithandler.cpp:795
 #: ../src/interface/settings/optionspage_logging.cpp:50
+#: ../src/interface/edithandler.cpp:795
 msgid "Filename:"
 msgstr "파일명:"
 
@@ -4057,7 +4057,7 @@ msgstr "현재 편집 중인 파일"
 msgid "Files matching a filter rule are removed from directory listings."
 msgstr "필터 규칙에 맞는 파일을 디렉터리 목록에서 제거합니다."
 
-#: ../src/interface/search.cpp:166 ../src/interface/RemoteListView.cpp:443
+#: ../src/interface/RemoteListView.cpp:443 ../src/interface/search.cpp:166
 #: ../src/interface/filter_conditions_dialog.cpp:104
 #: ../src/interface/LocalListView.cpp:315
 msgid "Filesize"
@@ -4067,7 +4067,7 @@ msgstr "크기"
 msgid "Filesize format"
 msgstr "파일 크기 형식"
 
-#: ../src/interface/search.cpp:167 ../src/interface/RemoteListView.cpp:444
+#: ../src/interface/RemoteListView.cpp:444 ../src/interface/search.cpp:167
 #: ../src/interface/LocalListView.cpp:316
 msgid "Filetype"
 msgstr "파일 유형"
@@ -4318,10 +4318,10 @@ msgstr "호스트가 '['로 시작하는데 닫는 괄호가 없습니다."
 msgid "Host unreachable"
 msgstr "호스트 도달 불가"
 
+#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/verifycertdialog.cpp:350
 #: ../src/interface/verifycertdialog.cpp:626
 #: ../src/interface/verifycertdialog.cpp:696
-#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/loginmanager.cpp:37 ../src/interface/loginmanager.cpp:165
 msgid "Host:"
 msgstr "호스트:"
@@ -4565,8 +4565,8 @@ msgid ""
 "TabFTP has no influence on the ports your system chooses."
 msgstr ""
 
-#: ../src/interface/netconfwizard.cpp:143
 #: ../src/interface/settings/optionspage_connection_active.cpp:74
+#: ../src/interface/netconfwizard.cpp:143
 msgid ""
 "In order to use active mode, TabFTP needs to know your external IP address."
 msgstr ""
@@ -4683,7 +4683,7 @@ msgstr "부적합한 경로"
 msgid "Invalid port given. The port has to be a value from 1 to 65535."
 msgstr "지정 포트 이상. 포트 번호는 1 ~ 65535 사이 값이어야 합니다."
 
-#: ../src/interface/quickconnectbar.cpp:173 ../src/commonui/site.cpp:207
+#: ../src/commonui/site.cpp:207 ../src/interface/quickconnectbar.cpp:173
 msgid ""
 "Invalid protocol specified. Valid protocols are:\n"
 "ftp:// for normal FTP with optional encryption,\n"
@@ -4792,7 +4792,7 @@ msgstr "언어"
 msgid "Language changed"
 msgstr "언어 변경됨"
 
-#: ../src/interface/search.cpp:168 ../src/interface/RemoteListView.cpp:445
+#: ../src/interface/RemoteListView.cpp:445 ../src/interface/search.cpp:168
 #: ../src/interface/LocalListView.cpp:317
 msgid "Last modified"
 msgstr "최종 수정"
@@ -4806,8 +4806,8 @@ msgid "Leave empty to keep existing data."
 msgstr "기존 데이터를 유지하려면 비워두세요."
 
 #. @translator: Keep this string as short as possible
-#: ../src/interface/sitemanager_controls.cpp:377
 #: ../src/interface/settings/optionspage_passwords.cpp:95
+#: ../src/interface/sitemanager_controls.cpp:377
 msgid "Leave empty to keep existing password."
 msgstr "기존 비밀번호를 유지하려면 비워두세요."
 
@@ -4849,7 +4849,7 @@ msgid "Lo&west available port:"
 msgstr "가장 낮은 가능 포트(&W):"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:264
+#: ../src/interface/context_control.cpp:284
 msgid "Local"
 msgstr "로컬"
 
@@ -4915,8 +4915,8 @@ msgstr "로그 파일"
 msgid "Logged in"
 msgstr "로그인"
 
-#: ../src/interface/settings/optionspage_logging.cpp:40
 #: ../src/interface/settings/settingsdialog.cpp:151
+#: ../src/interface/settings/optionspage_logging.cpp:40
 msgid "Logging"
 msgstr "로깅"
 
@@ -5066,9 +5066,9 @@ msgstr "내 컴퓨터"
 msgid "My Documents"
 msgstr "내 문서"
 
-#: ../src/interface/sitemanager.cpp:203
 #: ../src/interface/sitemanager_dialog.cpp:703
 #: ../src/interface/sitemanager_dialog.cpp:706
+#: ../src/interface/sitemanager.cpp:203
 msgid "My Sites"
 msgstr "내 사이트"
 
@@ -5085,8 +5085,8 @@ msgstr "(없음)"
 msgid "Name"
 msgstr "이름"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Name already exists"
 msgstr "이름이 이미 존재함"
 
@@ -5144,11 +5144,12 @@ msgstr "새 폴더(&F)"
 msgid "New &tab"
 msgstr "새 탭(&T)"
 
-#: ../src/interface/bookmarks_dialog.cpp:331
 #: ../src/interface/sitemanager_dialog.cpp:332
+#: ../src/interface/bookmarks_dialog.cpp:331
 msgid "New Book&mark"
 msgstr "새 북마크(&M)"
 
+#: ../src/interface/sitemanager_dialog.cpp:1888
 #: ../src/interface/sitemanager.cpp:389
 #: ../src/interface/bookmarks_dialog.cpp:57
 #: ../src/interface/bookmarks_dialog.cpp:122
@@ -5164,12 +5165,11 @@ msgstr "새 북마크(&M)"
 #: ../src/interface/bookmarks_dialog.cpp:680
 #: ../src/interface/bookmarks_dialog.cpp:701
 #: ../src/interface/bookmarks_dialog.cpp:958
-#: ../src/interface/sitemanager_dialog.cpp:1888
 msgid "New bookmark"
 msgstr "새 북마크"
 
-#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteListView.cpp:1452
+#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteTreeView.cpp:1305
 msgid "New directory"
 msgstr "새 디렉터리"
@@ -5187,8 +5187,8 @@ msgstr "새 필터"
 msgid "New folder"
 msgstr "새 폴더"
 
-#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 #: ../src/interface/sitemanager_dialog.cpp:1861
+#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 msgid "New site"
 msgstr "새 사이트"
 
@@ -5293,9 +5293,10 @@ msgstr "지원되지 않는 SOCKS5 인증 방법임"
 msgid "No username given."
 msgstr "사용자명 없음."
 
-#: ../src/interface/sitemanager.cpp:25 ../src/interface/verifycertdialog.cpp:98
+#: ../src/interface/sitemanager.cpp:25
 #: ../src/interface/settings/optionspage_filelists.cpp:84
 #: ../src/interface/settings/optionspage_filelists.cpp:90
+#: ../src/interface/verifycertdialog.cpp:98
 msgid "None"
 msgstr "없음"
 
@@ -5363,14 +5364,13 @@ msgstr "소숫점 미만 자리 수:"
 msgid "Number of retries has to be between 0 and 99."
 msgstr "재시도 회수는 0 ~ 99입니다."
 
-#: ../src/interface/verifycertdialog.cpp:389
-#: ../src/interface/edithandler.cpp:1205 ../src/interface/edithandler.cpp:1488
-#: ../src/interface/edithandler.cpp:1797
-#: ../src/interface/welcome_dialog.cpp:119 ../src/interface/listctrlex.cpp:742
-#: ../src/interface/filteredit.cpp:140
 #: ../src/interface/sftp_crypt_info_dlg.cpp:48
-#: ../src/interface/aboutdialog.cpp:133
+#: ../src/interface/welcome_dialog.cpp:119
 #: ../src/interface/settings/settingsdialog.cpp:71
+#: ../src/interface/verifycertdialog.cpp:389
+#: ../src/interface/aboutdialog.cpp:133 ../src/interface/edithandler.cpp:1205
+#: ../src/interface/edithandler.cpp:1488 ../src/interface/edithandler.cpp:1797
+#: ../src/interface/listctrlex.cpp:742 ../src/interface/filteredit.cpp:140
 #: ../src/interface/filter_manager.cpp:123
 msgid "OK"
 msgstr "확인"
@@ -5496,8 +5496,8 @@ msgstr "기타 SFTP 옵션"
 msgid "Other:"
 msgstr "기타:"
 
-#: ../src/interface/verifycertdialog.cpp:283
 #: ../src/interface/settings/optionspage_connection_ftp.cpp:37
+#: ../src/interface/verifycertdialog.cpp:283
 msgid "Overview"
 msgstr "개요"
 
@@ -5542,7 +5542,7 @@ msgstr "자체 빌드 유형: %s\n"
 msgid "Owner permissions"
 msgstr "소유자 권한"
 
-#: ../src/interface/search.cpp:170 ../src/interface/RemoteListView.cpp:447
+#: ../src/interface/RemoteListView.cpp:447 ../src/interface/search.cpp:170
 msgid "Owner/Group"
 msgstr "소유자/그룹"
 
@@ -5573,7 +5573,7 @@ msgstr "PPK 파일"
 msgid "Pa&ssive (recommended)"
 msgstr "수동형(&S) (권장)"
 
-#: ../src/interface/Mainfrm.cpp:2775
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
 msgid "Parameter not a valid URL"
 msgstr "인수가 유효하지 않은 URL"
 
@@ -5607,8 +5607,8 @@ msgstr "수동형 모드가 기본 전송 모드로 설정되었습니다."
 msgid "Password required"
 msgstr "비밀번호 요구됨"
 
-#: ../src/interface/settings/optionspage_passwords.cpp:41
 #: ../src/interface/settings/settingsdialog.cpp:138
+#: ../src/interface/settings/optionspage_passwords.cpp:41
 msgid "Passwords"
 msgstr "비밀번호"
 
@@ -5617,13 +5617,13 @@ msgstr "비밀번호"
 msgid "Path"
 msgstr "경로"
 
-#: ../src/engine/sftp/rmd.cpp:14 ../src/engine/ftp/rmd.cpp:28
-#: ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/ftp/rmd.cpp:28 ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/sftp/rmd.cpp:14
 #, c-format
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "%s 디렉터리와 %s 하위디렉터리로 경로를 구성할 수 없습니다"
 
-#: ../src/interface/Mainfrm.cpp:2733
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
 msgid "Path not found:"
 msgstr "경로를 찾을 수 없음:"
 
@@ -5644,7 +5644,7 @@ msgstr "삭제 보류"
 msgid "Permission"
 msgstr "권한"
 
-#: ../src/interface/search.cpp:169 ../src/interface/RemoteListView.cpp:446
+#: ../src/interface/RemoteListView.cpp:446 ../src/interface/search.cpp:169
 msgid "Permissions"
 msgstr "권한"
 
@@ -5709,8 +5709,8 @@ msgid ""
 "Please enter a date of the form YYYY-MM-DD such as for example 2010-07-18."
 msgstr "예를 들어 2010-07-18과 같이 YYYY-MM-DD 형식으로 날짜를 입력해주십시오."
 
-#: ../src/interface/settings/optionspage_transfer.cpp:201
 #: ../src/interface/speedlimits_dialog.cpp:110
+#: ../src/interface/settings/optionspage_transfer.cpp:201
 #, c-format
 msgid "Please enter a download speed limit greater or equal to 0 %s/s."
 msgstr "다운로드 속도 제한 값을 0 %s/s 이상으로 입력해주세요."
@@ -5776,8 +5776,8 @@ msgstr "올바른 포트 범위를 입력하십시오."
 msgid "Please enter an URL where to get your external address from"
 msgstr "사용자의 외부 주소를 가져올 URL을 입력해주세요"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:206
 #: ../src/interface/speedlimits_dialog.cpp:116
+#: ../src/interface/settings/optionspage_transfer.cpp:206
 #, c-format
 msgid "Please enter an upload speed limit greater or equal to 0 %s/s."
 msgstr "업로드 속도 제한 값을 0 %s/s 이상으로 입력해주세요."
@@ -5807,8 +5807,8 @@ msgstr ""
 "예. c:\\somePath\\file.exe (MS Windows) 또는 /somePath/file (Unix).\n"
 "명령 인자에 공백이 들어가는 경우 적절히 따옴표를 붙여야 할 수 있습니다."
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Please enter the name of the directory which should be created:"
@@ -5973,8 +5973,8 @@ msgstr "다운로드하기 전에 미리 공간 할당하기(&A)"
 msgid "Preallocation"
 msgstr "선할당"
 
-#: ../src/interface/sitemanager.cpp:202
 #: ../src/interface/sitemanager_dialog.cpp:1538
+#: ../src/interface/sitemanager.cpp:202
 msgid "Predefined Sites"
 msgstr "기 정의된 사이트"
 
@@ -6145,10 +6145,10 @@ msgstr "빠른 검색:"
 msgid "Quick search cannot be opened if comparing directories."
 msgstr "디렉터리를 비교하는 경우 빠른 검색은 여실 수 없습니다."
 
-#: ../src/interface/edithandler.cpp:1785
 #: ../src/interface/settings/optionspage_edit_associations.cpp:33
 #: ../src/interface/settings/optionspage_edit.cpp:41
 #: ../src/interface/settings/optionspage_edit.cpp:78
+#: ../src/interface/edithandler.cpp:1785
 msgid "Quoting rules"
 msgstr "따옴표 감싸는 규칙"
 
@@ -6160,8 +6160,8 @@ msgstr "시스템 1회 재시작(&E)"
 msgid "R&emote directory tree"
 msgstr "원격 디렉터리 트리(&E)"
 
-#: ../src/interface/queueview_failed.cpp:40
 #: ../src/interface/queueview_successful.cpp:30
+#: ../src/interface/queueview_failed.cpp:40
 msgid "R&eset and requeue selected files"
 msgstr "선택 파일을 초기화하고 다시 대기(&E)"
 
@@ -6207,20 +6207,20 @@ msgstr "'%s' 읽기에 실패했습니다."
 msgid "Really cancel current operation?"
 msgstr "정말 현재 작업을 취소하겠습니까?"
 
-#: ../src/interface/search.cpp:1736 ../src/interface/RemoteListView.cpp:1534
+#: ../src/interface/RemoteListView.cpp:1534 ../src/interface/search.cpp:1736
 #, c-format
 msgid "Really delete %d directory with its contents from the server?"
 msgid_plural ""
 "Really delete %d directories with their contents from the server?"
 msgstr[0] "정말 서버에서 %d 디렉터리 및 그 하위 내용을 삭제하겠습니까?"
 
-#: ../src/interface/search.cpp:1733 ../src/interface/RemoteListView.cpp:1531
+#: ../src/interface/RemoteListView.cpp:1531 ../src/interface/search.cpp:1733
 #, c-format
 msgid "Really delete %d file from the server?"
 msgid_plural "Really delete %d files from the server?"
 msgstr[0] "정말 서버에서 파일 %d개를 삭제하겠습니까?"
 
-#: ../src/interface/search.cpp:1741 ../src/interface/RemoteListView.cpp:1539
+#: ../src/interface/RemoteListView.cpp:1539 ../src/interface/search.cpp:1741
 #, c-format
 msgid "Really delete %s and %s from the server?"
 msgstr "정말 서버에서 %s 및 %s을 삭제하겠습니까?"
@@ -6269,7 +6269,7 @@ msgstr "버전 정보에서 비정상적인 글자를 받음"
 msgid "Received multi-line response with more than %u lines."
 msgstr "%u 라인이 넘는 다중 라인 응답을 받음."
 
-#: ../src/engine/sftp/list.cpp:131 ../src/engine/ftp/ftpcontrolsocket.cpp:113
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:113 ../src/engine/sftp/list.cpp:131
 msgid "Received too long response line from server, closing connection."
 msgstr "서버에서 수신한 응답이 너무 길어 연결을 종료합니다."
 
@@ -6369,9 +6369,9 @@ msgstr ""
 "원격 경로를 해석할 수 없습니다. 해당 경로가 적절한 절대 경로인지, 상위 사이트"
 "에서 선택한 서버 유형(%s)에서 지원하는 것인지 확인하십시오."
 
+#: ../src/interface/sitemanager_dialog.cpp:935
 #: ../src/interface/bookmarks_dialog.cpp:546
 #: ../src/interface/bookmarks_dialog.cpp:551
-#: ../src/interface/sitemanager_dialog.cpp:935
 msgid "Remote path cannot be parsed. Make sure it is a valid absolute path."
 msgstr ""
 "원격 경로를 해석할 수 없습니다. 해당 경로가 적절한 절대 경로인지 확인하십시"
@@ -6397,13 +6397,13 @@ msgstr "원격 결과:"
 msgid "Remote site:"
 msgstr "원격 사이트:"
 
-#: ../src/interface/queueview_failed.cpp:35
 #: ../src/interface/queueview_successful.cpp:25
+#: ../src/interface/queueview_failed.cpp:35
 msgid "Remove &all"
 msgstr "모두 제거(&A)"
 
-#: ../src/interface/queueview_failed.cpp:39
 #: ../src/interface/queueview_successful.cpp:29
+#: ../src/interface/queueview_failed.cpp:39
 msgid "Remove &selected"
 msgstr "선택 부분 제거(&S)"
 
@@ -6423,7 +6423,7 @@ msgstr "선택된 디렉터리 이름 바꾸기"
 msgid "Rename selected files and directories"
 msgstr "선택된 파일과 폴더 이름 바꾸기"
 
-#: ../src/engine/sftp/rename.cpp:21 ../src/engine/ftp/rename.cpp:22
+#: ../src/engine/ftp/rename.cpp:22 ../src/engine/sftp/rename.cpp:21
 #, c-format
 msgid "Renaming '%s' to '%s'"
 msgstr "'%s' -> '%s' 이름 바꾸기"
@@ -6498,13 +6498,13 @@ msgstr ""
 "서버와 클라이언트가 줄 끝 형식을 다르게 사용하는 경우 ASCII 파일 전송 재개는 "
 "문제를 일으킬 수 있습니다."
 
-#: ../src/engine/sftp/list.cpp:32 ../src/engine/storj/list.cpp:26
-#: ../src/engine/ftp/list.cpp:68
+#: ../src/engine/ftp/list.cpp:68 ../src/engine/sftp/list.cpp:32
+#: ../src/engine/storj/list.cpp:26
 #, c-format
 msgid "Retrieving directory listing of \"%s\"..."
 msgstr "\"%s\" 디렉터리 목록 조회..."
 
-#: ../src/engine/sftp/list.cpp:29 ../src/engine/ftp/list.cpp:65
+#: ../src/engine/ftp/list.cpp:65 ../src/engine/sftp/list.cpp:29
 msgid "Retrieving directory listing..."
 msgstr "디렉터리 목록 조회..."
 
@@ -6572,7 +6572,7 @@ msgstr "ID 및 접속 관리 신원 센터(이전 SSO)를 통한 S3:"
 msgid "SFTP"
 msgstr "SFTP"
 
-#: ../src/interface/FileZilla.cpp:468
+#: ../src/interface/FileZilla.cpp:475
 msgid "SFTP support"
 msgstr "SFTP 지원"
 
@@ -6590,8 +6590,8 @@ msgstr "SOCKS5는 255자 이상의 사용자 이름이나 비밀번호를 지원
 msgid "SQLite:"
 msgstr "SQLite:"
 
-#: ../src/interface/asksavepassworddialog.cpp:45
 #: ../src/interface/settings/optionspage_passwords.cpp:47
+#: ../src/interface/asksavepassworddialog.cpp:45
 msgid "Sa&ve passwords protected by a master password"
 msgstr "마스터 비밀번호로 보호하는 비밀번호 저장(&V)"
 
@@ -6603,8 +6603,8 @@ msgstr "대상과 동일, 인증서는 자체 서명됨"
 msgid "Satellite:"
 msgstr "위성:"
 
-#: ../src/interface/asksavepassworddialog.cpp:43
 #: ../src/interface/settings/optionspage_passwords.cpp:43
+#: ../src/interface/asksavepassworddialog.cpp:43
 msgid "Sav&e passwords"
 msgstr "비밀번호 저장(&E)"
 
@@ -6692,8 +6692,8 @@ msgid ""
 "Select default action to perform if target file of a transfer already exists."
 msgstr "전송 대상 파일이 이미 존재할 경우 수행할 기본 동작을 선택하십시오."
 
-#: ../src/interface/edithandler.cpp:1882
 #: ../src/interface/settings/optionspage_edit.cpp:173
+#: ../src/interface/edithandler.cpp:1882
 msgid "Select default editor"
 msgstr "기본 편집기 선택"
 
@@ -6812,8 +6812,8 @@ msgstr "%s, %s 선택. 총 크기: %s"
 msgid "Selected %s and %s. Total size: At least %s"
 msgstr "%s, %s 선택. 총 크기: 최소 %s"
 
-#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 msgid "Selected editor does not exist."
 msgstr "선택된 편집기는 존재하지 않음."
 
@@ -6984,8 +6984,8 @@ msgstr "클라이언트 암호로의 서버:"
 msgid "Server/Local file"
 msgstr "서버/로컬 파일"
 
-#: ../src/interface/edithandler.cpp:810
 #: ../src/interface/manual_transfer.cpp:133
+#: ../src/interface/edithandler.cpp:810
 msgid "Server:"
 msgstr "서버:"
 
@@ -6997,7 +6997,7 @@ msgstr "세션 상세"
 msgid "Set &Priority"
 msgstr "우선 순위 설정(&P)"
 
-#: ../src/engine/sftp/chmod.cpp:18 ../src/engine/ftp/chmod.cpp:18
+#: ../src/engine/ftp/chmod.cpp:18 ../src/engine/sftp/chmod.cpp:18
 #, c-format
 msgid "Setting permissions of '%s' to '%s'"
 msgstr "'%s' 권한을 '%s'로 설정"
@@ -7071,6 +7071,9 @@ msgstr "사이트 관리자"
 msgid "Site Manager - Cannot remember password"
 msgstr "사이트 관리자 - 비밀번호 기억 실패"
 
+#: ../src/interface/sitemanager_dialog.cpp:937
+#: ../src/interface/sitemanager_dialog.cpp:946
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/sitemanager_controls.cpp:706
 #: ../src/interface/sitemanager_controls.cpp:717
 #: ../src/interface/sitemanager_controls.cpp:775
@@ -7087,9 +7090,6 @@ msgstr "사이트 관리자 - 비밀번호 기억 실패"
 #: ../src/interface/sitemanager_controls.cpp:1723
 #: ../src/interface/sitemanager_controls.cpp:1737
 #: ../src/interface/sitemanager_controls.cpp:1761
-#: ../src/interface/sitemanager_dialog.cpp:937
-#: ../src/interface/sitemanager_dialog.cpp:946
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid "Site Manager - Invalid data"
 msgstr "사이트 관리자 - 데이터 이상"
 
@@ -7158,8 +7158,8 @@ msgstr "%s 업로드 취소 중"
 msgid "Some files are still being edited or need to be uploaded."
 msgstr "아직 편집 중이거나 업로드할 파일이 남아 있습니다."
 
-#: ../src/interface/netconfwizard.cpp:130
 #: ../src/interface/settings/optionspage_connection_passive.cpp:34
+#: ../src/interface/netconfwizard.cpp:130
 msgid ""
 "Some misconfigured remote servers which are behind a router, may reply with "
 "their local IP address."
@@ -7204,8 +7204,8 @@ msgstr "원본 파일:"
 msgid "Speed Limits"
 msgstr "속도 제한"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:71
 #: ../src/interface/speedlimits_dialog.cpp:41
+#: ../src/interface/settings/optionspage_transfer.cpp:71
 msgid "Speed limits"
 msgstr "속도 제한"
 
@@ -7246,16 +7246,14 @@ msgstr "열려진 사이트 관리자로 시작"
 msgid "Started update check on %s\n"
 msgstr "%s 업데이트 확인 시작함\n"
 
-#: ../src/engine/sftp/filetransfer.cpp:36
+#: ../src/engine/ftp/filetransfer.cpp:46 ../src/engine/sftp/filetransfer.cpp:36
 #: ../src/engine/storj/file_transfer.cpp:40
-#: ../src/engine/ftp/filetransfer.cpp:46
 #, c-format
 msgid "Starting download of %s"
 msgstr "%s 다운로드 시작"
 
-#: ../src/engine/sftp/filetransfer.cpp:39
+#: ../src/engine/ftp/filetransfer.cpp:49 ../src/engine/sftp/filetransfer.cpp:39
 #: ../src/engine/storj/file_transfer.cpp:43
-#: ../src/engine/ftp/filetransfer.cpp:49
 #, c-format
 msgid "Starting upload of %s"
 msgstr "%s 업로드 시작"
@@ -7268,7 +7266,7 @@ msgstr "지정한 경로에 로컬 사이트를 시작합니다"
 msgid "State or province:"
 msgstr "시/도:"
 
-#: ../src/interface/edithandler.cpp:1394 ../src/interface/queue.cpp:1330
+#: ../src/interface/queue.cpp:1330 ../src/interface/edithandler.cpp:1394
 msgid "Status"
 msgstr "상태"
 
@@ -7298,7 +7296,7 @@ msgstr "Storj (레거시 API 키 사용)"
 msgid "Storj - Decentralized Cloud Storage"
 msgstr "Storj - 분산 클라우드 스토리지"
 
-#: ../src/interface/FileZilla.cpp:475
+#: ../src/interface/FileZilla.cpp:482
 msgid "Storj support"
 msgstr "Storj 지원"
 
@@ -7330,14 +7328,14 @@ msgstr ""
 "파일의 심볼릭 링크는 이 선택에 영향 받지 않습니다. 해당 심볼릭 링크는 항상 삭"
 "제됩니다."
 
-#: ../src/interface/state.cpp:286 ../src/interface/state.cpp:319
-#: ../src/interface/state.cpp:326 ../src/interface/state.cpp:337
-#: ../src/interface/state.cpp:436 ../src/interface/state.cpp:444
-#: ../src/interface/state.cpp:452 ../src/interface/state.cpp:1107
-#: ../src/interface/state.cpp:1172 ../src/interface/state.cpp:1180
-#: ../src/interface/state.cpp:1187 ../src/interface/state.cpp:1196
-#: ../src/interface/state.cpp:1203 ../src/interface/state.cpp:1239
-#: ../src/interface/toolbar.cpp:113
+#: ../src/interface/toolbar.cpp:113 ../src/interface/state.cpp:286
+#: ../src/interface/state.cpp:319 ../src/interface/state.cpp:326
+#: ../src/interface/state.cpp:337 ../src/interface/state.cpp:436
+#: ../src/interface/state.cpp:444 ../src/interface/state.cpp:452
+#: ../src/interface/state.cpp:1107 ../src/interface/state.cpp:1172
+#: ../src/interface/state.cpp:1180 ../src/interface/state.cpp:1187
+#: ../src/interface/state.cpp:1196 ../src/interface/state.cpp:1203
+#: ../src/interface/state.cpp:1239
 msgid "Synchronized browsing"
 msgstr "탐색 동기화"
 
@@ -7350,10 +7348,11 @@ msgstr "탐색 동기화가 중지됐습니다."
 msgid "Syntax error"
 msgstr "구문 오류"
 
-#: ../src/interface/Mainfrm.cpp:2735 ../src/interface/Mainfrm.cpp:2777
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
-#: ../src/interface/cmdline.cpp:104
+#: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
+#: ../src/interface/Mainfrm.cpp:2908
 msgid "Syntax error in command line"
 msgstr "명령행 구문 오류"
 
@@ -7401,7 +7400,7 @@ msgstr ""
 msgid "TTL expired"
 msgstr "TTL 만기됨"
 
-#: ../src/interface/FileZilla.cpp:344
+#: ../src/interface/FileZilla.cpp:351
 msgid "TabFTP Error"
 msgstr ""
 
@@ -7431,7 +7430,7 @@ msgstr "대상 파일이 이미 존재함"
 msgid "Target file:"
 msgstr "대상 파일:"
 
-#: ../src/interface/file_utils.cpp:407 ../src/interface/RemoteListView.cpp:2908
+#: ../src/interface/RemoteListView.cpp:2908 ../src/interface/file_utils.cpp:407
 msgid "Target filename already exists!"
 msgstr "대상 파일명이 이미 존재합니다!"
 
@@ -7534,8 +7533,8 @@ msgstr "이 파일 유형의 기본 편집기:"
 msgid "The entered filter name already exists, please choose a different name."
 msgstr "입력된 필터명이 이미 존재합니다. 다른 이름을 선택해주세요."
 
-#: ../src/interface/asksavepassworddialog.cpp:99
 #: ../src/interface/settings/optionspage_passwords.cpp:200
+#: ../src/interface/asksavepassworddialog.cpp:99
 msgid "The entered passwords are not the same."
 msgstr "입력한 비밀번호가 동일하지 않습니다."
 
@@ -7603,7 +7602,7 @@ msgstr ""
 "'%s' 파일을 열 수 없음:\n"
 "연결된 명령어 실패"
 
-#: ../src/interface/sitemanager_dialog.cpp:723 ../src/interface/import.cpp:91
+#: ../src/interface/import.cpp:91 ../src/interface/sitemanager_dialog.cpp:723
 #, c-format
 msgid ""
 "The file '%s' has been created by a more recent version of TabFTP.\n"
@@ -7688,8 +7687,8 @@ msgstr ""
 "사용 가능한 가장 작은 포트 번호는 사용 가능한 가장 큰 포트 번호보다 작거나 같"
 "아야 합니다."
 
-#: ../src/interface/asksavepassworddialog.cpp:104
 #: ../src/interface/settings/optionspage_passwords.cpp:209
+#: ../src/interface/asksavepassworddialog.cpp:104
 msgid "The master password needs to be at least 8 characters long."
 msgstr "마스터 비밀번호는 8자 이상이어야 합니다."
 
@@ -8047,8 +8046,8 @@ msgstr "이 호스트를 신뢰하고 연결에 사용하겠습니까?"
 msgid "Try again"
 msgstr "다시 시도"
 
-#: ../src/interface/edithandler.cpp:1392
 #: ../src/interface/bookmarks_dialog.cpp:65
+#: ../src/interface/edithandler.cpp:1392
 msgid "Type"
 msgstr "유형"
 
@@ -8085,9 +8084,9 @@ msgstr "안타깝게도 새로운 업데이트에 대한 정보를 검색할 수
 msgid "Unit:"
 msgstr "단위:"
 
-#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/interface/verifyhostkeydialog.cpp:63
 #: ../src/interface/sftp_crypt_info_dlg.cpp:31
+#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/engine/sizeformatting.cpp:147
 msgid "Unknown"
 msgstr "알 수 없음"
@@ -8266,8 +8265,8 @@ msgstr "사용자 편집기 사용(&C)"
 msgid "Use &default editor for text files"
 msgstr "텍스트 파일의 기본 편집기 사용(&D)"
 
-#: ../src/interface/bookmarks_dialog.cpp:102
 #: ../src/interface/sitemanager_dialog.cpp:282
+#: ../src/interface/bookmarks_dialog.cpp:102
 msgid "Use &synchronized browsing"
 msgstr "탐색 동기화 사용(&S)"
 
@@ -8319,8 +8318,8 @@ msgstr "다음의 포트 범위 사용:"
 msgid "Use the server's external IP address instead"
 msgstr "서버의 외부 IP 주소 사용"
 
-#: ../src/interface/netconfwizard.cpp:153
 #: ../src/interface/settings/optionspage_connection_active.cpp:82
+#: ../src/interface/netconfwizard.cpp:153
 msgid ""
 "Use this if you're behind a router and have a static external IP address."
 msgstr ""
@@ -8622,8 +8621,8 @@ msgstr "원격 디렉터리를 입력해야 합니다."
 msgid "You have to enter a resolver."
 msgstr "리졸버를 입력해야 합니다."
 
-#: ../src/interface/netconfwizard.cpp:337
 #: ../src/interface/settings/optionspage_connection_active.cpp:175
+#: ../src/interface/netconfwizard.cpp:337
 msgid "You have to enter a valid IPv4 address."
 msgstr "유효한 IPv4 주소를 입력해야 합니다."
 
@@ -8692,15 +8691,15 @@ msgstr "값을 입력해야 합니다."
 msgid "You need to enter an access grant."
 msgstr "접근 권한을 입력해야 합니다."
 
+#: ../src/interface/sitemanager_dialog.cpp:946
 #: ../src/interface/bookmarks_dialog.cpp:142
 #: ../src/interface/bookmarks_dialog.cpp:561
-#: ../src/interface/sitemanager_dialog.cpp:946
 msgid "You need to enter at least one path, empty bookmarks are not supported."
 msgstr "경로 하나는 입력해야 합니다. 북마크를 공백으로 만들 수 없습니다."
 
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/bookmarks_dialog.cpp:148
 #: ../src/interface/bookmarks_dialog.cpp:567
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid ""
 "You need to enter both a local and a remote path to enable synchronized "
 "browsing for this bookmark."

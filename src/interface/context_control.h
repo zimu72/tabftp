@@ -66,6 +66,12 @@ public:
 	bool CreateRemoteTab(); // Renamed from CreateTab
 	bool CreateRemoteTab(CLocalPath const& localPath, Site const& site, CServerPath const& remotePath);
 	bool CreateLocalTab();
+
+	// Activates an existing remote tab that is already connected to (or was
+	// opened for) the same site. Returns true when such a tab was found and
+	// selected. Used by the single-instance command forwarding so repeated
+	// jumps from TabShell reuse the connection instead of duplicating it.
+	bool ActivateTabForSite(Site const& target);
 	bool CloseTab(wxAuiNotebookEx* notebook, int tab_idx, bool deletePage = true);
 
 	_context_controls* GetCurrentRemoteControls(); // Renamed/Clarified

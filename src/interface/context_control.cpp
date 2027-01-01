@@ -96,6 +96,31 @@ void CContextControl::Create(wxWindow *parent)
 	SplitVertically(m_pLeftTabs, m_pRightTabs);
 }
 
+bool CContextControl::ActivateTabForSite(Site const& target)
+{
+	if (!m_pRightTabs) {
+		return false;
+	}
+
+	int const pageCount = static_cast<int>(m_pRightTabs->GetPageCount());
+	for (int i = 0; i < pageCount; ++i) {
+		auto* c = GetControlsFromTabIndex(i);
+		if (!c || !c->pState) {
+			continue;
+		}
+		Site const& last = c->pState->GetLastSite();
+		if (last.server.GetHost().empty()) {
+			continue;
+		}
+		if (last.SameResource(target)) {
+			CContextManager::Get()->SetCurrentContext(c->pState);
+			SelectTab(m_pRightTabs, i);
+			return true;
+		}
+	}
+	return false;
+}
+
 bool CContextControl::CreateRemoteTab()
 {
 	CLocalPath localPath;
@@ -234,23 +259,18 @@ bool CContextControl::CreateLocalTab()
 	controls.pListSearchPanel = new CListSearchPanel(controls.pListViewPanel, controls.pListView, controls.pState, true);
 	controls.pListViewPanel->SetSearchPanel(controls.pListSearchPanel);
 	
-	// Layout
-	const int layout = m_mainFrame.GetOptions().get_int(OPTION_FILEPANE_LAYOUT);
+	// Layout: directory tree always sits to the LEFT of the file list
+	// (ShellArk-style). OPTION_SHOW_TREE_LOCAL only toggles visibility.
 	if (m_mainFrame.GetOptions().get_int(OPTION_SHOW_TREE_LOCAL)) {
-		if (layout == 3) {
-			controls.pSplitter->SplitVertically(controls.pListViewPanel, controls.pTreeViewPanel);
-		} else if (layout) {
-			controls.pSplitter->SplitVertically(controls.pTreeViewPanel, controls.pListViewPanel);
-		} else {
-			controls.pSplitter->SplitHorizontally(controls.pTreeViewPanel, controls.pListViewPanel);
-		}
+		controls.pSplitter->SplitVertically(controls.pTreeViewPanel, controls.pListViewPanel);
+		controls.pSplitter->SetSashGravity(0.0);
 	} else {
 		controls.pTreeViewPanel->Hide();
 		controls.pViewHeader = new CLocalViewHeader(controls.pListViewPanel, *controls.pState);
 		controls.pListViewPanel->SetHeader(controls.pViewHeader);
 		controls.pSplitter->Initialize(controls.pListViewPanel);
 	}
-	controls.pSplitter->SetRelativeSashPosition(0.4);
+	controls.pSplitter->SetRelativeSashPosition(0.35);
 	
 	// Connect handlers
 	m_mainFrame.ConnectNavigationHandler(controls.pListView);
@@ -348,21 +368,14 @@ void CContextControl::CreateContextControls(CState& state)
 	context_controls.pRemoteListSearchPanel = new CListSearchPanel(context_controls.pRemoteListViewPanel, context_controls.pRemoteListView, context_controls.pState, false);
 	context_controls.pRemoteListViewPanel->SetSearchPanel(context_controls.pRemoteListSearchPanel);
 
-	// Set up remote splitter based on layout options
-	const int layout = m_mainFrame.GetOptions().get_int(OPTION_FILEPANE_LAYOUT);
+	// Set up remote splitter: directory tree to the LEFT of the file list
+	// (ShellArk-style). OPTION_SHOW_TREE_REMOTE only toggles visibility.
 	if (m_mainFrame.GetOptions().get_int(OPTION_SHOW_TREE_REMOTE)) {
 		context_controls.pRemoteViewHeader = new CRemoteViewHeader(context_controls.pRemoteTreeViewPanel, state);
 		context_controls.pRemoteTreeViewPanel->SetHeader(context_controls.pRemoteViewHeader);
-		if (layout == 3) {
-			context_controls.pRemoteSplitter->SplitVertically(context_controls.pRemoteListViewPanel, context_controls.pRemoteTreeViewPanel);
-			context_controls.pRemoteSplitter->SetSashGravity(1.0);
-		} 
-		else if (layout) {
-			context_controls.pRemoteSplitter->SplitVertically(context_controls.pRemoteTreeViewPanel, context_controls.pRemoteListViewPanel);
-		} 
-		else {
-			context_controls.pRemoteSplitter->SplitHorizontally(context_controls.pRemoteTreeViewPanel, context_controls.pRemoteListViewPanel);
-		}
+		context_controls.pRemoteSplitter->SplitVertically(context_controls.pRemoteTreeViewPanel, context_controls.pRemoteListViewPanel);
+		context_controls.pRemoteSplitter->SetSashGravity(0.0);
+		context_controls.pRemoteSplitter->SetRelativeSashPosition(0.35);
 	} 
 	else {
 		context_controls.pRemoteTreeViewPanel->Hide();
@@ -995,63 +1008,28 @@ void CContextControl::RestoreTabs()
 
 void CContextControl::UpdateAllLayouts()
 {
-	const int layout = m_mainFrame.GetOptions().get_int(OPTION_FILEPANE_LAYOUT);
-	const int swap = m_mainFrame.GetOptions().get_int(OPTION_FILEPANE_SWAP);
 	const bool showTreeLocal = m_mainFrame.GetOptions().get_int(OPTION_SHOW_TREE_LOCAL);
 	const bool showTreeRemote = m_mainFrame.GetOptions().get_int(OPTION_SHOW_TREE_REMOTE);
 	
-	auto applyLayout = [&](bool showTree, CSplitterWindowEx* splitter, CView* tree, CView* list, CViewHeader*& header, bool isLeftSide) {
+	auto applyLayout = [&](bool showTree, CSplitterWindowEx* splitter, CView* tree, CView* list, CViewHeader*& header) {
 		if (!splitter) return;
-		
-		// Set Gravity
-		if (layout == 3) {
-			if (!isLeftSide) {
-				if (!swap) splitter->SetSashGravity(1.0);
-				else splitter->SetSashGravity(0.0);
-			} else {
-				// Local (or Left) has inverted gravity in layout 3
-				if (!swap) splitter->SetSashGravity(0.0);
-				else splitter->SetSashGravity(1.0);
-			}
-		} else {
-			splitter->SetSashGravity(0.0);
-		}
-		
-		// Handle Show/Hide Tree
+
+		// Tree always lives on the left of the file list; visibility only is
+		// controlled by OPTION_SHOW_TREE_LOCAL / OPTION_SHOW_TREE_REMOTE.
+		splitter->SetSashGravity(0.0);
+
 		if (showTree) {
 			tree->Show();
 			if (header->GetParent() == list) {
 				CViewHeader::Reparent(&header, tree);
 				tree->SetHeader(header);
 			}
-			
+
 			if (!splitter->IsSplit()) {
-				// Default split
-				if (layout == 3 && swap) splitter->SplitVertically(list, tree);
-				else if (layout) splitter->SplitVertically(tree, list);
-				else splitter->SplitHorizontally(tree, list);
-			} else {
-				// Check if we need to change split mode or order
-				int mode;
-				if (!layout) mode = wxSPLIT_HORIZONTAL;
-				else mode = wxSPLIT_VERTICAL;
-				
-				wxWindow* pFirst;
-				wxWindow* pSecond;
-				if (layout == 3 && !swap) {
-					pFirst = list;
-					pSecond = tree;
-				}
-				else {
-					pFirst = tree;
-					pSecond = list;
-				}
-				
-				if (mode != splitter->GetSplitMode() || pFirst != splitter->GetWindow1()) {
-					splitter->Unsplit();
-					if (mode == wxSPLIT_VERTICAL) splitter->SplitVertically(pFirst, pSecond);
-					else splitter->SplitHorizontally(pFirst, pSecond);
-				}
+				splitter->SplitVertically(tree, list);
+			} else if (splitter->GetSplitMode() != wxSPLIT_VERTICAL || splitter->GetWindow1() != tree) {
+				splitter->Unsplit();
+				splitter->SplitVertically(tree, list);
 			}
 		} else {
 			if (splitter->IsSplit()) splitter->Unsplit(tree);
@@ -1066,14 +1044,14 @@ void CContextControl::UpdateAllLayouts()
 	
 	// Local
 	for (auto& c : m_local_tab_controls) {
-		applyLayout(showTreeLocal, c.pSplitter, c.pTreeViewPanel, c.pListViewPanel, c.pViewHeader, true);
+		applyLayout(showTreeLocal, c.pSplitter, c.pTreeViewPanel, c.pListViewPanel, c.pViewHeader);
 	}
 	
 	// Remote
 	for (auto& c : m_context_controls) {
 		if (c.used()) {
 			bool isLeftSide = (c.pRemoteSplitter->GetParent() == m_pLeftTabs);
-			applyLayout(showTreeRemote, c.pRemoteSplitter, c.pRemoteTreeViewPanel, c.pRemoteListViewPanel, c.pRemoteViewHeader, isLeftSide);
+			applyLayout(showTreeRemote, c.pRemoteSplitter, c.pRemoteTreeViewPanel, c.pRemoteListViewPanel, c.pRemoteViewHeader);
 		}
 	}
 }

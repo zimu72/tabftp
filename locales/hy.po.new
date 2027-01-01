@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Հայերեն թարգմանություն\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2026-01-16 20:13+0800\n"
+"POT-Creation-Date: 2027-01-01 20:28+0800\n"
 "PO-Revision-Date: 2016-12-31 11:36+0400\n"
 "Last-Translator: Hrant Ohanyan <h.ohanyan@haysoft.org>\n"
 "Language-Team: Hrant Ohanyan <h.ohanyan@haysoft.org>\n"
@@ -48,18 +48,18 @@ msgid_plural "%d directories"
 msgstr[0] "%d թղթապանակ"
 msgstr[1] "%d թղթապանակներ"
 
-#: ../src/interface/search.cpp:1331 ../src/interface/search.cpp:1740
-#: ../src/interface/RemoteListView.cpp:1538
+#: ../src/interface/RemoteListView.cpp:1538 ../src/interface/search.cpp:1331
+#: ../src/interface/search.cpp:1740
 #, c-format
 msgid "%d directory with its contents"
 msgid_plural "%d directories with their contents"
 msgstr[0] "%d թղթապանակ՝ իր բովանդակությամբ"
 msgstr[1] "%d թղթապանակներ՝ իրենց բովանդակությամբ"
 
-#: ../src/interface/search.cpp:1330 ../src/interface/search.cpp:1739
-#: ../src/interface/filelist_statusbar.cpp:59
-#: ../src/interface/filelist_statusbar.cpp:84
 #: ../src/interface/RemoteListView.cpp:1537
+#: ../src/interface/filelist_statusbar.cpp:59
+#: ../src/interface/filelist_statusbar.cpp:84 ../src/interface/search.cpp:1330
+#: ../src/interface/search.cpp:1739
 #, c-format
 msgid "%d file"
 msgid_plural "%d files"
@@ -148,7 +148,7 @@ msgid_plural "%s bytes"
 msgstr[0] "%s բայթ"
 msgstr[1] "%s բայթ"
 
-#: ../src/interface/FileZilla.cpp:488
+#: ../src/interface/FileZilla.cpp:495
 #, c-format
 msgid ""
 "%s could not be found. Without this component of TabFTP, %s will not work.\n"
@@ -204,9 +204,9 @@ msgstr ""
 msgid "&Account:"
 msgstr "&Հաշիվ."
 
+#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 #: ../src/interface/netconfwizard.cpp:111
 #: ../src/interface/sitemanager_controls.cpp:1309
-#: ../src/interface/settings/optionspage_connection_ftp.cpp:55
 msgid "&Active"
 msgstr "&Ակտիվ"
 
@@ -276,8 +276,9 @@ msgid "&Ask your operating system for the external IP address"
 msgstr ""
 "&Ստանալ տեղեկություններ արտաքին IP հասցեի մասին՝ համակարգի կարգավորումներում"
 
-#: ../src/interface/statusbar.cpp:578 ../src/interface/menu_bar.cpp:100
+#: ../src/interface/menu_bar.cpp:100
 #: ../src/interface/settings/optionspage_filetype.cpp:48
+#: ../src/interface/statusbar.cpp:578
 msgid "&Auto"
 msgstr "&Ինքնա"
 
@@ -289,8 +290,9 @@ msgstr "&Ինքնորոշում"
 msgid "&Background color:"
 msgstr "&Խորքի գույնը."
 
-#: ../src/interface/statusbar.cpp:580 ../src/interface/menu_bar.cpp:102
+#: ../src/interface/menu_bar.cpp:102
 #: ../src/interface/settings/optionspage_filetype.cpp:52
+#: ../src/interface/statusbar.cpp:580
 msgid "&Binary"
 msgstr "&Կրկնակի"
 
@@ -308,11 +310,11 @@ msgstr "&Էջանիշեր"
 msgid "&Browse"
 msgstr ""
 
-#: ../src/interface/search.cpp:1343 ../src/interface/edithandler.cpp:1792
-#: ../src/interface/bookmarks_dialog.cpp:94
-#: ../src/interface/sitemanager_controls.cpp:1144
 #: ../src/interface/sitemanager_dialog.cpp:277
 #: ../src/interface/settings/optionspage_edit.cpp:71
+#: ../src/interface/search.cpp:1343 ../src/interface/bookmarks_dialog.cpp:94
+#: ../src/interface/edithandler.cpp:1792
+#: ../src/interface/sitemanager_controls.cpp:1144
 msgid "&Browse..."
 msgstr "&Դիտել..."
 
@@ -360,14 +362,14 @@ msgstr "&Պատճենել գործող կապակցումները Կայքերի
 msgid "&Copy to clipboard"
 msgstr "&Պատճենել"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "&Create directory"
 msgstr "&Ստեղծել թղթապանակ"
 
-#: ../src/interface/context_control.cpp:653
+#: ../src/interface/context_control.cpp:666
 msgid "&Create new tab"
 msgstr "&Ստեղծել նոր պատուհան"
 
@@ -391,11 +393,10 @@ msgstr "&Ծրագրային գործողություն, եթե ֆայլը գոյ
 msgid "&Delay between failed login attempts:"
 msgstr "&Դադար՝ անհաջող կապակցումների ընթացքում."
 
+#: ../src/interface/sitemanager_dialog.cpp:334
 #: ../src/interface/LocalTreeView.cpp:1167
 #: ../src/interface/bookmarks_dialog.cpp:333
-#: ../src/interface/filteredit.cpp:100
-#: ../src/interface/sitemanager_dialog.cpp:334
-#: ../src/interface/LocalListView.cpp:891
+#: ../src/interface/filteredit.cpp:100 ../src/interface/LocalListView.cpp:891
 msgid "&Delete"
 msgstr "&Ջնջել"
 
@@ -493,8 +494,8 @@ msgstr "&Խմբագրել"
 msgid "&Edit filter rules..."
 msgstr "&Խմբագրել զտելու կանոնները..."
 
-#: ../src/interface/statusbar.cpp:568 ../src/interface/menu_bar.cpp:71
-#: ../src/interface/menu_bar.cpp:110 ../src/interface/Mainfrm.cpp:2630
+#: ../src/interface/menu_bar.cpp:71 ../src/interface/menu_bar.cpp:110
+#: ../src/interface/statusbar.cpp:568 ../src/interface/Mainfrm.cpp:2630
 msgid "&Enable"
 msgstr "&Միացնել"
 
@@ -502,8 +503,8 @@ msgstr "&Միացնել"
 msgid "&Enable compression"
 msgstr "&Միացնել սեղմումը"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:73
 #: ../src/interface/speedlimits_dialog.cpp:56
+#: ../src/interface/settings/optionspage_transfer.cpp:73
 msgid "&Enable speed limits"
 msgstr "&Միացնել արագության սահմանափակումները"
 
@@ -527,8 +528,8 @@ msgstr "&Գործարկել"
 msgid "&Export Site Manager entries"
 msgstr "&Արտահանել Կայքերի կառավարիչի գրառումները"
 
-#: ../src/interface/menu_bar.cpp:39
 #: ../src/interface/sitemanager_dialog.cpp:1919
+#: ../src/interface/menu_bar.cpp:39
 msgid "&Export..."
 msgstr "&Արտահանել..."
 
@@ -620,8 +621,8 @@ msgstr "&HTTP/1.1 օգտագործվում է CONNECT եղանակը"
 msgid "&Help"
 msgstr "&Օգնություն"
 
-#: ../src/interface/menu_bar.cpp:76 ../src/interface/Mainfrm.cpp:2637
-#: ../src/interface/search.cpp:698
+#: ../src/interface/menu_bar.cpp:76 ../src/interface/search.cpp:698
+#: ../src/interface/Mainfrm.cpp:2637
 msgid "&Hide identical files"
 msgstr "&Թաքցնել նույնանման ֆայլերը"
 
@@ -687,8 +688,8 @@ msgstr "&Սահմանափակել միաժամանակյա կապակցումն�
 msgid "&Local directory tree"
 msgstr "&Համակարգչի ֆայլերի &ցանկը"
 
-#: ../src/interface/bookmarks_dialog.cpp:87
 #: ../src/interface/sitemanager_dialog.cpp:271
+#: ../src/interface/bookmarks_dialog.cpp:87
 msgid "&Local directory:"
 msgstr "&Համակարգչային թղթապանակներ."
 
@@ -764,14 +765,14 @@ msgstr "&Հասանելի է նոր տարբերակը:"
 msgid "&Next >"
 msgstr "&Առաջ »"
 
-#: ../src/interface/edithandler.cpp:834 ../src/interface/edithandler.cpp:1215
-#: ../src/interface/dialogex.cpp:325
+#: ../src/interface/dialogex.cpp:325 ../src/interface/edithandler.cpp:834
+#: ../src/interface/edithandler.cpp:1215
 msgid "&No"
 msgstr "&Ոչ"
 
-#: ../src/interface/QueueView.cpp:1822
 #: ../src/interface/settings/optionspage_proxy.cpp:48
 #: ../src/interface/settings/optionspage_ftpproxy.cpp:49
+#: ../src/interface/QueueView.cpp:1822
 msgid "&None"
 msgstr "&Ոչ մի"
 
@@ -783,22 +784,21 @@ msgstr "&Նորմալ"
 msgid "&Numeric value:"
 msgstr "&Համարային նշանակում."
 
+#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/inputdialog.cpp:27
+#: ../src/interface/verifyhostkeydialog.cpp:73
+#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/manual_transfer.cpp:179
+#: ../src/interface/osx_sandbox_userdirs.cpp:311
+#: ../src/interface/asksavepassworddialog.cpp:65
 #: ../src/interface/verifycertdialog.cpp:636
 #: ../src/interface/verifycertdialog.cpp:706
-#: ../src/interface/asksavepassworddialog.cpp:65
-#: ../src/interface/inputdialog.cpp:27
-#: ../src/interface/bookmarks_dialog.cpp:338
-#: ../src/interface/clearprivatedata.cpp:52
-#: ../src/interface/verifyhostkeydialog.cpp:73
-#: ../src/interface/manual_transfer.cpp:179
-#: ../src/interface/chmoddialog.cpp:155
-#: ../src/interface/defaultfileexistsdlg.cpp:73
+#: ../src/interface/bookmarks_dialog.cpp:338 ../src/interface/dialogex.cpp:313
 #: ../src/interface/loginmanager.cpp:71 ../src/interface/loginmanager.cpp:237
-#: ../src/interface/loginmanager.cpp:348 ../src/interface/dialogex.cpp:313
-#: ../src/interface/sitemanager_dialog.cpp:346
+#: ../src/interface/loginmanager.cpp:348 ../src/interface/chmoddialog.cpp:155
 #: ../src/interface/fileexistsdlg.cpp:100
-#: ../src/interface/osx_sandbox_userdirs.cpp:311
-#: ../src/interface/speedlimits_dialog.cpp:78
+#: ../src/interface/clearprivatedata.cpp:52
 msgid "&OK"
 msgstr "&ԼԱՎ"
 
@@ -877,8 +877,8 @@ msgstr ""
 msgid "&Remember password until TabFTP is closed"
 msgstr ""
 
-#: ../src/interface/bookmarks_dialog.cpp:98
 #: ../src/interface/sitemanager_dialog.cpp:279
+#: ../src/interface/bookmarks_dialog.cpp:98
 msgid "&Remote directory:"
 msgstr "&Հեռակա թղթապանակ."
 
@@ -898,17 +898,17 @@ msgstr "&Ջնջել"
 msgid "&Remove key"
 msgstr "&Ջնջել բանալին"
 
-#: ../src/interface/QueueView.cpp:1809
 #: ../src/interface/osx_sandbox_userdirs.cpp:306
+#: ../src/interface/QueueView.cpp:1809
 msgid "&Remove selected"
 msgstr "&Ջնջել ընտրվածը"
 
-#: ../src/interface/LocalTreeView.cpp:1168
-#: ../src/interface/bookmarks_dialog.cpp:332
-#: ../src/interface/filteredit.cpp:101 ../src/interface/RemoteListView.cpp:1183
-#: ../src/interface/RemoteTreeView.cpp:910
 #: ../src/interface/sitemanager_dialog.cpp:333
-#: ../src/interface/LocalListView.cpp:892
+#: ../src/interface/RemoteListView.cpp:1183
+#: ../src/interface/LocalTreeView.cpp:1168
+#: ../src/interface/RemoteTreeView.cpp:910
+#: ../src/interface/bookmarks_dialog.cpp:332
+#: ../src/interface/filteredit.cpp:101 ../src/interface/LocalListView.cpp:892
 msgid "&Rename"
 msgstr "&Վերանվանել"
 
@@ -1158,7 +1158,7 @@ msgstr ""
 msgid "&View"
 msgstr "&Տեսք"
 
-#: ../src/interface/search.cpp:1274 ../src/interface/RemoteListView.cpp:1173
+#: ../src/interface/RemoteListView.cpp:1173 ../src/interface/search.cpp:1274
 msgid "&View/Edit"
 msgstr "&Դիտել/Խմբագրել"
 
@@ -1174,8 +1174,8 @@ msgstr "&Թարմացումները ստուգելիս ստուգել՝"
 msgid "&Write"
 msgstr "&Գրել"
 
-#: ../src/interface/edithandler.cpp:831 ../src/interface/edithandler.cpp:1212
-#: ../src/interface/dialogex.cpp:321
+#: ../src/interface/dialogex.cpp:321 ../src/interface/edithandler.cpp:831
+#: ../src/interface/edithandler.cpp:1212
 msgid "&Yes"
 msgstr "&Այո"
 
@@ -1254,10 +1254,10 @@ msgstr ""
 msgid "(example: %Y-%m-%d)"
 msgstr "(օր.՝ %Y-%m-%d)"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:84
-#: ../src/interface/settings/optionspage_transfer.cpp:92
 #: ../src/interface/speedlimits_dialog.cpp:68
 #: ../src/interface/speedlimits_dialog.cpp:72
+#: ../src/interface/settings/optionspage_transfer.cpp:84
+#: ../src/interface/settings/optionspage_transfer.cpp:92
 #, c-format
 msgid "(in %s/s)"
 msgstr "(%s/վ-ում)"
@@ -1366,8 +1366,8 @@ msgstr "Այս անունով արդեն կա։ Մուտքագրեք այլ ան
 msgid "A default editor needs to be set."
 msgstr "Նշեք հիմնական խմբագրիչը։"
 
-#: ../src/interface/state.cpp:919 ../src/interface/RemoteListView.cpp:272
-#: ../src/interface/RemoteTreeView.cpp:115
+#: ../src/interface/RemoteListView.cpp:272
+#: ../src/interface/RemoteTreeView.cpp:115 ../src/interface/state.cpp:919
 msgid "A directory cannot be dragged into one of its subdirectories."
 msgstr "Այս թղթապանակը չի կարող տեղափոխվել ենթաթղթապնակ։"
 
@@ -1391,7 +1391,7 @@ msgid ""
 "A file with that name is still being edited. Please close it and try again."
 msgstr "Այս անունով ֆայլ դեռևս խմբագրվում է։ Փակեք այն և կրկին փորձեք։"
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid ""
 "A local filename could not be decoded.\n"
 "Please make sure the LC_CTYPE (or LC_ALL) environment variable is set "
@@ -1404,8 +1404,8 @@ msgstr ""
 "Եթե խնդիրը չլուծվի, ապա հնարավոր է ֆայլերը բացակայեն ցանկից։\n"
 "Այլևս հաղորդագրություն չի ցուցադրվի։"
 
-#: ../src/interface/asksavepassworddialog.cpp:61
 #: ../src/interface/settings/optionspage_passwords.cpp:60
+#: ../src/interface/asksavepassworddialog.cpp:61
 msgid ""
 "A lost master password cannot be recovered! Please thoroughly memorize your "
 "password."
@@ -1438,8 +1438,9 @@ msgstr ""
 "Կատարվում է հեռակա գործողություն և միացրած է համաժամանակեցված դիտումը։\n"
 "Անջատե՞լ համաժամանակեցված դիտումը և շարունակել թղթապանակի փոփոխությունները։"
 
-#: ../src/interface/statusbar.cpp:579 ../src/interface/menu_bar.cpp:101
+#: ../src/interface/menu_bar.cpp:101
 #: ../src/interface/settings/optionspage_filetype.cpp:50
+#: ../src/interface/statusbar.cpp:579
 msgid "A&SCII"
 msgstr "A&SCII"
 
@@ -1823,8 +1824,8 @@ msgstr "Գրատախտակ"
 msgid "Blue"
 msgstr "Կապույտ"
 
-#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 #: ../src/interface/sitemanager_dialog.cpp:388
+#: ../src/interface/menu_bar.cpp:426 ../src/interface/bookmarks_dialog.cpp:372
 msgid "Bookmark"
 msgstr "Էջանիշ"
 
@@ -1871,12 +1872,12 @@ msgstr "Ջ&նջել բոլորը"
 msgid "C&omparative search"
 msgstr ""
 
-#: ../src/interface/search.cpp:1282 ../src/interface/RemoteListView.cpp:1184
+#: ../src/interface/RemoteListView.cpp:1184 ../src/interface/search.cpp:1282
 #: ../src/interface/RemoteTreeView.cpp:911
 msgid "C&opy URL(s) to clipboard"
 msgstr "&Պատճենել հիշապահեստում"
 
-#: ../src/interface/search.cpp:1278 ../src/interface/RemoteListView.cpp:1185
+#: ../src/interface/RemoteListView.cpp:1185 ../src/interface/search.cpp:1278
 #: ../src/interface/RemoteTreeView.cpp:912
 msgid "C&opy URL(s) with password to clipboard"
 msgstr "Պ&ատճենել URL(ները) գաղտնաբառերով հիշապահեստ"
@@ -1901,26 +1902,26 @@ msgstr "CPU-ի յուրահատկություններ՝"
 msgid "Calculating timezone offset of server..."
 msgstr "Ժամային գոտիների միջև տարբերության հաշվում..."
 
+#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/sitemanager_dialog.cpp:349
+#: ../src/interface/inputdialog.cpp:31
+#: ../src/interface/verifyhostkeydialog.cpp:77
+#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/manual_transfer.cpp:184
+#: ../src/interface/osx_sandbox_userdirs.cpp:315
+#: ../src/interface/settings/settingsdialog.cpp:75
+#: ../src/interface/asksavepassworddialog.cpp:69
 #: ../src/interface/verifycertdialog.cpp:393
 #: ../src/interface/verifycertdialog.cpp:643
 #: ../src/interface/verifycertdialog.cpp:713
-#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
-#: ../src/interface/asksavepassworddialog.cpp:69
-#: ../src/interface/inputdialog.cpp:31
-#: ../src/interface/bookmarks_dialog.cpp:342
-#: ../src/interface/clearprivatedata.cpp:56 ../src/interface/listctrlex.cpp:745
-#: ../src/interface/verifyhostkeydialog.cpp:77
-#: ../src/interface/manual_transfer.cpp:184
-#: ../src/interface/chmoddialog.cpp:160 ../src/interface/filteredit.cpp:143
-#: ../src/interface/defaultfileexistsdlg.cpp:77
+#: ../src/interface/bookmarks_dialog.cpp:342 ../src/interface/dialogex.cpp:317
 #: ../src/interface/loginmanager.cpp:75 ../src/interface/loginmanager.cpp:241
-#: ../src/interface/loginmanager.cpp:353 ../src/interface/dialogex.cpp:317
-#: ../src/interface/sitemanager_dialog.cpp:349
-#: ../src/interface/settings/settingsdialog.cpp:75
-#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/loginmanager.cpp:353 ../src/interface/chmoddialog.cpp:160
+#: ../src/interface/edithandler.cpp:1208 ../src/interface/edithandler.cpp:1800
+#: ../src/interface/listctrlex.cpp:745 ../src/interface/filteredit.cpp:143
 #: ../src/interface/fileexistsdlg.cpp:104
-#: ../src/interface/osx_sandbox_userdirs.cpp:315
-#: ../src/interface/speedlimits_dialog.cpp:83
+#: ../src/interface/filter_manager.cpp:126
+#: ../src/interface/clearprivatedata.cpp:56
 msgid "Cancel"
 msgstr "Չեղարկել"
 
@@ -1947,7 +1948,7 @@ msgid ""
 "in progress."
 msgstr ""
 
-#: ../src/interface/context_control.cpp:468
+#: ../src/interface/context_control.cpp:481
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1955,7 +1956,7 @@ msgstr ""
 "Հնարավոր չէ փակել պատուհանը, քանի դեռ այն զբաղված է։\n"
 "Կանգնեցնե՞լ գործողությունը և փակել պատուհանը։"
 
-#: ../src/interface/context_control.cpp:600
+#: ../src/interface/context_control.cpp:613
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -1995,8 +1996,8 @@ msgstr "Հնարավոր չէ հաստատել FTP կապակցում՝ SFTP ս�
 msgid "Cannot load key file"
 msgstr "Հնարավոր չէ բեռնել բանալի ֆայլը"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Cannot rename entry"
 msgstr "Հնարավոր չէ վերանվանել"
 
@@ -2076,7 +2077,7 @@ msgstr "Փոխել ֆայլի հատկանիշը"
 msgid "Change the file permissions."
 msgstr "Փոխել ֆայլի լիազորությունները։"
 
-#: ../src/interface/FileZilla.cpp:457
+#: ../src/interface/FileZilla.cpp:464
 msgid "Character encoding issue"
 msgstr "Նշաների կոդավորման սխալ"
 
@@ -2142,9 +2143,9 @@ msgstr "Ընտրել բանալի ֆայը"
 msgid "Choose the default local directory"
 msgstr "Ընտրել համակարգչային հիմնական թղթապանակը"
 
+#: ../src/interface/sitemanager_dialog.cpp:1987
 #: ../src/interface/bookmarks_dialog.cpp:195
 #: ../src/interface/bookmarks_dialog.cpp:487
-#: ../src/interface/sitemanager_dialog.cpp:1987
 msgid "Choose the local directory"
 msgstr "Ընտրել թղթապանակ համակարգչում"
 
@@ -2152,7 +2153,7 @@ msgstr "Ընտրել թղթապանակ համակարգչում"
 msgid "Cipher:"
 msgstr "Նիշը."
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:655
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
 msgid "Cl&ose tab"
 msgstr "Փակ&ել պատուհանը"
 
@@ -2234,10 +2235,10 @@ msgstr "Սյան կարգավորում"
 msgid "Command and its arguments need to be properly quoted."
 msgstr ""
 
-#: ../src/interface/fzputtygen_interface.cpp:218
-#: ../src/interface/fzputtygen_interface.cpp:242
 #: ../src/interface/storj_key_interface.cpp:89
 #: ../src/interface/storj_key_interface.cpp:113
+#: ../src/interface/fzputtygen_interface.cpp:218
+#: ../src/interface/fzputtygen_interface.cpp:242
 msgid "Command failed"
 msgstr "Հրամանի ձախողում"
 
@@ -2341,10 +2342,10 @@ msgstr ""
 msgid "Confirm deletion"
 msgstr "Հաստատեք ջնջումը"
 
-#: ../src/interface/file_utils.cpp:375 ../src/interface/search.cpp:1695
-#: ../src/interface/search.cpp:2110 ../src/interface/edithandler.cpp:1102
-#: ../src/interface/RemoteListView.cpp:1542
+#: ../src/interface/RemoteListView.cpp:1542 ../src/interface/search.cpp:1695
+#: ../src/interface/search.cpp:2110 ../src/interface/file_utils.cpp:375
 #: ../src/interface/RemoteTreeView.cpp:1092
+#: ../src/interface/edithandler.cpp:1102
 #: ../src/interface/LocalListView.cpp:2040
 msgid "Confirmation needed"
 msgstr "Պահանջվում է հաստատում"
@@ -2384,13 +2385,13 @@ msgstr "Կապակցում"
 msgid "Connecting to %s"
 msgstr "Կապակցվում է %s-ին"
 
-#: ../src/engine/ftp/logon.cpp:104 ../src/engine/controlsocket.cpp:878
+#: ../src/engine/controlsocket.cpp:878 ../src/engine/ftp/logon.cpp:104
 #, c-format
 msgid "Connecting to %s through %s proxy"
 msgstr "Կապակցվում է %s-ին՝ %s պրոքսիով"
 
-#: ../src/engine/sftp/connect.cpp:40 ../src/engine/storj/connect.cpp:33
-#: ../src/engine/controlsocket.cpp:818
+#: ../src/engine/controlsocket.cpp:818 ../src/engine/sftp/connect.cpp:40
+#: ../src/engine/storj/connect.cpp:33
 #, c-format
 msgid "Connecting to %s..."
 msgstr "Կապակցում է %s-ին..."
@@ -2413,7 +2414,7 @@ msgstr "Հնարավոր չէ կապակցել \"%s\"-ին, փորձվում է 
 msgid "Connection attempt failed with \"%s\"."
 msgstr "Հնարավոր չէ կապակցել \"%s\"-ին։"
 
-#: ../src/engine/engineprivate.cpp:723 ../src/engine/controlsocket.cpp:177
+#: ../src/engine/controlsocket.cpp:177 ../src/engine/engineprivate.cpp:723
 msgid "Connection attempt interrupted by user"
 msgstr "Կապակցումը ընդհատվել է օգտատերի կողմից"
 
@@ -2544,7 +2545,7 @@ msgstr "Հնարավոր չեղավ փոխարկել հրամանը սպասար
 msgid "Could not convert private key"
 msgstr "Հնարավոր չէ փոխակերպել գաղտնի բանալին"
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
 msgid "Could not copy URLs"
 msgstr "Հնարավոր չէ պատճենել հասցեները"
@@ -2601,7 +2602,7 @@ msgstr ""
 msgid "Could not establish connection to server"
 msgstr "Հնարավոր չէ կապակցել սպասարկիչին"
 
-#: ../src/interface/FileZilla.cpp:343
+#: ../src/interface/FileZilla.cpp:350
 msgid ""
 "Could not find the resource files for TabFTP, closing TabFTP.\n"
 "You can specify the data directory of TabFTP by setting the FZ_DATADIR "
@@ -2612,8 +2613,8 @@ msgstr ""
 msgid "Could not generate custom login sequence."
 msgstr "Հնարավոր չէ ստեղծել պատահական մուտքային հղում։"
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Could not generate key"
 msgstr ""
 
@@ -2720,9 +2721,9 @@ msgstr ""
 msgid "Could not open '%s'"
 msgstr ""
 
-#: ../src/interface/search.cpp:1983 ../src/interface/RemoteListView.cpp:2801
-#: ../src/interface/aboutdialog.cpp:222
+#: ../src/interface/RemoteListView.cpp:2801 ../src/interface/search.cpp:1983
 #: ../src/interface/RemoteTreeView.cpp:1461
+#: ../src/interface/aboutdialog.cpp:222
 msgid "Could not open clipboard"
 msgstr "Հնարավոր չէ օգտագործել հիշապահեստը"
 
@@ -2776,8 +2777,8 @@ msgstr ""
 msgid "Could not start transfer"
 msgstr "Հնարավոր չէ սկսել փոխանցումը"
 
-#: ../src/interface/sitemanager.cpp:329
 #: ../src/interface/sitemanager_dialog.cpp:799
+#: ../src/interface/sitemanager.cpp:329
 #, c-format
 msgid ""
 "Could not write \"%s\", any changes to the Site Manager could not be saved: "
@@ -2796,14 +2797,14 @@ msgstr "Հնարավոր չէ գրել \"%s\", էջանիշը չի ավելաց�
 msgid "Could not write \"%s\", the global bookmarks could no be saved: %s"
 msgstr "Հնարավոր չէ գրել \"%s\", ընդհանուր էջանիշը չի պահպանվել. %s"
 
-#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #: ../src/interface/sitemanager_dialog.cpp:1970
+#: ../src/interface/sitemanager.cpp:422 ../src/interface/sitemanager.cpp:479
 #, c-format
 msgid "Could not write \"%s\", the selected sites could not be exported: %s"
 msgstr "Հնարավոր չէ գրել \"%s\", հնարավոր չէ արտահանել ընտրված ֆայլերը. %s"
 
-#: ../src/interface/verifycertdialog.cpp:29
 #: ../src/interface/xmlfunctions.cpp:16 ../src/interface/Options.cpp:185
+#: ../src/interface/verifycertdialog.cpp:29
 #, c-format
 msgid "Could not write \"%s\":"
 msgstr "Հնարավոր չէ գրել \"%s\"."
@@ -2838,15 +2839,15 @@ msgstr "Ստեղծել &թղթապանակ և մուտք գործել"
 msgid "Create &missing remote directory and enter it"
 msgstr "Ստեղծել &թղթապանակ և մուտք գործել"
 
-#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteListView.cpp:1176
+#: ../src/interface/LocalTreeView.cpp:1163
 #: ../src/interface/RemoteTreeView.cpp:905
 #: ../src/interface/LocalListView.cpp:886
 msgid "Create a new subdirectory in the current directory"
 msgstr "Ստեղծել թղթապանակ"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create a new subdirectory in the current directory and change into it"
@@ -2856,15 +2857,15 @@ msgstr "Ստեղծել նոր ենթաթղթապանակ տվյալ թղթապա
 msgid "Create a new, empty file in the current directory"
 msgstr "Ստեղծել նոր՝ դատարկ ֆայլ այս թղթապանակում"
 
-#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteListView.cpp:1177
+#: ../src/interface/LocalTreeView.cpp:1164
 #: ../src/interface/RemoteTreeView.cpp:906
 #: ../src/interface/LocalListView.cpp:887
 msgid "Create director&y and enter it"
 msgstr "Ստեղծել թղթապանա&կ և մուտք գործել"
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Create directory"
@@ -2878,8 +2879,8 @@ msgstr "Ստեղծել դատարկ ֆայլ"
 msgid "Creating directory"
 msgstr "Ստեղծվում է թղթապանակ"
 
-#: ../src/engine/sftp/mkd.cpp:35 ../src/engine/storj/mkd.cpp:25
-#: ../src/engine/ftp/mkd.cpp:37
+#: ../src/engine/ftp/mkd.cpp:37 ../src/engine/sftp/mkd.cpp:35
+#: ../src/engine/storj/mkd.cpp:25
 #, c-format
 msgid "Creating directory '%s'..."
 msgstr "Ստեղծվում է '%s' թղթապանակը..."
@@ -2980,9 +2981,8 @@ msgstr "SI նշաններ (օր.՝, 1 ԿԲ = 1000 բայթ)"
 msgid "D&efault"
 msgstr "Ըս&տ ծրագրայինի"
 
-#: ../src/interface/search.cpp:1264 ../src/interface/search.cpp:1275
-#: ../src/interface/RemoteListView.cpp:1182
-#: ../src/interface/RemoteTreeView.cpp:909
+#: ../src/interface/RemoteListView.cpp:1182 ../src/interface/search.cpp:1264
+#: ../src/interface/search.cpp:1275 ../src/interface/RemoteTreeView.cpp:909
 msgid "D&elete"
 msgstr "Ջ&նջել"
 
@@ -2994,8 +2994,8 @@ msgstr "Թ&ղթապանակների համեմատություն"
 msgid "D&isable all"
 msgstr "Ա&րգելել բոլորը"
 
-#: ../src/interface/asksavepassworddialog.cpp:44
 #: ../src/interface/settings/optionspage_passwords.cpp:45
+#: ../src/interface/asksavepassworddialog.cpp:44
 msgid "D&o not save passwords"
 msgstr "Նշեք գաղտնաբառը"
 
@@ -3085,8 +3085,8 @@ msgstr "Փոխանցման եղանակը."
 msgid "Default transfer type:"
 msgstr "Փոխանցման եղանակը ըստ ծրագրայինի."
 
-#: ../src/interface/netconfwizard.cpp:159
 #: ../src/interface/settings/optionspage_connection_active.cpp:87
+#: ../src/interface/netconfwizard.cpp:159
 msgid "Default: http://ip.tabftp.org/ip.php"
 msgstr "Ըստ ծրագրայինի. http://ip.tabftp.org/ip.php"
 
@@ -3138,12 +3138,12 @@ msgstr "Նշանային հղման ջնջում"
 msgid "Desktop"
 msgstr "Desktop"
 
-#: ../src/interface/verifycertdialog.cpp:327
 #: ../src/interface/verifyhostkeydialog.cpp:58
+#: ../src/interface/verifycertdialog.cpp:327
 msgid "Details"
 msgstr "Մանրամասն"
 
-#: ../src/interface/sitemanager_dialog.cpp:724 ../src/interface/import.cpp:92
+#: ../src/interface/import.cpp:92 ../src/interface/sitemanager_dialog.cpp:724
 msgid "Detected newer version of TabFTP"
 msgstr ""
 
@@ -3163,12 +3163,12 @@ msgstr "Թղթապանակ"
 msgid "Directory access permissions"
 msgstr ""
 
-#: ../src/interface/Mainfrm.cpp:2580 ../src/interface/Mainfrm.cpp:2601
-#: ../src/interface/filelistctrl.cpp:495 ../src/interface/view.cpp:116
-#: ../src/interface/toolbar.cpp:112
-#: ../src/interface/sitemanager_controls.cpp:1161
 #: ../src/interface/sitemanager_dialog.cpp:283
 #: ../src/interface/settings/optionspage_filelists.cpp:64
+#: ../src/interface/view.cpp:116 ../src/interface/Mainfrm.cpp:2580
+#: ../src/interface/Mainfrm.cpp:2601 ../src/interface/filelistctrl.cpp:495
+#: ../src/interface/toolbar.cpp:112
+#: ../src/interface/sitemanager_controls.cpp:1161
 msgid "Directory comparison"
 msgstr "Թղթապանակների համեմատում"
 
@@ -3219,9 +3219,9 @@ msgstr "Անջատեք այս ընտրանքը, եթե թղթապանակի բո
 msgid "Disconnect from server"
 msgstr "Կապախզում սպասարկիչից"
 
-#: ../src/interface/queue.cpp:398 ../src/engine/ftp/ftpcontrolsocket.cpp:67
-#: ../src/engine/controlsocket.cpp:54 ../src/engine/controlsocket.cpp:739
-#: ../src/engine/controlsocket.cpp:838
+#: ../src/interface/queue.cpp:398 ../src/engine/controlsocket.cpp:54
+#: ../src/engine/controlsocket.cpp:739 ../src/engine/controlsocket.cpp:838
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:67
 msgid "Disconnected from server"
 msgstr "Կապախզում սպասարկիչից"
 
@@ -3308,8 +3308,8 @@ msgstr "Մկնիկի կրկնակի սեղմում"
 msgid "Download"
 msgstr "Ներբեռնել"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:78
 #: ../src/interface/speedlimits_dialog.cpp:65
+#: ../src/interface/settings/optionspage_transfer.cpp:78
 msgid "Download &limit:"
 msgstr "Ներբեռնելու &սահմանափակում."
 
@@ -3353,16 +3353,16 @@ msgstr "Բեռնվում է %s"
 msgid "Downloading update..."
 msgstr "Թարմացումների ներբեռնում..."
 
-#: ../src/interface/LocalTreeView.cpp:118 ../src/interface/QueueView.cpp:104
 #: ../src/interface/RemoteListView.cpp:120
-#: ../src/interface/RemoteTreeView.cpp:91
+#: ../src/interface/LocalTreeView.cpp:118
+#: ../src/interface/RemoteTreeView.cpp:91 ../src/interface/QueueView.cpp:104
 #: ../src/interface/LocalListView.cpp:122
 msgid ""
 "Drag&drop between different instances of TabFTP has not been implemented yet."
 msgstr ""
 
-#: ../src/interface/LocalTreeView.cpp:143 ../src/interface/QueueView.cpp:118
-#: ../src/interface/RemoteTreeView.cpp:96
+#: ../src/interface/LocalTreeView.cpp:143
+#: ../src/interface/RemoteTreeView.cpp:96 ../src/interface/QueueView.cpp:118
 #: ../src/interface/LocalListView.cpp:146
 msgid "Drag&drop between different servers has not been implemented yet."
 msgstr "Drag&drop-ը տարբեր սպասարկիչների միջև անհասանելի է։"
@@ -3392,8 +3392,8 @@ msgstr "Կ&իրառել"
 msgid "E&xit"
 msgstr "Փակ&ել"
 
-#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 #: ../src/interface/queueview_successful.cpp:34
+#: ../src/interface/queueview_failed.cpp:41 ../src/interface/QueueView.cpp:1835
 msgid "E&xport..."
 msgstr "Ա&րտահանել..."
 
@@ -3607,8 +3607,8 @@ msgstr ""
 msgid "Entered file would transfer as binary"
 msgstr ""
 
-#: ../src/interface/asksavepassworddialog.cpp:111
 #: ../src/interface/settings/optionspage_passwords.cpp:149
+#: ../src/interface/asksavepassworddialog.cpp:111
 msgid "Error"
 msgstr ""
 
@@ -3629,21 +3629,22 @@ msgstr "Սխալ՝ ներմուծման"
 msgid "Error loading queue"
 msgstr "Հերթականությունը բեռնելու սխալ"
 
-#: ../src/interface/wrapengine.cpp:970 ../src/interface/sitemanager.cpp:44
-#: ../src/interface/sitemanager.cpp:281 ../src/interface/sitemanager.cpp:358
-#: ../src/interface/sitemanager.cpp:446 ../src/interface/sitemanager.cpp:544
-#: ../src/interface/sitemanager.cpp:600 ../src/interface/search.cpp:1839
-#: ../src/interface/search.cpp:1873 ../src/interface/bookmarks_dialog.cpp:235
+#: ../src/interface/sitemanager_dialog.cpp:717
+#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/sitemanager.cpp:44 ../src/interface/sitemanager.cpp:281
+#: ../src/interface/sitemanager.cpp:358 ../src/interface/sitemanager.cpp:446
+#: ../src/interface/sitemanager.cpp:544 ../src/interface/sitemanager.cpp:600
+#: ../src/interface/osx_sandbox_userdirs.cpp:67
+#: ../src/interface/osx_sandbox_userdirs.cpp:138
+#: ../src/interface/search.cpp:1839 ../src/interface/search.cpp:1873
+#: ../src/interface/wrapengine.cpp:970 ../src/interface/Options.cpp:156
+#: ../src/interface/bookmarks_dialog.cpp:235
 #: ../src/interface/bookmarks_dialog.cpp:397
 #: ../src/interface/bookmarks_dialog.cpp:853
 #: ../src/interface/bookmarks_dialog.cpp:893
-#: ../src/interface/bookmarks_dialog.cpp:946 ../src/interface/Options.cpp:156
-#: ../src/interface/sitemanager_dialog.cpp:717
-#: ../src/interface/sitemanager_dialog.cpp:777
+#: ../src/interface/bookmarks_dialog.cpp:946
 #: ../src/interface/filter_manager.cpp:527
 #: ../src/interface/filter_manager.cpp:570
-#: ../src/interface/osx_sandbox_userdirs.cpp:67
-#: ../src/interface/osx_sandbox_userdirs.cpp:138
 msgid "Error loading xml file"
 msgstr "Սխալ՝ xml ֆայլը բացելիս"
 
@@ -3651,21 +3652,20 @@ msgstr "Սխալ՝ xml ֆայլը բացելիս"
 msgid "Error saving queue"
 msgstr "Հերթականությունը պահպանելու սխալ"
 
-#: ../src/interface/fzputtygen_interface.cpp:182
-#: ../src/interface/fzputtygen_interface.cpp:197
 #: ../src/interface/storj_key_interface.cpp:53
 #: ../src/interface/storj_key_interface.cpp:68
+#: ../src/interface/fzputtygen_interface.cpp:182
+#: ../src/interface/fzputtygen_interface.cpp:197
 msgid "Error starting program"
 msgstr "Սխալ՝ ծրագիրը բացելիս"
 
-#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
-#: ../src/interface/sitemanager.cpp:480
-#: ../src/interface/verifycertdialog.cpp:30
-#: ../src/interface/bookmarks_dialog.cpp:433
-#: ../src/interface/bookmarks_dialog.cpp:988
-#: ../src/interface/xmlfunctions.cpp:20 ../src/interface/Options.cpp:190
 #: ../src/interface/sitemanager_dialog.cpp:800
 #: ../src/interface/sitemanager_dialog.cpp:1971
+#: ../src/interface/sitemanager.cpp:330 ../src/interface/sitemanager.cpp:423
+#: ../src/interface/sitemanager.cpp:480 ../src/interface/xmlfunctions.cpp:20
+#: ../src/interface/Options.cpp:190 ../src/interface/verifycertdialog.cpp:30
+#: ../src/interface/bookmarks_dialog.cpp:433
+#: ../src/interface/bookmarks_dialog.cpp:988
 msgid "Error writing xml file"
 msgstr "Սխալ՝ xml ֆայլում գրելիս"
 
@@ -3746,8 +3746,8 @@ msgstr "FTP - Ֆայլերի փոխանցման արձանագրությունը
 msgid "FTP Keep-alive"
 msgstr "FTP կենդանի կապակցում"
 
-#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 #: ../src/interface/settings/settingsdialog.cpp:126
+#: ../src/interface/settings/optionspage_ftpproxy.cpp:44
 msgid "FTP Proxy"
 msgstr "FTP պրոքսի"
 
@@ -3975,8 +3975,8 @@ msgstr "Ֆայլը փոխվել է"
 msgid "File lists"
 msgstr "Ֆայլերի ցանկը"
 
-#: ../src/interface/edithandler.cpp:1903 ../src/interface/FileZilla.cpp:489
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/FileZilla.cpp:496 ../src/interface/edithandler.cpp:1903
 msgid "File not found"
 msgstr "Ֆայլը չի գտնվել"
 
@@ -4024,15 +4024,15 @@ msgstr "Ֆայլը փոխանցվում է։"
 msgid "Filelist status &bars"
 msgstr "Դրության &տողը"
 
-#: ../src/interface/search.cpp:164 ../src/interface/edithandler.cpp:1391
 #: ../src/interface/RemoteListView.cpp:442
-#: ../src/interface/filter_conditions_dialog.cpp:100
 #: ../src/interface/settings/optionspage_connection_sftp.cpp:85
-#: ../src/interface/LocalListView.cpp:314
+#: ../src/interface/search.cpp:164
+#: ../src/interface/filter_conditions_dialog.cpp:100
+#: ../src/interface/edithandler.cpp:1391 ../src/interface/LocalListView.cpp:314
 msgid "Filename"
 msgstr "Ֆայլի անունը"
 
-#: ../src/engine/sftp/delete.cpp:16 ../src/engine/ftp/delete.cpp:31
+#: ../src/engine/ftp/delete.cpp:31 ../src/engine/sftp/delete.cpp:16
 #, c-format
 msgid "Filename cannot be constructed for directory %s and filename %s"
 msgstr "Հնարավոր չէ նշել %s թղթապանակի %s ֆայլի անունը"
@@ -4045,8 +4045,8 @@ msgstr "Ֆայլի անունը սխալ է"
 msgid "Filename unchanged"
 msgstr "Ֆայլի անունը չի փոխվել"
 
-#: ../src/interface/edithandler.cpp:795
 #: ../src/interface/settings/optionspage_logging.cpp:50
+#: ../src/interface/edithandler.cpp:795
 msgid "Filename:"
 msgstr "Ֆայլի անուն՝"
 
@@ -4068,7 +4068,7 @@ msgstr "Խմբագրվող ֆայլեր"
 msgid "Files matching a filter rule are removed from directory listings."
 msgstr ""
 
-#: ../src/interface/search.cpp:166 ../src/interface/RemoteListView.cpp:443
+#: ../src/interface/RemoteListView.cpp:443 ../src/interface/search.cpp:166
 #: ../src/interface/filter_conditions_dialog.cpp:104
 #: ../src/interface/LocalListView.cpp:315
 msgid "Filesize"
@@ -4078,7 +4078,7 @@ msgstr "Չափը"
 msgid "Filesize format"
 msgstr "Ֆայլի չափի ձևաչափը"
 
-#: ../src/interface/search.cpp:167 ../src/interface/RemoteListView.cpp:444
+#: ../src/interface/RemoteListView.cpp:444 ../src/interface/search.cpp:167
 #: ../src/interface/LocalListView.cpp:316
 msgid "Filetype"
 msgstr "Ֆայլի տեսակը"
@@ -4331,10 +4331,10 @@ msgstr "Հոսթը սկսվում է '['-ով, բայց չկա փակագիծը 
 msgid "Host unreachable"
 msgstr "Հոսթը հասանելի չէ"
 
+#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/verifycertdialog.cpp:350
 #: ../src/interface/verifycertdialog.cpp:626
 #: ../src/interface/verifycertdialog.cpp:696
-#: ../src/interface/verifyhostkeydialog.cpp:60
 #: ../src/interface/loginmanager.cpp:37 ../src/interface/loginmanager.cpp:165
 msgid "Host:"
 msgstr "Հոսթ."
@@ -4571,8 +4571,8 @@ msgid ""
 "TabFTP has no influence on the ports your system chooses."
 msgstr ""
 
-#: ../src/interface/netconfwizard.cpp:143
 #: ../src/interface/settings/optionspage_connection_active.cpp:74
+#: ../src/interface/netconfwizard.cpp:143
 msgid ""
 "In order to use active mode, TabFTP needs to know your external IP address."
 msgstr ""
@@ -4689,7 +4689,7 @@ msgstr ""
 msgid "Invalid port given. The port has to be a value from 1 to 65535."
 msgstr "Պորտը սխալ է։ Պետք է լինի 1-ից 65535"
 
-#: ../src/interface/quickconnectbar.cpp:173 ../src/commonui/site.cpp:207
+#: ../src/commonui/site.cpp:207 ../src/interface/quickconnectbar.cpp:173
 msgid ""
 "Invalid protocol specified. Valid protocols are:\n"
 "ftp:// for normal FTP with optional encryption,\n"
@@ -4797,7 +4797,7 @@ msgstr "Լեզուն"
 msgid "Language changed"
 msgstr "Լեզուն փոխվել է"
 
-#: ../src/interface/search.cpp:168 ../src/interface/RemoteListView.cpp:445
+#: ../src/interface/RemoteListView.cpp:445 ../src/interface/search.cpp:168
 #: ../src/interface/LocalListView.cpp:317
 msgid "Last modified"
 msgstr "Վերջին փոփոխումը"
@@ -4811,8 +4811,8 @@ msgid "Leave empty to keep existing data."
 msgstr ""
 
 #. @translator: Keep this string as short as possible
-#: ../src/interface/sitemanager_controls.cpp:377
 #: ../src/interface/settings/optionspage_passwords.cpp:95
+#: ../src/interface/sitemanager_controls.cpp:377
 msgid "Leave empty to keep existing password."
 msgstr ""
 
@@ -4854,7 +4854,7 @@ msgid "Lo&west available port:"
 msgstr "Փոք&րագույն պորտը."
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:264
+#: ../src/interface/context_control.cpp:284
 msgid "Local"
 msgstr "Համակարգչում"
 
@@ -4920,8 +4920,8 @@ msgstr "Գրանցումների ֆայլը"
 msgid "Logged in"
 msgstr "Մուտք գործում"
 
-#: ../src/interface/settings/optionspage_logging.cpp:40
 #: ../src/interface/settings/settingsdialog.cpp:151
+#: ../src/interface/settings/optionspage_logging.cpp:40
 msgid "Logging"
 msgstr "Մուտք գործում"
 
@@ -5070,9 +5070,9 @@ msgstr "My Computer"
 msgid "My Documents"
 msgstr "My Documents"
 
-#: ../src/interface/sitemanager.cpp:203
 #: ../src/interface/sitemanager_dialog.cpp:703
 #: ../src/interface/sitemanager_dialog.cpp:706
+#: ../src/interface/sitemanager.cpp:203
 msgid "My Sites"
 msgstr "Իմ կայքերը"
 
@@ -5089,8 +5089,8 @@ msgstr "Չկան տվյալներ"
 msgid "Name"
 msgstr "Անունը"
 
-#: ../src/interface/bookmarks_dialog.cpp:834
 #: ../src/interface/sitemanager_dialog.cpp:1016
+#: ../src/interface/bookmarks_dialog.cpp:834
 msgid "Name already exists"
 msgstr "Անունով արդեն կա"
 
@@ -5148,11 +5148,12 @@ msgstr ""
 msgid "New &tab"
 msgstr "Նոր &պատուհան"
 
-#: ../src/interface/bookmarks_dialog.cpp:331
 #: ../src/interface/sitemanager_dialog.cpp:332
+#: ../src/interface/bookmarks_dialog.cpp:331
 msgid "New Book&mark"
 msgstr "Նոր &Էջանիշ"
 
+#: ../src/interface/sitemanager_dialog.cpp:1888
 #: ../src/interface/sitemanager.cpp:389
 #: ../src/interface/bookmarks_dialog.cpp:57
 #: ../src/interface/bookmarks_dialog.cpp:122
@@ -5168,12 +5169,11 @@ msgstr "Նոր &Էջանիշ"
 #: ../src/interface/bookmarks_dialog.cpp:680
 #: ../src/interface/bookmarks_dialog.cpp:701
 #: ../src/interface/bookmarks_dialog.cpp:958
-#: ../src/interface/sitemanager_dialog.cpp:1888
 msgid "New bookmark"
 msgstr "Նոր էջանիշ"
 
-#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteListView.cpp:1452
+#: ../src/interface/LocalTreeView.cpp:1372
 #: ../src/interface/RemoteTreeView.cpp:1305
 msgid "New directory"
 msgstr "Նոր թղթապանակ"
@@ -5191,8 +5191,8 @@ msgstr "Նոր զտիչ"
 msgid "New folder"
 msgstr "Նոր թղթապանակ"
 
-#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 #: ../src/interface/sitemanager_dialog.cpp:1861
+#: ../src/interface/sitemanager.cpp:301 ../src/interface/sitemanager.cpp:315
 msgid "New site"
 msgstr "Նոր կայք"
 
@@ -5297,9 +5297,10 @@ msgstr "Չի աջակցվում SOCKS5 եղանակը"
 msgid "No username given."
 msgstr "Նշված չէ օգտատերի անունը։"
 
-#: ../src/interface/sitemanager.cpp:25 ../src/interface/verifycertdialog.cpp:98
+#: ../src/interface/sitemanager.cpp:25
 #: ../src/interface/settings/optionspage_filelists.cpp:84
 #: ../src/interface/settings/optionspage_filelists.cpp:90
+#: ../src/interface/verifycertdialog.cpp:98
 msgid "None"
 msgstr "Ոչ"
 
@@ -5372,14 +5373,13 @@ msgstr "Նշանների ք-ը ստորակետից հետո."
 msgid "Number of retries has to be between 0 and 99."
 msgstr "Փորձերի քանակը պետք է լինի 0 և 99-ի միջև"
 
-#: ../src/interface/verifycertdialog.cpp:389
-#: ../src/interface/edithandler.cpp:1205 ../src/interface/edithandler.cpp:1488
-#: ../src/interface/edithandler.cpp:1797
-#: ../src/interface/welcome_dialog.cpp:119 ../src/interface/listctrlex.cpp:742
-#: ../src/interface/filteredit.cpp:140
 #: ../src/interface/sftp_crypt_info_dlg.cpp:48
-#: ../src/interface/aboutdialog.cpp:133
+#: ../src/interface/welcome_dialog.cpp:119
 #: ../src/interface/settings/settingsdialog.cpp:71
+#: ../src/interface/verifycertdialog.cpp:389
+#: ../src/interface/aboutdialog.cpp:133 ../src/interface/edithandler.cpp:1205
+#: ../src/interface/edithandler.cpp:1488 ../src/interface/edithandler.cpp:1797
+#: ../src/interface/listctrlex.cpp:742 ../src/interface/filteredit.cpp:140
 #: ../src/interface/filter_manager.cpp:123
 msgid "OK"
 msgstr "ԼԱՎ"
@@ -5502,8 +5502,8 @@ msgstr "Այլ SFTP ընտրանքներ"
 msgid "Other:"
 msgstr "Այլ."
 
-#: ../src/interface/verifycertdialog.cpp:283
 #: ../src/interface/settings/optionspage_connection_ftp.cpp:37
+#: ../src/interface/verifycertdialog.cpp:283
 msgid "Overview"
 msgstr "Ակնարկ"
 
@@ -5548,7 +5548,7 @@ msgstr "Սեփական մշակման տեսակը. %s\n"
 msgid "Owner permissions"
 msgstr "Օգտվողի իրավունքները"
 
-#: ../src/interface/search.cpp:170 ../src/interface/RemoteListView.cpp:447
+#: ../src/interface/RemoteListView.cpp:447 ../src/interface/search.cpp:170
 msgid "Owner/Group"
 msgstr "Օգտվողը/Խումբը"
 
@@ -5579,7 +5579,7 @@ msgstr ""
 msgid "Pa&ssive (recommended)"
 msgstr "Պաս&սիվ (խորհուրդ է տրվում)"
 
-#: ../src/interface/Mainfrm.cpp:2775
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
 msgid "Parameter not a valid URL"
 msgstr "Ընդունելի URL հասցե չէ"
 
@@ -5613,8 +5613,8 @@ msgstr "Պասիվ եղանակը հաստատված է որպես ծրագրա�
 msgid "Password required"
 msgstr "Պահանջվում է գաղտնաբառ"
 
-#: ../src/interface/settings/optionspage_passwords.cpp:41
 #: ../src/interface/settings/settingsdialog.cpp:138
+#: ../src/interface/settings/optionspage_passwords.cpp:41
 msgid "Passwords"
 msgstr ""
 
@@ -5623,13 +5623,13 @@ msgstr ""
 msgid "Path"
 msgstr "Ուղի"
 
-#: ../src/engine/sftp/rmd.cpp:14 ../src/engine/ftp/rmd.cpp:28
-#: ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/ftp/rmd.cpp:28 ../src/engine/ftp/rmd.cpp:44
+#: ../src/engine/sftp/rmd.cpp:14
 #, c-format
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "Հնարավոր չէ նշել %s թղթապանակի և %s ենթաթղթապանակի ուղին"
 
-#: ../src/interface/Mainfrm.cpp:2733
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
 msgid "Path not found:"
 msgstr "Ճ-ը չի գտնվել"
 
@@ -5650,7 +5650,7 @@ msgstr "Սպասում է ջնջման"
 msgid "Permission"
 msgstr "Իրավունք"
 
-#: ../src/interface/search.cpp:169 ../src/interface/RemoteListView.cpp:446
+#: ../src/interface/RemoteListView.cpp:446 ../src/interface/search.cpp:169
 msgid "Permissions"
 msgstr "Իրավունք"
 
@@ -5713,8 +5713,8 @@ msgid ""
 "Please enter a date of the form YYYY-MM-DD such as for example 2010-07-18."
 msgstr "Նշեք ամսաթիվը հետևյալ ձևով Տարի/Ամիս/Օր ձևով, օրինակ՝ ՝2010-09-10"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:201
 #: ../src/interface/speedlimits_dialog.cpp:110
+#: ../src/interface/settings/optionspage_transfer.cpp:201
 #, c-format
 msgid "Please enter a download speed limit greater or equal to 0 %s/s."
 msgstr ""
@@ -5779,8 +5779,8 @@ msgstr "Նշեք պորտերի ճիշտ նշում"
 msgid "Please enter an URL where to get your external address from"
 msgstr "Նշեք այն URL-ն, որից պետք է վերցվի Ձեր արտաքին IP հասցեն"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:206
 #: ../src/interface/speedlimits_dialog.cpp:116
+#: ../src/interface/settings/optionspage_transfer.cpp:206
 #, c-format
 msgid "Please enter an upload speed limit greater or equal to 0 %s/s."
 msgstr ""
@@ -5810,8 +5810,8 @@ msgstr ""
 "Օրինակ՝ c:\\somePath\\file.exe MS Windows-ում կամ /somePath/file Unix-ում։\n"
 "Կարող եք նշել հրամանները և դրանց փաստարկները չակերտներով:"
 
-#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteListView.cpp:1439
+#: ../src/interface/LocalTreeView.cpp:1368
 #: ../src/interface/RemoteTreeView.cpp:1291
 #: ../src/interface/LocalListView.cpp:1131
 msgid "Please enter the name of the directory which should be created:"
@@ -5970,8 +5970,8 @@ msgstr "Ներբեռնելուց առաջ նախա&հատկացնել բացատ
 msgid "Preallocation"
 msgstr "Նախաբաշխւմ"
 
-#: ../src/interface/sitemanager.cpp:202
 #: ../src/interface/sitemanager_dialog.cpp:1538
+#: ../src/interface/sitemanager.cpp:202
 msgid "Predefined Sites"
 msgstr "Որոշված կայքերը"
 
@@ -6142,10 +6142,10 @@ msgstr ""
 msgid "Quick search cannot be opened if comparing directories."
 msgstr ""
 
-#: ../src/interface/edithandler.cpp:1785
 #: ../src/interface/settings/optionspage_edit_associations.cpp:33
 #: ../src/interface/settings/optionspage_edit.cpp:41
 #: ../src/interface/settings/optionspage_edit.cpp:78
+#: ../src/interface/edithandler.cpp:1785
 msgid "Quoting rules"
 msgstr ""
 
@@ -6157,8 +6157,8 @@ msgstr "Վ&երասկզբնաբեռնել համակարգը"
 msgid "R&emote directory tree"
 msgstr "Հ&եռակա թղթապանակների ցանկ"
 
-#: ../src/interface/queueview_failed.cpp:40
 #: ../src/interface/queueview_successful.cpp:30
+#: ../src/interface/queueview_failed.cpp:40
 msgid "R&eset and requeue selected files"
 msgstr "Մա&քրել ցանկը և կրկնել նշված ֆայլերը"
 
@@ -6203,7 +6203,7 @@ msgstr ""
 msgid "Really cancel current operation?"
 msgstr "Դադարեցնե՞լ։"
 
-#: ../src/interface/search.cpp:1736 ../src/interface/RemoteListView.cpp:1534
+#: ../src/interface/RemoteListView.cpp:1534 ../src/interface/search.cpp:1736
 #, c-format
 msgid "Really delete %d directory with its contents from the server?"
 msgid_plural ""
@@ -6211,14 +6211,14 @@ msgid_plural ""
 msgstr[0] "Ջնջե՞լ %d թղթապանակը սպասարկիչից։"
 msgstr[1] "Ջնջե՞լ %d թղթապանակները սպասարկիչից։"
 
-#: ../src/interface/search.cpp:1733 ../src/interface/RemoteListView.cpp:1531
+#: ../src/interface/RemoteListView.cpp:1531 ../src/interface/search.cpp:1733
 #, c-format
 msgid "Really delete %d file from the server?"
 msgid_plural "Really delete %d files from the server?"
 msgstr[0] "Ջնջե՞լ %d ֆայլը սպասարկիչից։"
 msgstr[1] "Ջնջե՞լ %d ֆայլերը սպասարկիչից։"
 
-#: ../src/interface/search.cpp:1741 ../src/interface/RemoteListView.cpp:1539
+#: ../src/interface/RemoteListView.cpp:1539 ../src/interface/search.cpp:1741
 #, c-format
 msgid "Really delete %s and %s from the server?"
 msgstr "Ջնջե՞լ %s-ը և %s-ը սպասարկիչից։"
@@ -6267,7 +6267,7 @@ msgstr "Ստացել է սխալ գրանշան տարբերակի մասին"
 msgid "Received multi-line response with more than %u lines."
 msgstr ""
 
-#: ../src/engine/sftp/list.cpp:131 ../src/engine/ftp/ftpcontrolsocket.cpp:113
+#: ../src/engine/ftp/ftpcontrolsocket.cpp:113 ../src/engine/sftp/list.cpp:131
 msgid "Received too long response line from server, closing connection."
 msgstr ""
 
@@ -6368,9 +6368,9 @@ msgstr ""
 "Հնարավոր չէ որոշել հեռակա ուղին։ Համոզվեք, որ ընտրված ուղին ճիշտ է և այն "
 "աջակցվում է սպասարկիչի կողմից (%s)։"
 
+#: ../src/interface/sitemanager_dialog.cpp:935
 #: ../src/interface/bookmarks_dialog.cpp:546
 #: ../src/interface/bookmarks_dialog.cpp:551
-#: ../src/interface/sitemanager_dialog.cpp:935
 msgid "Remote path cannot be parsed. Make sure it is a valid absolute path."
 msgstr "Հնարավոր չէ որոշել հեռակա ուղին։ Համոզվեք, որ ընտրված ուղին ճիշտ է։"
 
@@ -6394,13 +6394,13 @@ msgstr ""
 msgid "Remote site:"
 msgstr "Հեռակա ուղի."
 
-#: ../src/interface/queueview_failed.cpp:35
 #: ../src/interface/queueview_successful.cpp:25
+#: ../src/interface/queueview_failed.cpp:35
 msgid "Remove &all"
 msgstr "Ջնջել &բոլորը"
 
-#: ../src/interface/queueview_failed.cpp:39
 #: ../src/interface/queueview_successful.cpp:29
+#: ../src/interface/queueview_failed.cpp:39
 msgid "Remove &selected"
 msgstr "Ջնջել &ընտրվածը"
 
@@ -6420,7 +6420,7 @@ msgstr "Փոխել ընտրված թղթապանակի անունը"
 msgid "Rename selected files and directories"
 msgstr "Փոխել ընտրված թղթապանակների և ֆայլերի անունները"
 
-#: ../src/engine/sftp/rename.cpp:21 ../src/engine/ftp/rename.cpp:22
+#: ../src/engine/ftp/rename.cpp:22 ../src/engine/sftp/rename.cpp:21
 #, c-format
 msgid "Renaming '%s' to '%s'"
 msgstr "Վերանվանում՝ '%s'-ը '%s'-ի"
@@ -6496,13 +6496,13 @@ msgstr ""
 "ASCII ֆայլերի ներբեռնելը կարող է հանգեցնել խնդիրների, եթե սպասարկիչը "
 "օգտագործում է այլ ձևաչափ։"
 
-#: ../src/engine/sftp/list.cpp:32 ../src/engine/storj/list.cpp:26
-#: ../src/engine/ftp/list.cpp:68
+#: ../src/engine/ftp/list.cpp:68 ../src/engine/sftp/list.cpp:32
+#: ../src/engine/storj/list.cpp:26
 #, c-format
 msgid "Retrieving directory listing of \"%s\"..."
 msgstr "Ստանում է \"%s\"-ի թղթապանակների ցուցակը..."
 
-#: ../src/engine/sftp/list.cpp:29 ../src/engine/ftp/list.cpp:65
+#: ../src/engine/ftp/list.cpp:65 ../src/engine/sftp/list.cpp:29
 msgid "Retrieving directory listing..."
 msgstr "Ստանում է թղթապանակների ցուցակը..."
 
@@ -6570,7 +6570,7 @@ msgstr ""
 msgid "SFTP"
 msgstr "SFTP"
 
-#: ../src/interface/FileZilla.cpp:468
+#: ../src/interface/FileZilla.cpp:475
 msgid "SFTP support"
 msgstr ""
 
@@ -6588,8 +6588,8 @@ msgstr "SOCKS5-ը չի աջակցում 255 նիշից երկար օգտվողի
 msgid "SQLite:"
 msgstr "SQLite:"
 
-#: ../src/interface/asksavepassworddialog.cpp:45
 #: ../src/interface/settings/optionspage_passwords.cpp:47
+#: ../src/interface/asksavepassworddialog.cpp:45
 msgid "Sa&ve passwords protected by a master password"
 msgstr ""
 
@@ -6601,8 +6601,8 @@ msgstr ""
 msgid "Satellite:"
 msgstr ""
 
-#: ../src/interface/asksavepassworddialog.cpp:43
 #: ../src/interface/settings/optionspage_passwords.cpp:43
+#: ../src/interface/asksavepassworddialog.cpp:43
 msgid "Sav&e passwords"
 msgstr ""
 
@@ -6691,8 +6691,8 @@ msgid ""
 msgstr ""
 "Ընտրեք ծրագրային գործողությունը, եթե փոխանցվող ֆայլը արդեն գոյություն ունի։"
 
-#: ../src/interface/edithandler.cpp:1882
 #: ../src/interface/settings/optionspage_edit.cpp:173
+#: ../src/interface/edithandler.cpp:1882
 msgid "Select default editor"
 msgstr "Ընտրեք ծրագրային խմբագիրը"
 
@@ -6818,8 +6818,8 @@ msgstr "Ընտրված են %s և %s։ Ընդհանուր չափը. %s"
 msgid "Selected %s and %s. Total size: At least %s"
 msgstr "Ընտրված են %s և %s։ Չափը ոչ քիչ քան՝ %s"
 
-#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 #: ../src/interface/settings/optionspage_edit.cpp:194
+#: ../src/interface/edithandler.cpp:1851 ../src/interface/edithandler.cpp:1903
 msgid "Selected editor does not exist."
 msgstr "Ընտրված խմբագիրը գոյություն չունի։"
 
@@ -6987,8 +6987,8 @@ msgstr "Սպասարկիչի շիֆրը."
 msgid "Server/Local file"
 msgstr "Սպասարկիչը/Ֆայլը համակարգչում"
 
-#: ../src/interface/edithandler.cpp:810
 #: ../src/interface/manual_transfer.cpp:133
+#: ../src/interface/edithandler.cpp:810
 msgid "Server:"
 msgstr "Սպասարկիչը."
 
@@ -7000,7 +7000,7 @@ msgstr "Շրջանի մանրամասները"
 msgid "Set &Priority"
 msgstr "Հաստատել &առաջնահերթությունը"
 
-#: ../src/engine/sftp/chmod.cpp:18 ../src/engine/ftp/chmod.cpp:18
+#: ../src/engine/ftp/chmod.cpp:18 ../src/engine/sftp/chmod.cpp:18
 #, c-format
 msgid "Setting permissions of '%s' to '%s'"
 msgstr ""
@@ -7074,6 +7074,9 @@ msgstr "Կայքերի կառավարիչ"
 msgid "Site Manager - Cannot remember password"
 msgstr "Կայքերի կառավարիչ՝ հնարավոր չէ հիշել գաղտնաբառը"
 
+#: ../src/interface/sitemanager_dialog.cpp:937
+#: ../src/interface/sitemanager_dialog.cpp:946
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/sitemanager_controls.cpp:706
 #: ../src/interface/sitemanager_controls.cpp:717
 #: ../src/interface/sitemanager_controls.cpp:775
@@ -7090,9 +7093,6 @@ msgstr "Կայքերի կառավարիչ՝ հնարավոր չէ հիշել գ�
 #: ../src/interface/sitemanager_controls.cpp:1723
 #: ../src/interface/sitemanager_controls.cpp:1737
 #: ../src/interface/sitemanager_controls.cpp:1761
-#: ../src/interface/sitemanager_dialog.cpp:937
-#: ../src/interface/sitemanager_dialog.cpp:946
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid "Site Manager - Invalid data"
 msgstr "Կայքերի կառավարիչ՝ սխալ տվյալներ"
 
@@ -7162,8 +7162,8 @@ msgstr "Բաց է թողնվում %s-ի վերբեռնումը"
 msgid "Some files are still being edited or need to be uploaded."
 msgstr "Որոշ ֆայլեր խմբագրվում են կամ պահանջում են վերբեռնում սպասարկիչ։"
 
-#: ../src/interface/netconfwizard.cpp:130
 #: ../src/interface/settings/optionspage_connection_passive.cpp:34
+#: ../src/interface/netconfwizard.cpp:130
 msgid ""
 "Some misconfigured remote servers which are behind a router, may reply with "
 "their local IP address."
@@ -7208,8 +7208,8 @@ msgstr "Աղբյուր-ֆայլը."
 msgid "Speed Limits"
 msgstr "Արագության սահմանափակումներ"
 
-#: ../src/interface/settings/optionspage_transfer.cpp:71
 #: ../src/interface/speedlimits_dialog.cpp:41
+#: ../src/interface/settings/optionspage_transfer.cpp:71
 msgid "Speed limits"
 msgstr "Արագության սահմանափակումներ"
 
@@ -7250,16 +7250,14 @@ msgstr "Բացել Կայքերի կառավարիչի հետ"
 msgid "Started update check on %s\n"
 msgstr "Ստուգել թարմացումները՝ %s\n"
 
-#: ../src/engine/sftp/filetransfer.cpp:36
+#: ../src/engine/ftp/filetransfer.cpp:46 ../src/engine/sftp/filetransfer.cpp:36
 #: ../src/engine/storj/file_transfer.cpp:40
-#: ../src/engine/ftp/filetransfer.cpp:46
 #, c-format
 msgid "Starting download of %s"
 msgstr "Սկսվում է %s-ի բեռնումը"
 
-#: ../src/engine/sftp/filetransfer.cpp:39
+#: ../src/engine/ftp/filetransfer.cpp:49 ../src/engine/sftp/filetransfer.cpp:39
 #: ../src/engine/storj/file_transfer.cpp:43
-#: ../src/engine/ftp/filetransfer.cpp:49
 #, c-format
 msgid "Starting upload of %s"
 msgstr "Սկսվում է %s-ի վերբեռնումը"
@@ -7272,7 +7270,7 @@ msgstr "Սկսում է տեղային կայքը տրված ճ-ում"
 msgid "State or province:"
 msgstr "Նահանգը կամպրովինցիան."
 
-#: ../src/interface/edithandler.cpp:1394 ../src/interface/queue.cpp:1330
+#: ../src/interface/queue.cpp:1330 ../src/interface/edithandler.cpp:1394
 msgid "Status"
 msgstr "Վիճակը"
 
@@ -7302,7 +7300,7 @@ msgstr ""
 msgid "Storj - Decentralized Cloud Storage"
 msgstr ""
 
-#: ../src/interface/FileZilla.cpp:475
+#: ../src/interface/FileZilla.cpp:482
 msgid "Storj support"
 msgstr ""
 
@@ -7332,14 +7330,14 @@ msgid ""
 "deleted."
 msgstr "Այսպսի հղումները միշտ ջնջվում են։"
 
-#: ../src/interface/state.cpp:286 ../src/interface/state.cpp:319
-#: ../src/interface/state.cpp:326 ../src/interface/state.cpp:337
-#: ../src/interface/state.cpp:436 ../src/interface/state.cpp:444
-#: ../src/interface/state.cpp:452 ../src/interface/state.cpp:1107
-#: ../src/interface/state.cpp:1172 ../src/interface/state.cpp:1180
-#: ../src/interface/state.cpp:1187 ../src/interface/state.cpp:1196
-#: ../src/interface/state.cpp:1203 ../src/interface/state.cpp:1239
-#: ../src/interface/toolbar.cpp:113
+#: ../src/interface/toolbar.cpp:113 ../src/interface/state.cpp:286
+#: ../src/interface/state.cpp:319 ../src/interface/state.cpp:326
+#: ../src/interface/state.cpp:337 ../src/interface/state.cpp:436
+#: ../src/interface/state.cpp:444 ../src/interface/state.cpp:452
+#: ../src/interface/state.cpp:1107 ../src/interface/state.cpp:1172
+#: ../src/interface/state.cpp:1180 ../src/interface/state.cpp:1187
+#: ../src/interface/state.cpp:1196 ../src/interface/state.cpp:1203
+#: ../src/interface/state.cpp:1239
 msgid "Synchronized browsing"
 msgstr "Համաժամանակեցված դիտում"
 
@@ -7352,10 +7350,11 @@ msgstr "Համաժամանակեցված դիտումը անջատվել է։"
 msgid "Syntax error"
 msgstr "Սինթեքսի սխալ"
 
-#: ../src/interface/Mainfrm.cpp:2735 ../src/interface/Mainfrm.cpp:2777
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
-#: ../src/interface/cmdline.cpp:104
+#: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
+#: ../src/interface/Mainfrm.cpp:2908
 msgid "Syntax error in command line"
 msgstr "Սինթեքսի սխալ՝ հրամանի տողում"
 
@@ -7399,7 +7398,7 @@ msgstr ""
 msgid "TTL expired"
 msgstr "TTL ավարտվել է"
 
-#: ../src/interface/FileZilla.cpp:344
+#: ../src/interface/FileZilla.cpp:351
 msgid "TabFTP Error"
 msgstr ""
 
@@ -7429,7 +7428,7 @@ msgstr "Ֆայլը գոյություն ունի"
 msgid "Target file:"
 msgstr "Ֆայլը սպասարկիչի վրա."
 
-#: ../src/interface/file_utils.cpp:407 ../src/interface/RemoteListView.cpp:2908
+#: ../src/interface/RemoteListView.cpp:2908 ../src/interface/file_utils.cpp:407
 msgid "Target filename already exists!"
 msgstr "Այս անունով ֆայլ կա։"
 
@@ -7532,8 +7531,8 @@ msgstr ""
 msgid "The entered filter name already exists, please choose a different name."
 msgstr "Նշված զտիչի անունը արդեն առկա է: Ընտրեք այլ անուն:"
 
-#: ../src/interface/asksavepassworddialog.cpp:99
 #: ../src/interface/settings/optionspage_passwords.cpp:200
+#: ../src/interface/asksavepassworddialog.cpp:99
 msgid "The entered passwords are not the same."
 msgstr ""
 
@@ -7601,7 +7600,7 @@ msgstr ""
 "'%s' ֆայլը չի կարելի բացել.\n"
 "Հրամանը չի աշխատել"
 
-#: ../src/interface/sitemanager_dialog.cpp:723 ../src/interface/import.cpp:91
+#: ../src/interface/import.cpp:91 ../src/interface/sitemanager_dialog.cpp:723
 #, c-format
 msgid ""
 "The file '%s' has been created by a more recent version of TabFTP.\n"
@@ -7688,8 +7687,8 @@ msgstr ""
 "Ամենացածրը պետք է լինի կամ ավելի քիչ, կամ հավասար ընտրված պորտերի մեծագույն "
 "թվից։"
 
-#: ../src/interface/asksavepassworddialog.cpp:104
 #: ../src/interface/settings/optionspage_passwords.cpp:209
+#: ../src/interface/asksavepassworddialog.cpp:104
 msgid "The master password needs to be at least 8 characters long."
 msgstr ""
 
@@ -8038,8 +8037,8 @@ msgstr "Վստահե՞լ այս հոսթին և շարունակել կապակ�
 msgid "Try again"
 msgstr "Կրկին փորձել"
 
-#: ../src/interface/edithandler.cpp:1392
 #: ../src/interface/bookmarks_dialog.cpp:65
+#: ../src/interface/edithandler.cpp:1392
 msgid "Type"
 msgstr "Տեսակը"
 
@@ -8076,9 +8075,9 @@ msgstr ""
 msgid "Unit:"
 msgstr "Օբյեկտը."
 
-#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/interface/verifyhostkeydialog.cpp:63
 #: ../src/interface/sftp_crypt_info_dlg.cpp:31
+#: ../src/interface/edithandler.cpp:1423 ../src/interface/edithandler.cpp:1450
 #: ../src/engine/sizeformatting.cpp:147
 msgid "Unknown"
 msgstr "Անհայտ է"
@@ -8259,8 +8258,8 @@ msgstr "Օգտագործել &հետևյալ խմբագրիչը."
 msgid "Use &default editor for text files"
 msgstr "Օգտագորխել &ծրագրային խմբագիրը"
 
-#: ../src/interface/bookmarks_dialog.cpp:102
 #: ../src/interface/sitemanager_dialog.cpp:282
+#: ../src/interface/bookmarks_dialog.cpp:102
 msgid "Use &synchronized browsing"
 msgstr "Օգտագործել հ&ամաժամանակեցված դիտում"
 
@@ -8312,8 +8311,8 @@ msgstr "Օգտագործել պորտերի հետևյալ ընդգրկույթ�
 msgid "Use the server's external IP address instead"
 msgstr "Օգտագործել արտաքին IP հասցե"
 
-#: ../src/interface/netconfwizard.cpp:153
 #: ../src/interface/settings/optionspage_connection_active.cpp:82
+#: ../src/interface/netconfwizard.cpp:153
 msgid ""
 "Use this if you're behind a router and have a static external IP address."
 msgstr ""
@@ -8612,8 +8611,8 @@ msgstr "Մուտքագրեք հեռակա թղթապանակ։"
 msgid "You have to enter a resolver."
 msgstr ""
 
-#: ../src/interface/netconfwizard.cpp:337
 #: ../src/interface/settings/optionspage_connection_active.cpp:175
+#: ../src/interface/netconfwizard.cpp:337
 msgid "You have to enter a valid IPv4 address."
 msgstr "Մուտքագրեք վավեր IPv4 հասցե:"
 
@@ -8679,15 +8678,15 @@ msgstr ""
 msgid "You need to enter an access grant."
 msgstr ""
 
+#: ../src/interface/sitemanager_dialog.cpp:946
 #: ../src/interface/bookmarks_dialog.cpp:142
 #: ../src/interface/bookmarks_dialog.cpp:561
-#: ../src/interface/sitemanager_dialog.cpp:946
 msgid "You need to enter at least one path, empty bookmarks are not supported."
 msgstr "Պետք է նշեք գոնե մեկ ուղի, հնարավոր չէ նշել դատարկ էջանիշ։"
 
+#: ../src/interface/sitemanager_dialog.cpp:953
 #: ../src/interface/bookmarks_dialog.cpp:148
 #: ../src/interface/bookmarks_dialog.cpp:567
-#: ../src/interface/sitemanager_dialog.cpp:953
 msgid ""
 "You need to enter both a local and a remote path to enable synchronized "
 "browsing for this bookmark."
