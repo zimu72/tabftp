@@ -15,7 +15,7 @@ if not exist "C:\msys64\msys2_shell.cmd" (
 )
 
 echo Step 1: Installing missing dependencies...
-C:\msys64\usr\bin\bash.exe -lc "pacman -S --noconfirm --needed mingw-w64-x86_64-sqlite3 mingw-w64-x86_64-pugixml mingw-w64-x86_64-pkg-config"
+C:\msys64\usr\bin\bash.exe -lc "pacman -S --noconfirm --needed make autoconf automake libtool pkg-config gettext mingw-w64-x86_64-gcc mingw-w64-x86_64-wxwidgets3.2-msw mingw-w64-x86_64-libfilezilla mingw-w64-x86_64-gnutls mingw-w64-x86_64-nettle mingw-w64-x86_64-boost mingw-w64-x86_64-sqlite3 mingw-w64-x86_64-pugixml"
 
 echo.
 echo Step 2: Building TabFTP in MinGW64 environment...
@@ -23,7 +23,7 @@ echo Please wait, this may take several minutes...
 echo.
 
 REM Run the build in MinGW64 shell
-C:\msys64\usr\bin\env.exe MSYSTEM=MINGW64 C:\msys64\usr\bin\bash.exe -lc "cd '%CD%' && ./configure --disable-locales && make -j4"
+C:\msys64\usr\bin\env.exe MSYSTEM=MINGW64 C:\msys64\usr\bin\bash.exe -lc "cd '%CD%' && ./configure --disable-locales --disable-autoupdatecheck --disable-manualupdatecheck && make -j4"
 
 if %ERRORLEVEL% NEQ 0 (
     echo.

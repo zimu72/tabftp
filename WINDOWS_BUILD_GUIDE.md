@@ -105,6 +105,16 @@ nmake /f makefile.vc BUILD=release SHARED=0 UNICODE=1 TARGET_CPU=X64
 
 ## 构建步骤
 
+### 方式 A：MSYS2 / MinGW64（推荐，依赖由 pacman 自动安装）
+
+1. 安装 [MSYS2](https://www.msys2.org/) 到 `C:\msys64`。
+2. 在 cmd 中运行仓库根目录的 `build-msys2.bat`，脚本会：
+   - 用 pacman 安装编译工具与依赖（gcc、make、autoconf/automake/libtool、wxWidgets 3.2、libfilezilla、GnuTLS、nettle、Boost、SQLite3、pugixml、gettext 等）；
+   - 在 `MINGW64` 环境下执行 `./configure --disable-locales ... && make -j4`。
+3. 产物：`src/interface/tabftp.exe`（以及 `src/putty/fzsftp.exe`、`fzputtygen.exe`）。
+
+### 方式 B：Visual Studio 2022 (MSVC)
+
 配置好依赖后，运行以下命令构建：
 
 ```batch
@@ -119,9 +129,7 @@ cd data
 makensis install.nsi
 ```
 
-## 快速开始脚本
-
-运行 `build.bat` 可以自动执行构建过程（需要先配置好依赖）。
+> 说明：`wxSocketBase::Initialize()` 已在 `CFileZillaApp::OnInit()` 中调用（Windows 下初始化 Winsock），单实例命令转发（`--site` / `--local` / URL）在 Windows 上无需额外配置。
 
 ## 常见问题
 

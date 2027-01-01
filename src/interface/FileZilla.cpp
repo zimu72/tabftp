@@ -156,6 +156,10 @@ bool CFileZillaApp::OnInit()
 {
 	AddStartupProfileRecord("CFileZillaApp::OnInit()"sv);
 
+	// Winsock must be initialised before wxSocketServer / wxSocketClient are used
+	// (no-op on Unix; required for the single-instance IPC forwarding on Windows).
+	wxSocketBase::Initialize();
+
 	SetAppDisplayName("TabFTP");
 
 	// Turn off idle events, we don't need them
@@ -319,6 +323,7 @@ int CFileZillaApp::OnExit()
 
 	// Stop IPC server
 	StopIPCServer();
+	wxSocketBase::Shutdown();
 
 	if (GetMainLoop() && wxEventLoopBase::GetActive() != GetMainLoop()) {
 		// There's open dialogs and such and we just have to quit _NOW_.
@@ -663,11 +668,11 @@ bool CFileZillaApp::SendCommandLineToExistingInstance()
 
 	wxSocketClient client;
 	client.SetTimeout(kIpcTimeoutSeconds);
-	if (!client.Connect(addr, false)) {
-		return false;
-	}
-	if (!client.WaitOnConnect(kIpcTimeoutSeconds, 0)) {
-		client.Close();
+	// Blocking connect: the peer is a local process, so this either succeeds in
+	// microseconds or fails immediately (connection refused). The previous
+	// non-blocking Connect()+WaitOnConnect() path returned false before the
+	// loopback handshake completed, so forwarding never reached the main instance.
+	if (!client.Connect(addr, true)) {
 		return false;
 	}
 
@@ -692,7 +697,7 @@ bool CFileZillaApp::SendCommandLineToExistingInstance()
 			return false;
 		}
 	}
-	client.Flush();
+	// wxSOCKET_WAITALL + blocking mode already waited until all bytes were written.
 	client.Close();
 	return true;
 }

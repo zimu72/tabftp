@@ -39,9 +39,25 @@ TabFTP Client is a fast, reliable cross-platform FTP, FTPS, and SFTP client feat
 * **Per-request remote tab** — every forwarded `--site/-c`, `--local/-a`, `--logontype/-l`, `--site-manager/-s` or URL request opens its own remote tab and applies local-directory/site/URL options to that new tab's context.
 * **Window activation** — forwarded requests restore (un-iconize), show, raise and request attention for the running window.
 
-### Build
+### Build from source
 
-Follow the standard FileZilla build steps (see `.kiro/specs/*` and `build_*.sh` in the repository): `./configure && make`, or use the provided `build_deb.sh` / `build_appimage.sh` scripts.
+**Linux** (tested on Linux Mint 22.3 / Ubuntu 24.04):
+
+* Dependencies: `build-essential autoconf automake libtool pkg-config gettext`
+  `wx3.2-headers libwxgtk3.2-dev` (wxWidgets ≥ 3.2.1), **libfilezilla ≥ 0.51.1** (build from source if your distro ships an older one),
+  `libgnutls28-dev nettle-dev libboost-regex-dev libsqlite3-dev libpugixml-dev libdbus-1-dev libgtk-3-dev libnotify-dev`
+* Build and package:
+  ```bash
+  export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig:$PKG_CONFIG_PATH   # if libfilezilla is installed in /usr/local
+  ./configure
+  make -j$(nproc)
+  ./build_full_packages.sh   # produces dist/TabFTP-<ver>-x86_64.AppImage and dist/tabftp_<ver>_amd64.deb
+  ```
+  (or `./build_deb.sh` / `./build_appimage.sh` individually; `appimagetool` is downloaded on first run;
+  RPM is built only when `rpmbuild` is installed.)
+
+**Windows**: use `build-msys2.bat` with MSYS2/MinGW64 (installs the required packages via pacman and runs configure + make),
+or build `src/FileZilla.sln` with Visual Studio 2022 + NSIS. See `WINDOWS_BUILD_GUIDE.md` for details and `Dependencies.props`.
 
 > 📌 Note: For complete documentation of original FileZilla features, please refer to the `readme_filezilla` file included in the project distribution.
 

@@ -39,9 +39,27 @@ TabFTP 客户端是一个快速、可靠的跨平台 FTP、FTPS 和 SFTP 客户�
 * **每次转发请求独立远程标签**：转发的 `--site/-c`、`--local/-a`、`--logontype/-l`、`--site-manager/-s` 或 URL 参数都会新建专属远程标签，并在新标签的上下文中设置本地目录/连接站点/打开 URL。
 * **窗口激活**：转发请求会恢复（取消最小化）、显示、前置已有窗口并请求用户注意。
 
-### 构建
+### 从源码构建
 
-按 FileZilla 标准流程构建（见仓库内 `.kiro/specs/*` 与 `build_*.sh`）：`./configure && make`，或使用仓库自带的 `build_deb.sh` / `build_appimage.sh` 脚本。
+**Linux**（已在 Linux Mint 22.3 / Ubuntu 24.04 验证）：
+
+* 依赖：`build-essential autoconf automake libtool pkg-config gettext`
+  `wx3.2-headers libwxgtk3.2-dev`（wxWidgets ≥ 3.2.1）、**libfilezilla ≥ 0.51.1**（发行版版本过低时需源码编译安装，默认装到 /usr/local）、
+  `libgnutls28-dev nettle-dev libboost-regex-dev libsqlite3-dev libpugixml-dev libdbus-1-dev libgtk-3-dev libnotify-dev`
+* 编译与打包：
+  ```bash
+  export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig:$PKG_CONFIG_PATH   # libfilezilla 装在 /usr/local 时
+  ./configure
+  make -j$(nproc)
+  ./build_full_packages.sh   # 产出 dist/TabFTP-<版本>-x86_64.AppImage 与 dist/tabftp_<版本>_amd64.deb
+  ```
+  （也可单独运行 `./build_deb.sh` / `./build_appimage.sh`；首次会自动下载 appimagetool；仅在系统有 `rpmbuild` 时构建 RPM。）
+
+**Windows**：用 MSYS2 / MinGW64 运行 `build-msys2.bat`（自动 pacman 安装依赖并 configure + make），
+或用 Visual Studio 2022 构建 `src/FileZilla.sln` + NSIS 打包。详细说明见 `WINDOWS_BUILD_GUIDE.md` 与 `Dependencies.props.example`。
+
+> 注：macOS/旧版 Windows 下的 Unix 构建产物时间戳问题：如从 git 检出后 make 试图调用 `aclocal-1.17`（仓库在 automake 1.17 环境生成），
+> 可运行 `touch aclocal.m4` 或 `autoreconf -i` 后重新 `./configure`。
 
 > 📌 提示：FileZilla 原有功能的完整说明文档请参阅项目中的 `readme_filezilla` 文件。
 
