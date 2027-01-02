@@ -232,6 +232,20 @@ cp -a "$COMMON_DIR/lib"/* "$APPDIR/usr/lib/"
 cp -a "$COMMON_DIR/share"/* "$APPDIR/usr/share/"
 
 # Create AppRun script using LD_LIBRARY_PATH
+# Static, self-locating wrappers inside the AppDir (never written to shared $HOME cache):
+# otherwise a second TabFTP AppImage instance overwrites ~/.cache/tabftp/fzsftp with ITS mount point
+# and exits/unmounts, breaking fzsftp for every other running instance ("fzsftp could not be started").
+for _tool in fzsftp fzputtygen; do
+    cat > "$APPDIR/usr/bin/${_tool}-wrapper" << 'WRAPEOF'
+#!/bin/bash
+HERE="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+export LD_LIBRARY_PATH="$HERE/../lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+exec "$HERE/TOOL_NAME" "$@"
+WRAPEOF
+    sed -i "s/TOOL_NAME/${_tool}/g" "$APPDIR/usr/bin/${_tool}-wrapper"
+    chmod +x "$APPDIR/usr/bin/${_tool}-wrapper"
+done
+
 cat > "$APPDIR/AppRun" << 'APPRUN_EOF'
 #!/bin/bash
 THIS_DIR="$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")"
@@ -249,27 +263,11 @@ if [ -f "$GDK_PIXBUF_TEMPLATE" ]; then
     sed "s|@GDK_PIXBUF_MODULEDIR@|$GDK_PIXBUF_MODULEDIR|g" "$GDK_PIXBUF_TEMPLATE" > "$GDK_PIXBUF_MODULE_FILE"
 fi
 
-FZSFTP_W="$CACHE_DIR/fzsftp"
-cat > "$FZSFTP_W" << EOF2
-#!/bin/bash
-export LD_LIBRARY_PATH="$THIS_DIR/usr/lib:\$LD_LIBRARY_PATH"
-exec "$THIS_DIR/usr/bin/fzsftp" "\$@"
-EOF2
-chmod +x "$FZSFTP_W"
-
-FZPUTTYGEN_W="$CACHE_DIR/fzputtygen"
-cat > "$FZPUTTYGEN_W" << EOF2
-#!/bin/bash
-export LD_LIBRARY_PATH="$THIS_DIR/usr/lib:\$LD_LIBRARY_PATH"
-exec "$THIS_DIR/usr/bin/fzputtygen" "\$@"
-EOF2
-chmod +x "$FZPUTTYGEN_W"
-
 exec env \
     LD_LIBRARY_PATH="$THIS_DIR/usr/lib:$LD_LIBRARY_PATH" \
     FZ_DATADIR="$THIS_DIR/usr/share/tabftp" \
-    FZ_FZSFTP="$FZSFTP_W" \
-    FZ_FZPUTTYGEN="$FZPUTTYGEN_W" \
+    FZ_FZSFTP="$THIS_DIR/usr/bin/fzsftp-wrapper" \
+    FZ_FZPUTTYGEN="$THIS_DIR/usr/bin/fzputtygen-wrapper" \
     XDG_DATA_DIRS="$THIS_DIR/usr/share:${XDG_DATA_DIRS:-/usr/share}" \
     GSETTINGS_SCHEMA_DIR="$THIS_DIR/usr/share/glib-2.0/schemas" \
     GDK_PIXBUF_MODULEDIR="$GDK_PIXBUF_MODULEDIR" \
@@ -323,6 +321,17 @@ cp -a "$COMMON_DIR/lib"/* "$DEB_ROOT/opt/tabftp/lib/"
 cp -a "$COMMON_DIR/share"/* "$DEB_ROOT/opt/tabftp/share/"
 
 # Launcher script - uses LD_LIBRARY_PATH for reliable library loading
+for _tool in fzsftp fzputtygen; do
+    cat > "$DEB_ROOT/opt/tabftp/bin/${_tool}-wrapper" << 'WRAPEOF'
+#!/bin/bash
+HERE="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+export LD_LIBRARY_PATH="$HERE/../lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+exec "$HERE/TOOL_NAME" "$@"
+WRAPEOF
+    sed -i "s/TOOL_NAME/${_tool}/g" "$DEB_ROOT/opt/tabftp/bin/${_tool}-wrapper"
+    chmod +x "$DEB_ROOT/opt/tabftp/bin/${_tool}-wrapper"
+done
+
 cat > "$DEB_ROOT/usr/bin/tabftp" << 'LAUNCHER_EOF'
 #!/bin/bash
 INSTALL_DIR="/opt/tabftp"
@@ -340,27 +349,11 @@ if [ -f "$GDK_PIXBUF_TEMPLATE" ]; then
     sed "s|@GDK_PIXBUF_MODULEDIR@|$GDK_PIXBUF_MODULEDIR|g" "$GDK_PIXBUF_TEMPLATE" > "$GDK_PIXBUF_MODULE_FILE"
 fi
 
-FZSFTP_W="$CACHE_DIR/fzsftp"
-cat > "$FZSFTP_W" << EOF2
-#!/bin/bash
-export LD_LIBRARY_PATH="$INSTALL_DIR/lib:\$LD_LIBRARY_PATH"
-exec "$INSTALL_DIR/bin/fzsftp" "\$@"
-EOF2
-chmod +x "$FZSFTP_W"
-
-FZPUTTYGEN_W="$CACHE_DIR/fzputtygen"
-cat > "$FZPUTTYGEN_W" << EOF2
-#!/bin/bash
-export LD_LIBRARY_PATH="$INSTALL_DIR/lib:\$LD_LIBRARY_PATH"
-exec "$INSTALL_DIR/bin/fzputtygen" "\$@"
-EOF2
-chmod +x "$FZPUTTYGEN_W"
-
 exec env \
     LD_LIBRARY_PATH="$INSTALL_DIR/lib:$LD_LIBRARY_PATH" \
     FZ_DATADIR="$INSTALL_DIR/share/tabftp" \
-    FZ_FZSFTP="$FZSFTP_W" \
-    FZ_FZPUTTYGEN="$FZPUTTYGEN_W" \
+    FZ_FZSFTP="$THIS_DIR/usr/bin/fzsftp-wrapper" \
+    FZ_FZPUTTYGEN="$THIS_DIR/usr/bin/fzputtygen-wrapper" \
     XDG_DATA_DIRS="$INSTALL_DIR/share:${XDG_DATA_DIRS:-/usr/share}" \
     GSETTINGS_SCHEMA_DIR="$INSTALL_DIR/share/glib-2.0/schemas" \
     GDK_PIXBUF_MODULEDIR="$GDK_PIXBUF_MODULEDIR" \
