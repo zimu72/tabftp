@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FileZilla Client 3.68.1\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2027-01-01 20:28+0800\n"
+"POT-Creation-Date: 2027-01-03 00:55+0800\n"
 "PO-Revision-Date: 2024-12-13 13:30+0900\n"
 "Last-Translator: Rukoto Luther <rukotolucies at hotmail.com>\n"
 "Language-Team: Japanese\n"
@@ -361,7 +361,7 @@ msgstr "クリップボードにコピー(&C)"
 msgid "&Create directory"
 msgstr "ディレクトリの作成(&C)"
 
-#: ../src/interface/context_control.cpp:666
+#: ../src/interface/context_control.cpp:669
 msgid "&Create new tab"
 msgstr "新規タブの作成(&C)"
 
@@ -1950,7 +1950,7 @@ msgid ""
 "in progress."
 msgstr "ディレクトリを変更できません。既に進行中のブラウズ操作があります。"
 
-#: ../src/interface/context_control.cpp:481
+#: ../src/interface/context_control.cpp:484
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1958,7 +1958,7 @@ msgstr ""
 "処理中のためタブを閉じることができません。\n"
 "現在の処理をキャンセルしてタブを閉じますか?"
 
-#: ../src/interface/context_control.cpp:613
+#: ../src/interface/context_control.cpp:616
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2161,7 +2161,7 @@ msgstr "ローカル ディレクトリを選択"
 msgid "Cipher:"
 msgstr "暗号化方式:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:671
 msgid "Cl&ose tab"
 msgstr "タブを閉じる(&O)"
 
@@ -4908,7 +4908,7 @@ msgid "Lo&west available port:"
 msgstr "利用可能なポートの最小値(&W):"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:284
+#: ../src/interface/context_control.cpp:287
 msgid "Local"
 msgstr "ローカル"
 
@@ -5641,7 +5641,7 @@ msgstr "PPK ファイル"
 msgid "Pa&ssive (recommended)"
 msgstr "パッシブ (推奨)(&S)"
 
-#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2887
 msgid "Parameter not a valid URL"
 msgstr "パラメーターは有効な URL ではありません"
 
@@ -5691,7 +5691,7 @@ msgstr "パス"
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "パスにはディレクトリ %s とサブディレクトリ %s を含めることはできません"
 
-#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2928
 msgid "Path not found:"
 msgstr "パスが見つかりません:"
 
@@ -7444,8 +7444,8 @@ msgstr "構文エラー"
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
 #: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
-#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
-#: ../src/interface/Mainfrm.cpp:2908
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2889
+#: ../src/interface/Mainfrm.cpp:2930
 msgid "Syntax error in command line"
 msgstr "コマンドラインでの構文エラー"
 

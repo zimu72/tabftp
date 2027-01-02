@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FileZilla 3\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2027-01-01 20:28+0800\n"
+"POT-Creation-Date: 2027-01-03 00:55+0800\n"
 "PO-Revision-Date: 2021-04-09 14:42+0200\n"
 "Last-Translator: Niels von Wowern Fanøe <niels.f@noee.dk>\n"
 "Language-Team: Danish\n"
@@ -372,7 +372,7 @@ msgstr "&Kopiér til udklipsholder"
 msgid "&Create directory"
 msgstr "&Opret mappe"
 
-#: ../src/interface/context_control.cpp:666
+#: ../src/interface/context_control.cpp:669
 msgid "&Create new tab"
 msgstr "Åbn &nyt faneblad"
 
@@ -1981,7 +1981,7 @@ msgstr ""
 "Kan ikke skifte mappe - der er allerede en igangværende handling for "
 "synkroniseret gennemgang."
 
-#: ../src/interface/context_control.cpp:481
+#: ../src/interface/context_control.cpp:484
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1989,7 +1989,7 @@ msgstr ""
 "Kan ikke lukke faneblad mens det er i brug.\n"
 "Annuller igangværende handling, og luk faneblad?"
 
-#: ../src/interface/context_control.cpp:613
+#: ../src/interface/context_control.cpp:616
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2197,7 +2197,7 @@ msgstr "Vælg den lokale mappe"
 msgid "Cipher:"
 msgstr "Krypteringsalgoritme:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:671
 msgid "Cl&ose tab"
 msgstr "&Luk faneblad"
 
@@ -4962,7 +4962,7 @@ msgid "Lo&west available port:"
 msgstr "La&veste tilgængelige port:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:284
+#: ../src/interface/context_control.cpp:287
 msgid "Local"
 msgstr "Lokal"
 
@@ -5710,7 +5710,7 @@ msgstr ""
 msgid "Pa&ssive (recommended)"
 msgstr "&Passiv (anbefalet)"
 
-#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2887
 msgid "Parameter not a valid URL"
 msgstr "Parameteren er ikke en gyldig URL"
 
@@ -5760,7 +5760,7 @@ msgstr "Sti"
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "Sti kan ikke dannes for mappen %s og undermappen %s"
 
-#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2928
 msgid "Path not found:"
 msgstr "Sti ikke fundet:"
 
@@ -7541,8 +7541,8 @@ msgstr "Syntaksfejl"
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
 #: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
-#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
-#: ../src/interface/Mainfrm.cpp:2908
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2889
+#: ../src/interface/Mainfrm.cpp:2930
 msgid "Syntax error in command line"
 msgstr "Syntaksfejl på kommandolinje"
 

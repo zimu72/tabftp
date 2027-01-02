@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lt_LT_updated\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2027-01-01 20:28+0800\n"
+"POT-Creation-Date: 2027-01-03 00:55+0800\n"
 "PO-Revision-Date: 2016-09-14 13:55+0300\n"
 "Last-Translator: Algimantas Margevičius <algimantas@margevicius.lt>\n"
 "Language-Team: Lietuvių <>\n"
@@ -381,7 +381,7 @@ msgstr "&Kopijuoti į iškarpinę"
 msgid "&Create directory"
 msgstr "&Sukurti aplanką"
 
-#: ../src/interface/context_control.cpp:666
+#: ../src/interface/context_control.cpp:669
 msgid "&Create new tab"
 msgstr "&Sukurti naują kortelę"
 
@@ -1968,7 +1968,7 @@ msgid ""
 "in progress."
 msgstr ""
 
-#: ../src/interface/context_control.cpp:481
+#: ../src/interface/context_control.cpp:484
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1976,7 +1976,7 @@ msgstr ""
 "Kol kortelė užimta jos užverti neįmanoma.\n"
 "Atšaukti dabartinę operaciją ir užverti kortelę?"
 
-#: ../src/interface/context_control.cpp:613
+#: ../src/interface/context_control.cpp:616
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2179,7 +2179,7 @@ msgstr "Pasirinkite aplanką"
 msgid "Cipher:"
 msgstr "Šifras:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:671
 msgid "Cl&ose tab"
 msgstr "Už&verti kortelę"
 
@@ -4899,7 +4899,7 @@ msgid "Lo&west available port:"
 msgstr "Že&miausias galimas prievadas:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:284
+#: ../src/interface/context_control.cpp:287
 msgid "Local"
 msgstr "Vietinis"
 
@@ -5631,7 +5631,7 @@ msgstr ""
 msgid "Pa&ssive (recommended)"
 msgstr "Pa&syvus (rekomenduojamas)"
 
-#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2887
 msgid "Parameter not a valid URL"
 msgstr "Parametras yra netinkamas URL"
 
@@ -5681,7 +5681,7 @@ msgstr "Kelias"
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "Aplankui %s ir %s negali būti sukonstruotas kelias"
 
-#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2928
 msgid "Path not found:"
 msgstr "Kelias nerastas:"
 
@@ -7441,8 +7441,8 @@ msgstr "Sintaksės klaida"
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
 #: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
-#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
-#: ../src/interface/Mainfrm.cpp:2908
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2889
+#: ../src/interface/Mainfrm.cpp:2930
 msgid "Syntax error in command line"
 msgstr "Komandų eilutės sintaksės klaida"
 

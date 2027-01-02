@@ -2794,6 +2794,28 @@ void CMainFrame::HandleForwardedCommandLine(std::vector<std::wstring> const& arg
 		return;
 	}
 
+	// Serialize forwarded requests and never handle them recursively while a
+	// password prompt / modal dialog of a previous request is still open (modal
+	// dialogs run their own event loop and would otherwise nest new connections).
+	m_forwardedQueue.push_back(args);
+	if (m_forwardedProcessing) {
+		return;
+	}
+	m_forwardedProcessing = true;
+	while (!m_forwardedQueue.empty()) {
+		auto cur = m_forwardedQueue.front();
+		m_forwardedQueue.erase(m_forwardedQueue.begin());
+		HandleSingleForwardedCommandLine(cur);
+	}
+	m_forwardedProcessing = false;
+}
+
+void CMainFrame::HandleSingleForwardedCommandLine(std::vector<std::wstring> const& args)
+{
+	if (args.empty()) {
+		return;
+	}
+
 	std::wstring siteName;
 	std::wstring localDir;
 	std::wstring logontype;

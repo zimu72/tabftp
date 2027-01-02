@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FileZilla 3 GL 1.0\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2027-01-01 20:28+0800\n"
+"POT-Creation-Date: 2027-01-03 00:55+0800\n"
 "PO-Revision-Date: 2018-04-16 10:26+0200\n"
 "Last-Translator: Daniel Muñiz Fontoira <dani@damufo.com>\n"
 "Language-Team: proxecto@trasno.gal\n"
@@ -369,7 +369,7 @@ msgstr "&Copiar no portapapeis"
 msgid "&Create directory"
 msgstr "&Crear cartafol"
 
-#: ../src/interface/context_control.cpp:666
+#: ../src/interface/context_control.cpp:669
 msgid "&Create new tab"
 msgstr "&Crear nova lapela"
 
@@ -1971,7 +1971,7 @@ msgstr ""
 "Non se puido cambiar o cartafol, xa existe unha operación de navegación "
 "sincronizada en progreso."
 
-#: ../src/interface/context_control.cpp:481
+#: ../src/interface/context_control.cpp:484
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1979,7 +1979,7 @@ msgstr ""
 "Non se pode pechar a lapela mentres estea ocupada.\n"
 "Quere cancelar a operación actual e pechar a lapela?"
 
-#: ../src/interface/context_control.cpp:613
+#: ../src/interface/context_control.cpp:616
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2183,7 +2183,7 @@ msgstr "Escolla o cartafol local"
 msgid "Cipher:"
 msgstr "Cifrado:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:671
 msgid "Cl&ose tab"
 msgstr "Pechar lape&la"
 
@@ -4966,7 +4966,7 @@ msgid "Lo&west available port:"
 msgstr "P&orto más baixo dispoñíbel:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:284
+#: ../src/interface/context_control.cpp:287
 msgid "Local"
 msgstr "Local"
 
@@ -5714,7 +5714,7 @@ msgstr ""
 msgid "Pa&ssive (recommended)"
 msgstr "&Pasivo (recomendado)"
 
-#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2887
 msgid "Parameter not a valid URL"
 msgstr "O parámetro non é un URL correcto"
 
@@ -5764,7 +5764,7 @@ msgstr "Ruta"
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "Non se pode construír a ruta para o cartafol %s e o subcartafol %s"
 
-#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2928
 msgid "Path not found:"
 msgstr "Non se atopou a ruta:"
 
@@ -7543,8 +7543,8 @@ msgstr "Erro de sintaxe"
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
 #: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
-#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
-#: ../src/interface/Mainfrm.cpp:2908
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2889
+#: ../src/interface/Mainfrm.cpp:2930
 msgid "Syntax error in command line"
 msgstr "Erro de sintaxe na liña de ordes"
 

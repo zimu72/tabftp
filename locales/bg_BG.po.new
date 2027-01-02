@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FileZilla3\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2027-01-01 20:28+0800\n"
+"POT-Creation-Date: 2027-01-03 00:55+0800\n"
 "PO-Revision-Date: 2025-01-20 09:00+0200\n"
 "Last-Translator: Стоян <stoyanster от гмаил>\n"
 "Language-Team: Bulgarian <dict@ludost.net>\n"
@@ -376,7 +376,7 @@ msgstr "&Копиране в системния буфер"
 msgid "&Create directory"
 msgstr "&Нова папка"
 
-#: ../src/interface/context_control.cpp:666
+#: ../src/interface/context_control.cpp:669
 msgid "&Create new tab"
 msgstr "&Нов раздел"
 
@@ -1978,7 +1978,7 @@ msgstr ""
 "Папката не може да бъде сменена в момента тече действие по синхронизирано "
 "разлистване."
 
-#: ../src/interface/context_control.cpp:481
+#: ../src/interface/context_control.cpp:484
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1986,7 +1986,7 @@ msgstr ""
 "Раздел не може да бъде затварян докато в него се извършва някаква дейност.\n"
 "Желаете ли текущата операция да бъде прекратена и разделът да бъде затворен?"
 
-#: ../src/interface/context_control.cpp:613
+#: ../src/interface/context_control.cpp:616
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2185,7 +2185,7 @@ msgstr "Избор на местна папка"
 msgid "Cipher:"
 msgstr "Шифър:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:671
 msgid "Cl&ose tab"
 msgstr "З&атваряне на раздел"
 
@@ -4944,7 +4944,7 @@ msgid "Lo&west available port:"
 msgstr "Най-&нисък наличен порт:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:284
+#: ../src/interface/context_control.cpp:287
 msgid "Local"
 msgstr "Местни"
 
@@ -5682,7 +5682,7 @@ msgstr "Файлове на PPK"
 msgid "Pa&ssive (recommended)"
 msgstr "&Пасивен (препоръчително)"
 
-#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2887
 msgid "Parameter not a valid URL"
 msgstr "Параметърът е невалиден URL"
 
@@ -5732,7 +5732,7 @@ msgstr "Пътека"
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "Път име не може да бъде съставено от папката %s и подпапката %s"
 
-#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2928
 msgid "Path not found:"
 msgstr "Пътят не е намерен:"
 
@@ -7505,8 +7505,8 @@ msgstr "Синтактична грешка"
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
 #: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
-#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
-#: ../src/interface/Mainfrm.cpp:2908
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2889
+#: ../src/interface/Mainfrm.cpp:2930
 msgid "Syntax error in command line"
 msgstr "Синтактична грешка в командната линия"
 

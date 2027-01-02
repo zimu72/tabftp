@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FileZilla in Corsican\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2027-01-01 20:28+0800\n"
+"POT-Creation-Date: 2027-01-03 00:55+0800\n"
 "PO-Revision-Date: 2025-03-28 20:06+0100\n"
 "Last-Translator: Patriccollu di Santa Maria è Sichè <https://github.com/"
 "Patriccollu/Lingua_Corsa-Infurmatica/#readme>\n"
@@ -373,7 +373,7 @@ msgstr "&Cupià in u preme’papei"
 msgid "&Create directory"
 msgstr "&Creà un cartulare"
 
-#: ../src/interface/context_control.cpp:666
+#: ../src/interface/context_control.cpp:669
 msgid "&Create new tab"
 msgstr "&Creà una nova unghjetta"
 
@@ -2000,7 +2000,7 @@ msgstr ""
 "Ùn si pò micca cambià u cartulare, chì ci hè dighjà un’operazione di "
 "sfugliendu sincrunizatu in corsu."
 
-#: ../src/interface/context_control.cpp:481
+#: ../src/interface/context_control.cpp:484
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -2008,7 +2008,7 @@ msgstr ""
 "Ùn si pò micca chjode l’unghjetta quand’ella hè impiegata.\n"
 "Vulete abbandunà l’azzione in corsu è chjode l’unghjetta quantunque ?"
 
-#: ../src/interface/context_control.cpp:613
+#: ../src/interface/context_control.cpp:616
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2212,7 +2212,7 @@ msgstr "Sciglite u cartulare lucale"
 msgid "Cipher:"
 msgstr "Cudificazione :"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:671
 msgid "Cl&ose tab"
 msgstr "Chjode l’&unghjetta"
 
@@ -5015,7 +5015,7 @@ msgid "Lo&west available port:"
 msgstr "P&ortu u più bassu dispunibule :"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:284
+#: ../src/interface/context_control.cpp:287
 msgid "Local"
 msgstr "Lucale"
 
@@ -5767,7 +5767,7 @@ msgstr "Schedarii PPK"
 msgid "Pa&ssive (recommended)"
 msgstr "&Passivu (ricumandatu)"
 
-#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2887
 msgid "Parameter not a valid URL"
 msgstr "U parametru ùn hè micca un URL accettevule"
 
@@ -5819,7 +5819,7 @@ msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr ""
 "U chjassu ùn pò micca esse custruitu per u cartulare %s è sottucartulare %s"
 
-#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2928
 msgid "Path not found:"
 msgstr "U chjassu ùn esiste micca :"
 
@@ -7642,8 +7642,8 @@ msgstr "Sbagliu di sintassa"
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
 #: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
-#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
-#: ../src/interface/Mainfrm.cpp:2908
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2889
+#: ../src/interface/Mainfrm.cpp:2930
 msgid "Syntax error in command line"
 msgstr "Sbagliu di sintassa in a linea di cumanda"
 

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FileZilla Client 3.43.0\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2027-01-01 20:28+0800\n"
+"POT-Creation-Date: 2027-01-03 00:55+0800\n"
 "PO-Revision-Date: 2020-05-22 06:12+0200\n"
 "Last-Translator: Dimitrios Glentadakis <dglent@free.fr>\n"
 "Language-Team: Greek <dglent@free.fr>\n"
@@ -371,7 +371,7 @@ msgstr "&Αντιγραφή στο πρόχειρο"
 msgid "&Create directory"
 msgstr "&Δημιουργία φακέλου"
 
-#: ../src/interface/context_control.cpp:666
+#: ../src/interface/context_control.cpp:669
 msgid "&Create new tab"
 msgstr "&Δημιουργία νέας καρτέλας"
 
@@ -1987,7 +1987,7 @@ msgstr ""
 "Δεν είναι δυνατή η αλλαγή φακέλου, ήδη μια λειτουργία συγχρονισμένης "
 "περιήγησης βρίσκεται σε εξέλιξη."
 
-#: ../src/interface/context_control.cpp:481
+#: ../src/interface/context_control.cpp:484
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1995,7 +1995,7 @@ msgstr ""
 "Αδυναμία κλεισίματός καρτέλας, είναι απασχολημένη.\n"
 "Να ακυρωθεί η τρέχουσα λειτουργία και να κλείσει η καρτέλα;"
 
-#: ../src/interface/context_control.cpp:613
+#: ../src/interface/context_control.cpp:616
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2199,7 +2199,7 @@ msgstr "Επιλέξτε τον τοπικό φάκελο"
 msgid "Cipher:"
 msgstr "Αποτύπωμα:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:671
 msgid "Cl&ose tab"
 msgstr "Κ&λείσιμο καρτέλας"
 
@@ -4996,7 +4996,7 @@ msgid "Lo&west available port:"
 msgstr "Χα&μηλότερη διαθέσιμη θύρα:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:284
+#: ../src/interface/context_control.cpp:287
 msgid "Local"
 msgstr "Τοπικά"
 
@@ -5739,7 +5739,7 @@ msgstr ""
 msgid "Pa&ssive (recommended)"
 msgstr "Πα&θητική (συνιστάται)"
 
-#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2887
 msgid "Parameter not a valid URL"
 msgstr "Η παράμετρος δεν είναι έγκυρη URL"
 
@@ -5789,7 +5789,7 @@ msgstr "Διαδρομή"
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "Αδυναμία δημιουργίας διαδρομής για τον φάκελο %s και τον υποφάκελο %s"
 
-#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2928
 msgid "Path not found:"
 msgstr "Η διαδρομή δεν βρέθηκε:"
 
@@ -7599,8 +7599,8 @@ msgstr "Συντακτικό λάθος"
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
 #: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
-#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
-#: ../src/interface/Mainfrm.cpp:2908
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2889
+#: ../src/interface/Mainfrm.cpp:2930
 msgid "Syntax error in command line"
 msgstr "Συντακτικό σφάλμα στην γραμμή εντολών"
 

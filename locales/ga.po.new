@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Irish\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2027-01-01 20:28+0800\n"
+"POT-Creation-Date: 2027-01-03 00:55+0800\n"
 "PO-Revision-Date: 2024-10-31 10:16+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@gmail.com>\n"
 "Language-Team: \n"
@@ -400,7 +400,7 @@ msgstr "&Cóipeáil chuig an ngearrthaisce"
 msgid "&Create directory"
 msgstr "&Cruthaigh eolaire"
 
-#: ../src/interface/context_control.cpp:666
+#: ../src/interface/context_control.cpp:669
 msgid "&Create new tab"
 msgstr "&Cruthaigh cluaisín nua"
 
@@ -2026,7 +2026,7 @@ msgstr ""
 "Ní féidir an t-eolaire a athrú, tá oibríocht brabhsála sioncronaithe ar siúl "
 "cheana féin."
 
-#: ../src/interface/context_control.cpp:481
+#: ../src/interface/context_control.cpp:484
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -2034,7 +2034,7 @@ msgstr ""
 "Ní féidir cluaisín a dhúnadh agus tú gnóthach.\n"
 "Cealaigh an oibríocht reatha agus dúnadh an cluaisín?"
 
-#: ../src/interface/context_control.cpp:613
+#: ../src/interface/context_control.cpp:616
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2240,7 +2240,7 @@ msgstr "Roghnaigh an t-eolaire áitiúil"
 msgid "Cipher:"
 msgstr "Sifir:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:671
 msgid "Cl&ose tab"
 msgstr "D&ún cluaisín"
 
@@ -5044,7 +5044,7 @@ msgid "Lo&west available port:"
 msgstr "Port ís&éal atá ar fáil:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:284
+#: ../src/interface/context_control.cpp:287
 msgid "Local"
 msgstr "Áitiúil"
 
@@ -5791,7 +5791,7 @@ msgstr "Comhaid PPK"
 msgid "Pa&ssive (recommended)"
 msgstr "Pas&sive (molta)"
 
-#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2887
 msgid "Parameter not a valid URL"
 msgstr "Ní URL bailí an paraiméadar"
 
@@ -5841,7 +5841,7 @@ msgstr "Conair"
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "Ní féidir conair a chruthú don chomhadlann %s agus fo-dhír %s"
 
-#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2928
 msgid "Path not found:"
 msgstr "Conair gan aimsiú:"
 
@@ -7657,8 +7657,8 @@ msgstr "Earráid chomhréire"
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
 #: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
-#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
-#: ../src/interface/Mainfrm.cpp:2908
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2889
+#: ../src/interface/Mainfrm.cpp:2930
 msgid "Syntax error in command line"
 msgstr "Earráid chomhréire sa líne ordaithe"
 

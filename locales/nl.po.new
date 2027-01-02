@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: filezilla_nl\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2027-01-01 20:28+0800\n"
+"POT-Creation-Date: 2027-01-03 00:55+0800\n"
 "PO-Revision-Date: 2023-06-15 11:53+0200\n"
 "Last-Translator: Jan Verheijen\n"
 "Language-Team: en@li.org\n"
@@ -365,7 +365,7 @@ msgstr "Kopiëren naar klembord"
 msgid "&Create directory"
 msgstr "Map aanmaken"
 
-#: ../src/interface/context_control.cpp:666
+#: ../src/interface/context_control.cpp:669
 msgid "&Create new tab"
 msgstr "Nieuwe tab aanmaken"
 
@@ -1972,7 +1972,7 @@ msgid ""
 msgstr ""
 "Kan niet van map wisselen: er is een gesynchroniseerde bladerbewerking bezig."
 
-#: ../src/interface/context_control.cpp:481
+#: ../src/interface/context_control.cpp:484
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1980,7 +1980,7 @@ msgstr ""
 "Kan de tab niet sluiten als er nog activiteit is.\n"
 "Wilt u de huidige bewerking annuleren en de tab sluiten?"
 
-#: ../src/interface/context_control.cpp:613
+#: ../src/interface/context_control.cpp:616
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2183,7 +2183,7 @@ msgstr "De lokale map kiezen"
 msgid "Cipher:"
 msgstr "Code:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:671
 msgid "Cl&ose tab"
 msgstr "Tab sluiten"
 
@@ -4962,7 +4962,7 @@ msgid "Lo&west available port:"
 msgstr "Laagst beschikbare poort:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:284
+#: ../src/interface/context_control.cpp:287
 msgid "Local"
 msgstr "Lokaal"
 
@@ -5705,7 +5705,7 @@ msgstr "PPK bestanden"
 msgid "Pa&ssive (recommended)"
 msgstr "Passief (aanbevolen)"
 
-#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2887
 msgid "Parameter not a valid URL"
 msgstr "Parameter is geen geldige URL"
 
@@ -5755,7 +5755,7 @@ msgstr "Pad"
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "Pad kan niet gemaakt worden voor de map %s en de submap %s"
 
-#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2928
 msgid "Path not found:"
 msgstr "Pad niet gevonden:"
 
@@ -7536,8 +7536,8 @@ msgstr "Syntaxfout"
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
 #: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
-#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
-#: ../src/interface/Mainfrm.cpp:2908
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2889
+#: ../src/interface/Mainfrm.cpp:2930
 msgid "Syntax error in command line"
 msgstr "Syntaxfout in opdrachtregel"
 

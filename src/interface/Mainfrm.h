@@ -72,6 +72,13 @@ public:
 	// Handles a command line forwarded by a second TabFTP instance (single-instance IPC).
 	void HandleForwardedCommandLine(std::vector<std::wstring> const& args);
 
+private:
+	void HandleSingleForwardedCommandLine(std::vector<std::wstring> const& args);
+	std::vector<std::vector<std::wstring>> m_forwardedQueue;
+	bool m_forwardedProcessing{false};
+
+public:
+
 	void PostInitialize();
 
 	CContextControl* GetContextControl() { return m_pContextControl; }

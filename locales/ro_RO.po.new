@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Filezilla\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2027-01-01 20:28+0800\n"
+"POT-Creation-Date: 2027-01-03 00:55+0800\n"
 "PO-Revision-Date: 2020-03-31 13:13+0300\n"
 "Last-Translator: Vlad_3 <vlad_paval@yahoo.com>\n"
 "Language-Team: English <kde-i18n-doc@kde.org>\n"
@@ -376,7 +376,7 @@ msgstr "&Copiază în clipboard"
 msgid "&Create directory"
 msgstr "&Creare dosar"
 
-#: ../src/interface/context_control.cpp:666
+#: ../src/interface/context_control.cpp:669
 msgid "&Create new tab"
 msgstr "&Creare filă nouă"
 
@@ -1959,7 +1959,7 @@ msgid ""
 "in progress."
 msgstr ""
 
-#: ../src/interface/context_control.cpp:481
+#: ../src/interface/context_control.cpp:484
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1967,7 +1967,7 @@ msgstr ""
 "Fila nu poate fi închisă când este ocupată.\n"
 "Anulezi operația curentă și închizi fila?"
 
-#: ../src/interface/context_control.cpp:613
+#: ../src/interface/context_control.cpp:616
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2162,7 +2162,7 @@ msgstr "Alegere dosarul local"
 msgid "Cipher:"
 msgstr "Cifru:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:671
 msgid "Cl&ose tab"
 msgstr "Înc&hide fila"
 
@@ -4846,7 +4846,7 @@ msgid "Lo&west available port:"
 msgstr "Port&ul minim disponibil:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:284
+#: ../src/interface/context_control.cpp:287
 msgid "Local"
 msgstr "Local"
 
@@ -5576,7 +5576,7 @@ msgstr ""
 msgid "Pa&ssive (recommended)"
 msgstr "Pa&siv (recomandat)"
 
-#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2887
 msgid "Parameter not a valid URL"
 msgstr "Parametrul nu este o adresă validă"
 
@@ -5626,7 +5626,7 @@ msgstr "Cale"
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "Calea nu poate fi construită pentru dosarul %s și subdosarul %s"
 
-#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2928
 msgid "Path not found:"
 msgstr "Cale negasită:"
 
@@ -7332,8 +7332,8 @@ msgstr "Eroare de sintaxă"
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
 #: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
-#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
-#: ../src/interface/Mainfrm.cpp:2908
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2889
+#: ../src/interface/Mainfrm.cpp:2930
 msgid "Syntax error in command line"
 msgstr "Eroare de sintaxă în linia de comandă"
 

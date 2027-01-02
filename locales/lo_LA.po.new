@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FileZilla Lao\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2027-01-01 20:28+0800\n"
+"POT-Creation-Date: 2027-01-03 00:55+0800\n"
 "PO-Revision-Date: 2012-08-28 19:23+0700\n"
 "Last-Translator: Do Thavisak <dothavisak1@gmail.com>\n"
 "Language-Team: \n"
@@ -355,7 +355,7 @@ msgstr "&ຄັດລອກໄປຫາຄລິບບອດ"
 msgid "&Create directory"
 msgstr "&ສ້າງໄດເຣັກທໍຣີ"
 
-#: ../src/interface/context_control.cpp:666
+#: ../src/interface/context_control.cpp:669
 msgid "&Create new tab"
 msgstr "&ສ້າງແທັບໃໝ່"
 
@@ -1921,7 +1921,7 @@ msgid ""
 "in progress."
 msgstr ""
 
-#: ../src/interface/context_control.cpp:481
+#: ../src/interface/context_control.cpp:484
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1929,7 +1929,7 @@ msgstr ""
 "ບໍ່ສາມາດປິດແທັບໃນຕອນທີ່ກຳລັງເຮັດວຽກ\n"
 "ຍົກເລີກການດຳເນີນການຫຼ້າສຸດແລະເປີດແທັບ?"
 
-#: ../src/interface/context_control.cpp:613
+#: ../src/interface/context_control.cpp:616
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2124,7 +2124,7 @@ msgstr "ເລືອກໄດເຣັກທໍຣີໃນເຄື່ອງ"
 msgid "Cipher:"
 msgstr ""
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:671
 msgid "Cl&ose tab"
 msgstr "ປິ&ດແທັບ"
 
@@ -4782,7 +4782,7 @@ msgid "Lo&west available port:"
 msgstr "ພອຣດຕ່ຳ&ສຸດທີ່ໃຊ້ໄດ້:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:284
+#: ../src/interface/context_control.cpp:287
 msgid "Local"
 msgstr "ໃນເຄື່ອງ"
 
@@ -5496,7 +5496,7 @@ msgstr ""
 msgid "Pa&ssive (recommended)"
 msgstr "Pa&ssive (ແນະນຳ)"
 
-#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2887
 msgid "Parameter not a valid URL"
 msgstr "ພາຣາມີເຕີບໍ່ແມ່ນ URL ທີ່ຖືກຕ້ອງ"
 
@@ -5546,7 +5546,7 @@ msgstr "ເສັ້ນທາງ"
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "ເສັ້ນທາງບໍ່ສາມາດສ້າງເປັນໄດເຣັກທໍຣີ %s ແລະໄດເຣັກທໍຣີຍ່ອຍ %s"
 
-#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2928
 msgid "Path not found:"
 msgstr ""
 
@@ -7237,8 +7237,8 @@ msgstr "ຂໍ້ຜິດພາດໄວຍະກອນ"
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
 #: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
-#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
-#: ../src/interface/Mainfrm.cpp:2908
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2889
+#: ../src/interface/Mainfrm.cpp:2930
 msgid "Syntax error in command line"
 msgstr "ຂໍ້ຜິດພາດໄວຍະກອນໃນບັນທັດຄຳສັ່ງ"
 

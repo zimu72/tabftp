@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FileZilla Client 3.x.x\n"
 "Report-Msgid-Bugs-To: https://trac.tabftp.org/\n"
-"POT-Creation-Date: 2027-01-01 20:28+0800\n"
+"POT-Creation-Date: 2027-01-03 00:55+0800\n"
 "PO-Revision-Date: 2020-05-17 07:10+0300\n"
 "Last-Translator: Kari Saariniemi <kari.saariniemi@pp.inet.fi>\n"
 "Language-Team: Kari Saariniemi <kari.saariniemi@pp.inet.fi>\n"
@@ -365,7 +365,7 @@ msgstr "&Kopioi leikepöydälle"
 msgid "&Create directory"
 msgstr "L&uo hakemisto"
 
-#: ../src/interface/context_control.cpp:666
+#: ../src/interface/context_control.cpp:669
 msgid "&Create new tab"
 msgstr "L&uo uusi välilehti"
 
@@ -1963,7 +1963,7 @@ msgid ""
 msgstr ""
 "Hakemistoa ei voi vaihtaa, koska synkronoitu selaustoiminto on jo käynnissä."
 
-#: ../src/interface/context_control.cpp:481
+#: ../src/interface/context_control.cpp:484
 msgid ""
 "Cannot close tab while busy.\n"
 "Cancel current operation and close tab?"
@@ -1971,7 +1971,7 @@ msgstr ""
 "Välilehteä ei voi sulkea toiminnon aikana.\n"
 "Perutaanko nykyinen toiminto ja suljetaan välilehti?"
 
-#: ../src/interface/context_control.cpp:613
+#: ../src/interface/context_control.cpp:616
 msgid "Cannot close the last tab."
 msgstr ""
 
@@ -2174,7 +2174,7 @@ msgstr "Valitse paikallinen hakemisto"
 msgid "Cipher:"
 msgstr "Salaus:"
 
-#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:668
+#: ../src/interface/menu_bar.cpp:37 ../src/interface/context_control.cpp:671
 msgid "Cl&ose tab"
 msgstr "Sulj&e välilehti"
 
@@ -4926,7 +4926,7 @@ msgid "Lo&west available port:"
 msgstr "&Pienin käytettävissä oleva portti:"
 
 #: ../src/interface/edithandler.cpp:1437 ../src/interface/edithandler.cpp:1685
-#: ../src/interface/context_control.cpp:284
+#: ../src/interface/context_control.cpp:287
 msgid "Local"
 msgstr "Paikallinen kansio"
 
@@ -5670,7 +5670,7 @@ msgstr ""
 msgid "Pa&ssive (recommended)"
 msgstr "Pa&ssiivinen (suositus)"
 
-#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2865
+#: ../src/interface/Mainfrm.cpp:2775 ../src/interface/Mainfrm.cpp:2887
 msgid "Parameter not a valid URL"
 msgstr "Parametri ei ole kelvollinen URL"
 
@@ -5720,7 +5720,7 @@ msgstr "Polku"
 msgid "Path cannot be constructed for directory %s and subdir %s"
 msgstr "Polkua ei voi muodostaa hakemistoon %s ja alihakemistoon %s"
 
-#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2906
+#: ../src/interface/Mainfrm.cpp:2733 ../src/interface/Mainfrm.cpp:2928
 msgid "Path not found:"
 msgstr "Polkua ei löydy:"
 
@@ -7478,8 +7478,8 @@ msgstr "Syntaksivirhe"
 #: ../src/interface/cmdline.cpp:82 ../src/interface/cmdline.cpp:87
 #: ../src/interface/cmdline.cpp:92 ../src/interface/cmdline.cpp:99
 #: ../src/interface/cmdline.cpp:104 ../src/interface/Mainfrm.cpp:2735
-#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2867
-#: ../src/interface/Mainfrm.cpp:2908
+#: ../src/interface/Mainfrm.cpp:2777 ../src/interface/Mainfrm.cpp:2889
+#: ../src/interface/Mainfrm.cpp:2930
 msgid "Syntax error in command line"
 msgstr "Syntaksivirhe komentorivillä"
 

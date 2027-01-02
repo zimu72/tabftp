@@ -108,11 +108,14 @@ bool CContextControl::ActivateTabForSite(Site const& target)
 		if (!c || !c->pState) {
 			continue;
 		}
+		// Match against the in-progress/last site as well: repeated jumps that
+		// arrive before the first connection has finished must not spawn
+		// duplicate connections.
 		Site const& last = c->pState->GetLastSite();
-		if (last.server.GetHost().empty()) {
-			continue;
-		}
-		if (last.SameResource(target)) {
+		Site const& cur = c->pState->GetSite();
+		bool const matchLast = !last.server.GetHost().empty() && last.SameResource(target);
+		bool const matchCur = !cur.server.GetHost().empty() && cur.SameResource(target);
+		if (matchLast || matchCur) {
 			CContextManager::Get()->SetCurrentContext(c->pState);
 			SelectTab(m_pRightTabs, i);
 			return true;
